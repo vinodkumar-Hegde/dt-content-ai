@@ -1,0 +1,1773 @@
+{
+ "subject": "Medicine",
+ "speciality": "Cardiology",
+ "disease": "Acute myocardial infarction",
+ "title": "Crushing chest pain in the market",
+ "organ": "heart",
+ "patient": {
+  "name": "Rajesh Kumar",
+  "age": 58,
+  "sex": "M",
+  "occupation": "Shopkeeper",
+  "setting": "Emergency department, district hospital",
+  "background": "Hypertension and diabetes for 10 years, smokes beedis, missed his medicines for a month.",
+  "complaint": "Chest pain for 40 minutes"
+ },
+ "systems": {
+  "heart": 52,
+  "lungs": 86,
+  "perfusion": 62,
+  "brain": 96,
+  "kidney": 84,
+  "metabolic": 68
+ },
+ "baseline": {
+  "hr": 108,
+  "sbp": 96,
+  "dbp": 60,
+  "spo2": 95,
+  "rr": 22,
+  "temp": 37.0,
+  "gcs": 15,
+  "rhythm": "sinus"
+ },
+ "start_severity": 5,
+ "triage": "2 pm. Brought in by his two sons from the bus stand. The triage nurse: 'He was fine this morning, then he went grey and sweaty and held his chest. That was about forty minutes ago.' He is anxious, clammy and does not want to lie flat. The nearest cath lab is a 25 minute drive.",
+ "intro": "It is 2 pm. A grey, sweating man is wheeled in by his sons, clutching his chest. The triage nurse says: 'Doctor, he collapsed at the bus stand and has been like this for forty minutes.' The nearest cath lab is 25 minutes away.",
+ "sections": {
+  "history": "Typical ischaemic pain: central, heavy, more than 20 minutes, radiating to the arm or jaw, with sweating, nausea and breathlessness. Always ask about diabetes, hypertension, smoking, family history, bleeding, recent surgery, stroke and drug allergy before any antithrombotic. Diabetics may present with atypical or silent pain.",
+  "examination": "Look for sweating, pallor, pulse, BP in both arms, JVP (raised in RV infarct), S3 or S4, murmur of MR, crackles. Cold clammy skin with low pressure suggests cardiogenic shock.",
+  "investigations": "12-lead ECG within 10 minutes: ST elevation of at least 1 mm in two contiguous limb leads (2 mm in V2-V3 in men). Inferior MI: add V4R. Troponin confirms but never delays treatment. Bedside echo for wall motion and complications.",
+  "management": "Aspirin 300 mg chewed, ticagrelor 180 mg (or clopidogrel 600 mg), heparin 60 U/kg. Reperfusion: primary PCI within 90 minutes of first contact; if not available within 120 minutes give tenecteplase within 30 minutes. High-intensity statin, morphine for pain, oxygen only if SpO2 below 90%. Avoid nitrates in RV infarct or SBP below 90, avoid NSAIDs, delay beta-blockers in shock.",
+  "pearls": "Time is muscle: door-to-ECG 10 min, door-to-needle 30 min, door-to-balloon 90 min. Inferior MI with hypotension and clear lungs: think RV infarct, give fluids. Reperfusion arrhythmia (AIVR) is benign. Complications: VF in the first 48 hours, mitral regurgitation, VSD, free wall rupture, Dressler syndrome."
+ },
+ "images": [
+  {
+   "id": "img_ecg_inf",
+   "file": "/library/cx-ecg-inferior-mi.jpg",
+   "caption": "Example 12-lead ECG of an acute inferior myocardial infarction: ST elevation in II, III and aVF",
+   "credit": "Glenlarson, CC BY-SA 3.0 (Wikimedia Commons, File:ECG 001.jpg)"
+  },
+  {
+   "id": "img_cxr",
+   "file": "/library/cx-cxr-normal-pa.jpg",
+   "caption": "Example of a normal chest radiograph (PA, erect); labels Dx and Sin mean right and left",
+   "credit": "Mikael Haggstrom, CC0 (Wikimedia Commons, File:Normal posteroanterior (PA) chest radiograph (X-ray).jpg)"
+  },
+  {
+   "id": "img_echo",
+   "file": "/library/cx-echo-a4c.jpg",
+   "caption": "Apical four-chamber echocardiogram view (example image)",
+   "credit": "Public domain (Wikimedia Commons, File:Echocardiogram 4chambers.jpg)"
+  }
+ ],
+ "actions": [
+  {
+   "id": "hx_pain",
+   "category": "assess",
+   "label": "Ask about the pain",
+   "detail": "onset, character, radiation, associated symptoms",
+   "minutes": 2,
+   "result": "Heavy, crushing central chest pain for 40 minutes, radiating to the left arm and jaw, with sweating and nausea. Not relieved by rest. No similar episode before.",
+   "kind": "critical",
+   "effect": {},
+   "severity": -1,
+   "why": "Typical ischaemic pain lasting more than 20 minutes with autonomic features points to an acute coronary syndrome.",
+   "better": "Take a focused history in under 2 minutes while the monitor is being attached.",
+   "requires": [],
+   "blocked_if": [],
+   "once": true
+  },
+  {
+   "id": "hx_risk",
+   "category": "assess",
+   "label": "Ask about risk factors and medicines",
+   "detail": "diabetes, hypertension, smoking, drugs, bleeding",
+   "minutes": 2,
+   "result": "Diabetes and hypertension for 10 years, smokes 15 beedis a day, stopped his tablets a month ago. No bleeding, no recent surgery, no stroke, no known drug allergy.",
+   "kind": "helpful",
+   "effect": {},
+   "severity": 0,
+   "why": "Screening for contraindications to thrombolysis and antiplatelets is part of the first minutes.",
+   "better": "Ask about bleeding, recent surgery, stroke and allergies before any antithrombotic.",
+   "requires": [],
+   "blocked_if": [],
+   "once": true
+  },
+  {
+   "id": "hx_aortic",
+   "category": "assess",
+   "label": "Ask about tearing back pain and unequal arm pulses",
+   "detail": "screen for aortic dissection",
+   "minutes": 2,
+   "result": "No tearing pain, pain not radiating to the back. Both arm pulses felt equal.",
+   "kind": "helpful",
+   "effect": {},
+   "severity": 0,
+   "why": "Aortic dissection must be considered before anticoagulants or thrombolytics.",
+   "better": "",
+   "requires": [],
+   "blocked_if": [],
+   "once": true
+  },
+  {
+   "id": "exam_general",
+   "category": "assess",
+   "label": "General examination",
+   "detail": "look, pulse, JVP, pallor",
+   "minutes": 2,
+   "result": "Anxious, sweating, cold clammy skin. Pulse 110 thread-like. JVP not raised. No pallor, no oedema.",
+   "kind": "helpful",
+   "effect": {},
+   "severity": 0,
+   "why": "A rapid bedside look separates a shocked patient from a stable one.",
+   "better": "",
+   "requires": [],
+   "blocked_if": [],
+   "once": true
+  },
+  {
+   "id": "exam_chest",
+   "category": "assess",
+   "label": "Examine heart and lungs",
+   "detail": "auscultation",
+   "minutes": 3,
+   "result": "Soft S1, S4 gallop, no murmur, no rub. Bilateral clear chest apart from a few basal crackles.",
+   "kind": "helpful",
+   "effect": {},
+   "severity": 0,
+   "why": "Gallop and basal crackles hint at early left ventricular dysfunction.",
+   "better": "",
+   "requires": [],
+   "blocked_if": [],
+   "once": true
+  },
+  {
+   "id": "monitor",
+   "category": "assess",
+   "label": "Attach cardiac monitor and pulse oximeter",
+   "detail": "continuous ECG and SpO2",
+   "minutes": 2,
+   "result": "Continuous monitoring started: sinus rhythm with ST changes on the lead, frequent ventricular ectopics.",
+   "kind": "critical",
+   "effect": {},
+   "severity": -1,
+   "why": "Early VF is the commonest cause of death in the first hours; monitoring lets you act immediately.",
+   "better": "Attach the monitor in the first minutes, keep a defibrillator beside the bed.",
+   "requires": [],
+   "blocked_if": [],
+   "once": true
+  },
+  {
+   "id": "ecg",
+   "category": "investigate",
+   "label": "12-lead ECG",
+   "detail": "within 10 minutes of arrival",
+   "minutes": 1,
+   "result": "ST elevation of 3 mm in II, III, aVF with reciprocal ST depression in I and aVL. Inferior STEMI.",
+   "kind": "critical",
+   "effect": {
+    "rhythm": "st_elev"
+   },
+   "severity": -2,
+   "why": "The diagnosis of STEMI is made on the ECG. Door-to-ECG time must be 10 minutes or less.",
+   "better": "Record the ECG within 10 minutes of arrival and have a senior read it.",
+   "requires": [],
+   "blocked_if": [],
+   "once": true,
+   "modality": "ecg",
+   "delay": 4,
+   "ecg": {
+    "rate": 108,
+    "rhythm": "sinus",
+    "st_elevation": [
+     "II",
+     "III",
+     "aVF"
+    ],
+    "st_depression": [
+     "I",
+     "aVL"
+    ],
+    "t_inversion": [],
+    "q_waves": [],
+    "note": "ST elevation is greatest in lead III, more than in lead II."
+   },
+   "image": "img_ecg_inf"
+  },
+  {
+   "id": "ecg_right",
+   "category": "investigate",
+   "label": "Right-sided ECG (V4R)",
+   "detail": "check RV involvement",
+   "minutes": 2,
+   "result": "ST elevation of 1.5 mm in V4R: right ventricular involvement. Avoid nitrates and diuretics; give fluids if hypotensive.",
+   "kind": "helpful",
+   "effect": {},
+   "severity": -1,
+   "why": "Inferior STEMI with RV infarct is preload dependent; nitrates can crash the pressure.",
+   "better": "Do V4R in every inferior STEMI.",
+   "requires": [
+    "ecg"
+   ],
+   "blocked_if": [],
+   "once": true,
+   "modality": "ecg",
+   "delay": 3,
+   "ecg": {
+    "rate": 104,
+    "rhythm": "sinus",
+    "st_elevation": [
+     "II",
+     "III",
+     "aVF",
+     "V1"
+    ],
+    "st_depression": [
+     "I",
+     "aVL"
+    ],
+    "t_inversion": [],
+    "q_waves": [],
+    "note": "Right-sided leads: ST elevation of 1.5 mm in V4R."
+   }
+  },
+  {
+   "id": "trop",
+   "category": "investigate",
+   "label": "Troponin I (high sensitivity)",
+   "detail": "send, but do not wait for it",
+   "minutes": 1,
+   "result": "Troponin I 0.8 ng/mL (normal below 0.04). Rising.",
+   "kind": "helpful",
+   "effect": {},
+   "severity": 0,
+   "why": "Troponin supports the diagnosis but a STEMI is treated on ECG alone; never wait for the report.",
+   "better": "Send troponin with the first blood draw and start treatment on the ECG.",
+   "requires": [
+    "iv_access"
+   ],
+   "blocked_if": [],
+   "once": true,
+   "modality": "lab",
+   "delay": 40,
+   "labs": [
+    {
+     "test": "Troponin I (high sensitivity)",
+     "value": "0.8",
+     "unit": "ng/mL",
+     "ref": "< 0.04",
+     "flag": "C"
+    },
+    {
+     "test": "CK-MB",
+     "value": "62",
+     "unit": "U/L",
+     "ref": "< 25",
+     "flag": "H"
+    }
+   ]
+  },
+  {
+   "id": "cbc",
+   "category": "investigate",
+   "label": "Complete blood count",
+   "detail": "baseline before heparin and contrast",
+   "minutes": 1,
+   "result": "Hb 13.5 g/dL, platelets 240,000, creatinine 1.1 mg/dL, K 4.2 mmol/L, random glucose 280 mg/dL.",
+   "kind": "helpful",
+   "effect": {},
+   "severity": 0,
+   "why": "Baseline haemoglobin, platelets and creatinine are needed before anticoagulation and contrast.",
+   "better": "Draw all bloods with the IV cannula.",
+   "requires": [
+    "iv_access"
+   ],
+   "blocked_if": [],
+   "once": true,
+   "modality": "lab",
+   "delay": 25,
+   "labs": [
+    {
+     "test": "Haemoglobin",
+     "value": "13.5",
+     "unit": "g/dL",
+     "ref": "13.0 - 17.0",
+     "flag": "N"
+    },
+    {
+     "test": "Total leucocyte count",
+     "value": "12.4",
+     "unit": "x10^3/uL",
+     "ref": "4.0 - 11.0",
+     "flag": "H"
+    },
+    {
+     "test": "Neutrophils",
+     "value": "74",
+     "unit": "%",
+     "ref": "40 - 75",
+     "flag": "N"
+    },
+    {
+     "test": "Lymphocytes",
+     "value": "20",
+     "unit": "%",
+     "ref": "20 - 40",
+     "flag": "N"
+    },
+    {
+     "test": "Platelet count",
+     "value": "240",
+     "unit": "x10^3/uL",
+     "ref": "150 - 410",
+     "flag": "N"
+    },
+    {
+     "test": "Haematocrit",
+     "value": "41",
+     "unit": "%",
+     "ref": "40 - 50",
+     "flag": "N"
+    },
+    {
+     "test": "MCV",
+     "value": "88",
+     "unit": "fL",
+     "ref": "83 - 101",
+     "flag": "N"
+    }
+   ]
+  },
+  {
+   "id": "lytes",
+   "category": "investigate",
+   "modality": "lab",
+   "label": "Urea, creatinine and electrolytes",
+   "detail": "renal function before contrast",
+   "minutes": 1,
+   "delay": 25,
+   "result": "",
+   "kind": "helpful",
+   "why": "Renal function and potassium are needed before contrast and before starting an ACE inhibitor.",
+   "better": "Draw all bloods with the IV cannula.",
+   "requires": [
+    "iv_access"
+   ],
+   "blocked_if": [],
+   "once": true,
+   "effect": {},
+   "severity": 0,
+   "labs": [
+    {
+     "test": "Sodium",
+     "value": "138",
+     "unit": "mmol/L",
+     "ref": "135 - 145",
+     "flag": "N"
+    },
+    {
+     "test": "Potassium",
+     "value": "4.2",
+     "unit": "mmol/L",
+     "ref": "3.5 - 5.0",
+     "flag": "N"
+    },
+    {
+     "test": "Chloride",
+     "value": "102",
+     "unit": "mmol/L",
+     "ref": "98 - 107",
+     "flag": "N"
+    },
+    {
+     "test": "Bicarbonate",
+     "value": "21",
+     "unit": "mmol/L",
+     "ref": "22 - 29",
+     "flag": "L"
+    },
+    {
+     "test": "Urea",
+     "value": "34",
+     "unit": "mg/dL",
+     "ref": "15 - 40",
+     "flag": "N"
+    },
+    {
+     "test": "Creatinine",
+     "value": "1.1",
+     "unit": "mg/dL",
+     "ref": "0.7 - 1.3",
+     "flag": "N"
+    },
+    {
+     "test": "eGFR",
+     "value": "76",
+     "unit": "mL/min/1.73 m2",
+     "ref": "> 90",
+     "flag": "L"
+    }
+   ]
+  },
+  {
+   "id": "rbs",
+   "category": "investigate",
+   "modality": "lab",
+   "label": "Random blood glucose",
+   "detail": "glucometer at the bedside",
+   "minutes": 1,
+   "delay": 2,
+   "result": "",
+   "kind": "helpful",
+   "why": "Hyperglycaemia is common in acute MI and is a risk marker; also excludes hypoglycaemia as the cause of sweating.",
+   "better": "Check capillary glucose in every sweaty, unwell patient.",
+   "requires": [],
+   "blocked_if": [],
+   "once": true,
+   "effect": {},
+   "severity": 0,
+   "labs": [
+    {
+     "test": "Capillary blood glucose",
+     "value": "284",
+     "unit": "mg/dL",
+     "ref": "70 - 140",
+     "flag": "H"
+    }
+   ]
+  },
+  {
+   "id": "lipid",
+   "category": "investigate",
+   "modality": "lab",
+   "label": "Lipid profile",
+   "detail": "fasting not required",
+   "minutes": 1,
+   "delay": 60,
+   "result": "",
+   "kind": "neutral",
+   "why": "Useful for secondary prevention, but it does not change the first hour.",
+   "better": "Send with the first blood draw; act on it later.",
+   "requires": [
+    "iv_access"
+   ],
+   "blocked_if": [],
+   "once": true,
+   "effect": {},
+   "severity": 0,
+   "labs": [
+    {
+     "test": "Total cholesterol",
+     "value": "238",
+     "unit": "mg/dL",
+     "ref": "< 200",
+     "flag": "H"
+    },
+    {
+     "test": "LDL cholesterol",
+     "value": "162",
+     "unit": "mg/dL",
+     "ref": "< 100",
+     "flag": "H"
+    },
+    {
+     "test": "HDL cholesterol",
+     "value": "34",
+     "unit": "mg/dL",
+     "ref": "> 40",
+     "flag": "L"
+    },
+    {
+     "test": "Triglycerides",
+     "value": "208",
+     "unit": "mg/dL",
+     "ref": "< 150",
+     "flag": "H"
+    }
+   ]
+  },
+  {
+   "id": "abg",
+   "category": "investigate",
+   "modality": "lab",
+   "label": "Arterial blood gas",
+   "detail": "with lactate",
+   "minutes": 2,
+   "delay": 8,
+   "result": "",
+   "kind": "helpful",
+   "why": "Lactate and base deficit show how poor the perfusion is.",
+   "better": "Useful when the patient is shocked or breathless.",
+   "requires": [],
+   "blocked_if": [],
+   "once": true,
+   "effect": {},
+   "severity": 0,
+   "labs": [
+    {
+     "test": "pH",
+     "value": "7.36",
+     "unit": "",
+     "ref": "7.35 - 7.45",
+     "flag": "N"
+    },
+    {
+     "test": "pCO2",
+     "value": "34",
+     "unit": "mmHg",
+     "ref": "35 - 45",
+     "flag": "L"
+    },
+    {
+     "test": "pO2",
+     "value": "78",
+     "unit": "mmHg",
+     "ref": "80 - 100",
+     "flag": "L"
+    },
+    {
+     "test": "HCO3",
+     "value": "19",
+     "unit": "mmol/L",
+     "ref": "22 - 26",
+     "flag": "L"
+    },
+    {
+     "test": "Lactate",
+     "value": "3.1",
+     "unit": "mmol/L",
+     "ref": "< 2.0",
+     "flag": "H"
+    },
+    {
+     "test": "SaO2",
+     "value": "94",
+     "unit": "%",
+     "ref": "> 95",
+     "flag": "L"
+    }
+   ]
+  },
+  {
+   "id": "coag",
+   "category": "investigate",
+   "modality": "lab",
+   "label": "PT/INR and aPTT",
+   "detail": "baseline before heparin",
+   "minutes": 1,
+   "delay": 30,
+   "result": "",
+   "kind": "helpful",
+   "why": "A baseline clotting profile guides anticoagulation.",
+   "better": "Send with the first bloods; do not wait for it before heparin in STEMI.",
+   "requires": [
+    "iv_access"
+   ],
+   "blocked_if": [],
+   "once": true,
+   "effect": {},
+   "severity": 0,
+   "labs": [
+    {
+     "test": "PT",
+     "value": "13.1",
+     "unit": "s",
+     "ref": "11.0 - 14.0",
+     "flag": "N"
+    },
+    {
+     "test": "INR",
+     "value": "1.0",
+     "unit": "",
+     "ref": "0.8 - 1.2",
+     "flag": "N"
+    },
+    {
+     "test": "aPTT",
+     "value": "29",
+     "unit": "s",
+     "ref": "26 - 38",
+     "flag": "N"
+    }
+   ]
+  },
+  {
+   "id": "ecg_post_pci",
+   "category": "investigate",
+   "modality": "ecg",
+   "label": "Repeat 12-lead ECG after PCI",
+   "detail": "confirm reperfusion",
+   "minutes": 1,
+   "delay": 4,
+   "kind": "helpful",
+   "effect": {},
+   "severity": 0,
+   "result": "ST segments have settled. Early Q waves and T inversion in III and aVF: evolving inferior infarct, reperfused.",
+   "why": "A repeat ECG after reperfusion shows resolution of ST elevation, the bedside sign of success.",
+   "better": "Repeat the ECG 60 to 90 minutes after reperfusion.",
+   "requires": [
+    "pci"
+   ],
+   "blocked_if": [],
+   "once": true,
+   "ecg": {
+    "rate": 82,
+    "rhythm": "sinus",
+    "st_elevation": [],
+    "st_depression": [],
+    "t_inversion": [
+     "III",
+     "aVF"
+    ],
+    "q_waves": [
+     "III",
+     "aVF"
+    ],
+    "note": "Compare with the first ECG."
+   }
+  },
+  {
+   "id": "ecg_post_lysis",
+   "category": "investigate",
+   "modality": "ecg",
+   "label": "Repeat 12-lead ECG 90 minutes after lysis",
+   "detail": "ST resolution",
+   "minutes": 1,
+   "delay": 4,
+   "kind": "helpful",
+   "effect": {},
+   "severity": 0,
+   "result": "ST elevation has fallen by more than 50%: successful fibrinolysis.",
+   "why": "Failure of ST resolution by 50% at 60 to 90 minutes means rescue PCI.",
+   "better": "Repeat the ECG at 60 to 90 minutes after lysis.",
+   "requires": [
+    "lytic"
+   ],
+   "blocked_if": [],
+   "once": true,
+   "ecg": {
+    "rate": 76,
+    "rhythm": "sinus",
+    "st_elevation": [
+     "aVF"
+    ],
+    "st_depression": [],
+    "t_inversion": [
+     "III"
+    ],
+    "q_waves": [
+     "III"
+    ],
+    "note": ""
+   }
+  },
+  {
+   "id": "cxr",
+   "category": "investigate",
+   "label": "Portable chest X-ray",
+   "detail": "only if it does not delay",
+   "minutes": 1,
+   "result": "Mild cardiomegaly, clear lung fields, normal mediastinum.",
+   "kind": "neutral",
+   "effect": {},
+   "severity": 1,
+   "why": "Useful to exclude other causes but it must not delay reperfusion.",
+   "better": "Do it only after treatment has started.",
+   "requires": [],
+   "blocked_if": [],
+   "once": true,
+   "modality": "imaging",
+   "delay": 15,
+   "report": "Technique: Portable AP chest radiograph, supine. Findings: Mild cardiomegaly (cardiothoracic ratio about 0.54, AP film). Lung fields are clear with no consolidation, no effusion and no upper-lobe venous diversion. Mediastinum is not widened; aortic knuckle is normal. Costophrenic angles are sharp. Impression: Mild cardiomegaly without pulmonary oedema. No mediastinal widening.",
+   "image": "img_cxr"
+  },
+  {
+   "id": "echo",
+   "category": "investigate",
+   "label": "Bedside echocardiogram",
+   "detail": "wall motion and EF",
+   "minutes": 1,
+   "result": "Inferior hypokinesia, EF about 45%, no pericardial effusion, no significant MR.",
+   "kind": "helpful",
+   "effect": {},
+   "severity": 0,
+   "why": "Echo adds information on LV function and mechanical complications.",
+   "better": "Do it quickly after reperfusion is arranged.",
+   "requires": [],
+   "blocked_if": [],
+   "once": true,
+   "modality": "imaging",
+   "delay": 10,
+   "report": "Technique: Bedside transthoracic echocardiogram, limited study. Findings: Inferior and inferoposterior wall hypokinesia, remaining segments contract normally. Left ventricular ejection fraction about 45% (visual estimate). Right ventricle mildly dilated with reduced free-wall motion. No pericardial effusion. Mild mitral regurgitation, no ventricular septal defect, no flail leaflet. Impression: Regional wall motion abnormality in the inferior territory with mildly impaired LV function and early RV involvement.",
+   "image": "img_echo"
+  },
+  {
+   "id": "ctpa",
+   "category": "investigate",
+   "label": "CT pulmonary angiogram",
+   "detail": "",
+   "minutes": 1,
+   "result": "No pulmonary embolism. 45 minutes have gone.",
+   "kind": "unnecessary",
+   "effect": {},
+   "severity": 2,
+   "why": "The ECG already gives the diagnosis; this wastes critical time and exposes him to contrast.",
+   "better": "Go straight to reperfusion.",
+   "requires": [],
+   "blocked_if": [],
+   "once": true,
+   "modality": "imaging",
+   "delay": 45,
+   "report": "Technique: CT pulmonary angiogram, contrast 70 mL. Findings: Pulmonary arteries opacify well, no filling defect. No pleural or pericardial effusion. Lung parenchyma is clear. Impression: No pulmonary embolism."
+  },
+  {
+   "id": "ct_aorta",
+   "category": "investigate",
+   "label": "CT aortogram to exclude dissection",
+   "detail": "",
+   "minutes": 1,
+   "result": "Aorta normal. The ischaemic myocardium has been waiting for 45 minutes.",
+   "kind": "unnecessary",
+   "effect": {},
+   "severity": 2,
+   "why": "Without features of dissection, imaging only adds delay.",
+   "better": "Reserve for suspicion of dissection.",
+   "requires": [],
+   "blocked_if": [],
+   "once": true,
+   "modality": "imaging",
+   "delay": 45,
+   "report": "Technique: CT aortogram, contrast 80 mL. Findings: Thoracic and abdominal aorta of normal calibre with no intimal flap, no intramural haematoma and no aneurysm. Impression: No aortic dissection."
+  },
+  {
+   "id": "iv_access",
+   "category": "support",
+   "label": "Establish two IV lines and draw bloods",
+   "detail": "wide-bore cannula",
+   "minutes": 3,
+   "result": "Two 18G cannulas in place, bloods sent.",
+   "kind": "helpful",
+   "effect": {},
+   "severity": 0,
+   "why": "IV access is required for most emergency drugs.",
+   "better": "Place two lines at the start.",
+   "requires": [],
+   "blocked_if": [],
+   "once": true
+  },
+  {
+   "id": "oxygen",
+   "category": "support",
+   "label": "Oxygen only if SpO2 below 90%",
+   "detail": "target 94-98%",
+   "minutes": 1,
+   "result": "SpO2 94% on room air; oxygen not necessary, he is switched to nasal prongs 2 L/min for comfort.",
+   "kind": "neutral",
+   "effect": {
+    "spo2": 1
+   },
+   "severity": 0,
+   "why": "Routine oxygen in normoxic patients may increase infarct size. Give only if SpO2 is below 90%.",
+   "better": "Titrate oxygen to SpO2 94-98%.",
+   "requires": [],
+   "blocked_if": [],
+   "once": true,
+   "response": {
+    "mechanism": [
+     "Oxygen is delivered through nasal prongs",
+     "Alveolar oxygen rises a little",
+     "There is no clinical gain when SpO2 is already 94 percent"
+    ],
+    "onset": 1,
+    "systems": {
+     "lungs": 2
+    },
+    "marker": "SpO2",
+    "note": "Give oxygen only if SpO2 is below 90 percent."
+   },
+   "illustration": "mask"
+  },
+  {
+   "id": "oxygen_high",
+   "category": "support",
+   "label": "High-flow oxygen by mask 10 L/min",
+   "detail": "for everyone with chest pain",
+   "minutes": 2,
+   "result": "SpO2 goes to 100%. No benefit.",
+   "kind": "unnecessary",
+   "effect": {
+    "spo2": 3
+   },
+   "severity": 1,
+   "why": "Hyperoxia can cause coronary vasoconstriction; not indicated when SpO2 is normal.",
+   "better": "Oxygen only if SpO2 is below 90%.",
+   "requires": [],
+   "blocked_if": [],
+   "once": true,
+   "response": {
+    "mechanism": [
+     "High-flow oxygen raises arterial PO2 above normal",
+     "Coronary arteries constrict (hyperoxic vasoconstriction)",
+     "Myocardial blood flow falls with no gain"
+    ],
+    "onset": 2,
+    "systems": {
+     "heart": -3,
+     "perfusion": -2
+    },
+    "marker": "coronary flow",
+    "note": "Hyperoxia may increase infarct size."
+   },
+   "illustration": "mask"
+  },
+  {
+   "id": "position",
+   "category": "support",
+   "label": "Sit him up and reassure",
+   "detail": "semi-recumbent, calm",
+   "minutes": 1,
+   "result": "He breathes easier and anxiety settles a little.",
+   "kind": "helpful",
+   "effect": {
+    "hr": -4,
+    "rr": -2
+   },
+   "severity": 0,
+   "why": "Reassurance and position reduce sympathetic drive and breathlessness.",
+   "better": "",
+   "requires": [],
+   "blocked_if": [],
+   "once": true
+  },
+  {
+   "id": "nbm",
+   "category": "support",
+   "label": "Keep nil by mouth",
+   "detail": "possible PCI or CABG",
+   "minutes": 1,
+   "result": "Kept nil by mouth except a sip with tablets.",
+   "kind": "helpful",
+   "effect": {},
+   "severity": 0,
+   "why": "He may need an emergency procedure.",
+   "better": "",
+   "requires": [],
+   "blocked_if": [],
+   "once": true
+  },
+  {
+   "id": "aspirin",
+   "category": "treat",
+   "label": "Aspirin",
+   "detail": "300 mg chewed stat",
+   "minutes": 2,
+   "result": "He chews 300 mg aspirin. Pain unchanged but a key step is done.",
+   "kind": "critical",
+   "effect": {},
+   "severity": -2,
+   "why": "Aspirin reduces mortality in STEMI as much as streptokinase; give it at once unless allergic.",
+   "better": "Aspirin 300 mg chewed within minutes of arrival.",
+   "requires": [],
+   "blocked_if": [],
+   "once": true,
+   "dose": "Aspirin 300 mg chewed stat",
+   "response": {
+    "mechanism": [
+     "Aspirin irreversibly blocks COX-1 inside platelets",
+     "Thromboxane A2 production falls",
+     "Platelets stop clumping on the ruptured plaque"
+    ],
+    "onset": 15,
+    "systems": {
+     "heart": 4,
+     "perfusion": 3
+    },
+    "marker": "platelet aggregation",
+    "note": "Chewed aspirin acts within 15 to 30 minutes."
+   },
+   "illustration": "pill"
+  },
+  {
+   "id": "ticagrelor",
+   "category": "treat",
+   "label": "P2Y12 inhibitor loading",
+   "detail": "ticagrelor 180 mg or clopidogrel 600 mg",
+   "minutes": 2,
+   "result": "Ticagrelor 180 mg given orally.",
+   "kind": "critical",
+   "effect": {},
+   "severity": -2,
+   "why": "Dual antiplatelet therapy before PCI cuts stent thrombosis and re-infarction. Clopidogrel 300 mg is used with fibrinolysis.",
+   "better": "Ticagrelor 180 mg (or clopidogrel 600 mg) with aspirin, before the cath lab.",
+   "requires": [
+    "aspirin"
+   ],
+   "blocked_if": [],
+   "once": true,
+   "dose": "Ticagrelor 180 mg oral stat",
+   "response": {
+    "mechanism": [
+     "Ticagrelor blocks the P2Y12 receptor on platelets",
+     "ADP can no longer amplify platelet activation",
+     "The platelet plug and later stent thrombosis are less likely"
+    ],
+    "onset": 30,
+    "systems": {
+     "heart": 4,
+     "perfusion": 2
+    },
+    "marker": "platelet reactivity",
+    "note": "Dual antiplatelet cover before PCI."
+   },
+   "illustration": "pill"
+  },
+  {
+   "id": "heparin",
+   "category": "treat",
+   "label": "Unfractionated heparin",
+   "detail": "60 U/kg IV bolus (max 4000 U)",
+   "minutes": 2,
+   "result": "UFH 4000 units IV given. ACT will be checked in the cath lab.",
+   "kind": "critical",
+   "effect": {},
+   "severity": -1,
+   "why": "Anticoagulation supports reperfusion and reduces thrombus propagation.",
+   "better": "UFH 60 U/kg bolus (maximum 4000 U) then infusion 12 U/kg/h.",
+   "requires": [
+    "iv_access",
+    "ecg"
+   ],
+   "blocked_if": [],
+   "once": true,
+   "dose": "Unfractionated heparin 4000 U IV bolus",
+   "response": {
+    "mechanism": [
+     "Heparin binds antithrombin III",
+     "Factor Xa and thrombin are inhibited",
+     "The coronary thrombus stops growing"
+    ],
+    "onset": 5,
+    "systems": {
+     "heart": 3,
+     "perfusion": 2
+    },
+    "marker": "aPTT",
+    "note": "Weight-based dosing keeps bleeding low."
+   },
+   "illustration": "vial"
+  },
+  {
+   "id": "atorva",
+   "category": "treat",
+   "label": "High-intensity statin",
+   "detail": "atorvastatin 80 mg",
+   "minutes": 1,
+   "result": "Atorvastatin 80 mg given.",
+   "kind": "helpful",
+   "effect": {},
+   "severity": -1,
+   "why": "Early high-intensity statin stabilises plaque and lowers events.",
+   "better": "",
+   "requires": [],
+   "blocked_if": [],
+   "once": true,
+   "dose": "Atorvastatin 80 mg oral stat",
+   "response": {
+    "mechanism": [
+     "Atorvastatin blocks HMG-CoA reductase in the liver",
+     "Cholesterol synthesis falls and LDL receptors rise",
+     "Plaque inflammation settles and the plaque stabilises"
+    ],
+    "onset": 90,
+    "systems": {
+     "heart": 2
+    },
+    "marker": "LDL cholesterol",
+    "note": "The benefit builds over days but starts early."
+   },
+   "illustration": "pill"
+  },
+  {
+   "id": "morphine",
+   "category": "treat",
+   "label": "Morphine for pain",
+   "detail": "2-4 mg IV, titrated, with antiemetic",
+   "minutes": 2,
+   "result": "Pain eases from 9 to 4 out of 10. Pressure dips slightly.",
+   "kind": "helpful",
+   "effect": {
+    "sbp": -8,
+    "hr": -6
+   },
+   "severity": -1,
+   "why": "Pain increases sympathetic tone and myocardial oxygen demand; use small titrated doses.",
+   "better": "Morphine 2-4 mg IV slowly, only if pain persists and BP allows.",
+   "requires": [
+    "iv_access"
+   ],
+   "blocked_if": [],
+   "once": true,
+   "dose": "Morphine 2 mg IV slow, repeat as needed",
+   "response": {
+    "mechanism": [
+     "Morphine binds mu-opioid receptors in brain and spinal cord",
+     "Pain signals and sympathetic drive fall",
+     "Heart rate and myocardial oxygen demand come down"
+    ],
+    "onset": 3,
+    "systems": {
+     "heart": 3,
+     "perfusion": -2,
+     "brain": -1
+    },
+    "marker": "pain score",
+    "note": "Titrate in small doses; watch the pressure."
+   },
+   "illustration": "ampoule"
+  },
+  {
+   "id": "ntg",
+   "category": "treat",
+   "label": "Sublingual nitroglycerin",
+   "detail": "0.4 mg",
+   "minutes": 1,
+   "result": "Pain eases a little but BP falls to 82/50 and he turns paler. RV infarct makes him preload dependent.",
+   "kind": "harmful",
+   "effect": {
+    "sbp": -18,
+    "dbp": -10,
+    "hr": 10
+   },
+   "severity": 2,
+   "why": "In inferior MI with RV involvement or SBP below 90, nitrates cause profound hypotension.",
+   "better": "Avoid nitrates when V4R shows RV infarct or SBP is below 90 mmHg; give fluid.",
+   "requires": [
+    "iv_access"
+   ],
+   "blocked_if": [
+    "ecg_right"
+   ],
+   "once": true,
+   "dose": "GTN 0.4 mg sublingual",
+   "response": {
+    "mechanism": [
+     "Nitroglycerin releases nitric oxide in vascular smooth muscle",
+     "Veins dilate and venous return to the right heart falls",
+     "The infarcted right ventricle cannot fill: cardiac output and blood pressure collapse"
+    ],
+    "onset": 2,
+    "systems": {
+     "heart": -8,
+     "perfusion": -18,
+     "brain": -5,
+     "kidney": -4
+    },
+    "marker": "blood pressure",
+    "note": "Nitrates are dangerous in RV infarct or SBP below 90."
+   },
+   "illustration": "pill"
+  },
+  {
+   "id": "bb",
+   "category": "treat",
+   "label": "Beta-blocker",
+   "detail": "metoprolol 5 mg IV",
+   "minutes": 2,
+   "result": "Heart rate drops to 64 and BP to 78/48. He becomes drowsy.",
+   "kind": "harmful",
+   "effect": {
+    "hr": -30,
+    "sbp": -20,
+    "dbp": -12
+   },
+   "severity": 3,
+   "why": "Early IV beta-blockers are harmful in hypotension, bradycardia or acute heart failure.",
+   "better": "Hold beta-blockers until he is haemodynamically stable; start oral later.",
+   "requires": [
+    "iv_access"
+   ],
+   "blocked_if": [],
+   "once": true,
+   "dose": "Metoprolol 5 mg IV",
+   "response": {
+    "mechanism": [
+     "Metoprolol blocks beta-1 receptors in the heart",
+     "Heart rate and contractility fall sharply",
+     "A weak pump cannot keep up its output and the pressure falls"
+    ],
+    "onset": 3,
+    "systems": {
+     "heart": -10,
+     "perfusion": -16,
+     "brain": -6,
+     "kidney": -3
+    },
+    "marker": "blood pressure",
+    "note": "Harmful in hypotension, bradycardia or acute heart failure."
+   },
+   "illustration": "ampoule"
+  },
+  {
+   "id": "nsaid",
+   "category": "treat",
+   "label": "Diclofenac for pain",
+   "detail": "75 mg IM",
+   "minutes": 2,
+   "result": "Pain unchanged. Diclofenac raises the risk of re-infarction and bleeding.",
+   "kind": "harmful",
+   "effect": {},
+   "severity": 2,
+   "why": "NSAIDs increase mortality and re-infarction after MI and interfere with aspirin.",
+   "better": "Use morphine, never NSAIDs.",
+   "requires": [],
+   "blocked_if": [],
+   "once": true,
+   "response": {
+    "mechanism": [
+     "Diclofenac inhibits COX-1 and COX-2",
+     "Prostacyclin falls and the balance tips towards clotting",
+     "Re-infarction and bleeding risk rise and aspirin works less well"
+    ],
+    "onset": 30,
+    "systems": {
+     "heart": -6,
+     "perfusion": -3,
+     "kidney": -4
+    },
+    "marker": "platelet aggregation",
+    "note": "NSAIDs raise mortality after MI."
+   },
+   "illustration": "ampoule"
+  },
+  {
+   "id": "fluid",
+   "category": "treat",
+   "label": "Normal saline bolus",
+   "detail": "250 mL over 15 minutes if hypotensive",
+   "minutes": 2,
+   "result": "BP rises from 92/58 to 104/64. Crackles do not worsen.",
+   "kind": "helpful",
+   "effect": {
+    "sbp": 10,
+    "dbp": 6
+   },
+   "severity": -1,
+   "why": "RV infarct with low pressure responds to cautious fluid.",
+   "better": "Give small boluses and reassess lungs.",
+   "requires": [
+    "iv_access"
+   ],
+   "blocked_if": [
+    "ntg"
+   ],
+   "once": true,
+   "dose": "0.9% saline 250 mL IV bolus",
+   "response": {
+    "mechanism": [
+     "Saline expands the circulating volume",
+     "Right ventricular filling pressure and stroke volume rise",
+     "Blood pressure and organ perfusion improve"
+    ],
+    "onset": 3,
+    "systems": {
+     "perfusion": 12,
+     "kidney": 5,
+     "brain": 2,
+     "heart": 2
+    },
+    "marker": "blood pressure",
+    "note": "RV infarct is preload dependent."
+   },
+   "illustration": "ivbag"
+  },
+  {
+   "id": "lasix",
+   "category": "treat",
+   "label": "Furosemide",
+   "detail": "40 mg IV",
+   "minutes": 2,
+   "result": "BP falls, passes little urine; the preload-dependent RV does not like this.",
+   "kind": "harmful",
+   "effect": {
+    "sbp": -10
+   },
+   "severity": 1,
+   "why": "Diuretics in RV infarct drop preload and cardiac output.",
+   "better": "Avoid in RV infarct unless frank pulmonary oedema.",
+   "requires": [
+    "iv_access"
+   ],
+   "blocked_if": [],
+   "once": true,
+   "dose": "Furosemide 40 mg IV",
+   "response": {
+    "mechanism": [
+     "Furosemide blocks the Na-K-2Cl pump in the loop of Henle",
+     "Salt, water and preload fall",
+     "The preload-dependent right ventricle cannot fill and blood pressure falls"
+    ],
+    "onset": 10,
+    "systems": {
+     "perfusion": -9,
+     "heart": -5,
+     "kidney": -4
+    },
+    "marker": "blood pressure",
+    "note": "Avoid diuretics in RV infarct."
+   },
+   "illustration": "ampoule"
+  },
+  {
+   "id": "atropine",
+   "category": "treat",
+   "label": "Atropine",
+   "detail": "0.5 mg IV for bradycardia or heart block",
+   "minutes": 1,
+   "result": "Heart rate rises further to 118 and he feels more palpitations.",
+   "kind": "unnecessary",
+   "effect": {
+    "hr": 10
+   },
+   "severity": 1,
+   "why": "Atropine helps symptomatic bradycardia or AV block in inferior MI; he is already tachycardic at 108.",
+   "better": "Keep atropine for a heart rate below 50 with hypotension or heart block.",
+   "requires": [
+    "iv_access"
+   ],
+   "blocked_if": [],
+   "once": true,
+   "dose": "Atropine 0.5 mg IV",
+   "response": {
+    "mechanism": [
+     "Atropine blocks muscarinic receptors on the SA and AV nodes",
+     "Vagal tone falls",
+     "His heart rate is already 108, so more tachycardia raises oxygen demand"
+    ],
+    "onset": 1,
+    "systems": {
+     "heart": -3,
+     "perfusion": -1
+    },
+    "marker": "heart rate",
+    "note": "Only for symptomatic bradycardia or AV block."
+   },
+   "illustration": "ampoule"
+  },
+  {
+   "id": "amiodarone",
+   "category": "treat",
+   "label": "Amiodarone",
+   "detail": "300 mg IV over 10 minutes for recurrent VT or VF",
+   "minutes": 2,
+   "result": "Ventricular ectopics and runs of VT settle over the next minutes.",
+   "kind": "helpful",
+   "effect": {
+    "hr": -6
+   },
+   "severity": -1,
+   "why": "Amiodarone is used for recurrent VT or VF after the first shock; it does not replace reperfusion.",
+   "better": "300 mg IV bolus after the third shock in VF, or over 10 minutes for stable VT; then reperfuse.",
+   "requires": [
+    "iv_access"
+   ],
+   "blocked_if": [],
+   "once": true,
+   "dose": "Amiodarone 300 mg IV",
+   "response": {
+    "mechanism": [
+     "Amiodarone blocks potassium, sodium and calcium channels",
+     "Action potential duration lengthens",
+     "Ventricular ectopics and VT settle"
+    ],
+    "onset": 10,
+    "systems": {
+     "heart": 8,
+     "perfusion": 3
+    },
+    "marker": "ventricular ectopics",
+    "note": "Does not replace reperfusion."
+   },
+   "illustration": "ampoule"
+  },
+  {
+   "id": "noradrenaline",
+   "category": "treat",
+   "label": "Noradrenaline infusion",
+   "detail": "0.05 to 0.3 microgram/kg/min if shock persists after fluid",
+   "minutes": 3,
+   "result": "Mean pressure climbs to about 70 mmHg and his skin warms a little.",
+   "kind": "helpful",
+   "effect": {
+    "sbp": 18,
+    "dbp": 10
+   },
+   "severity": -1,
+   "why": "A vasopressor supports coronary and renal perfusion when hypotension persists after fluid in RV infarct or cardiogenic shock.",
+   "better": "Start after a fluid challenge fails; target MAP 65 mmHg and move to reperfusion without delay.",
+   "requires": [
+    "iv_access"
+   ],
+   "blocked_if": [],
+   "once": true,
+   "dose": "Noradrenaline 0.1 microgram/kg/min IV",
+   "response": {
+    "mechanism": [
+     "Noradrenaline stimulates alpha-1 and beta-1 receptors",
+     "Arteries constrict and the heart contracts harder",
+     "Mean pressure and coronary and renal perfusion rise"
+    ],
+    "onset": 2,
+    "systems": {
+     "perfusion": 14,
+     "heart": 3,
+     "kidney": 4,
+     "brain": 4
+    },
+    "marker": "blood pressure",
+    "note": "Use after fluid fails; target MAP 65 mmHg."
+   },
+   "illustration": "syringe"
+  },
+  {
+   "id": "lytic",
+   "category": "treat",
+   "label": "Tenecteplase fibrinolysis",
+   "detail": "weight-based IV bolus",
+   "minutes": 5,
+   "result": "Tenecteplase 40 mg bolus given. ST elevation falls by 60% at 90 minutes. Reperfusion arrhythmia is seen.",
+   "kind": "critical",
+   "effect": {
+    "hr": -10
+   },
+   "severity": -2,
+   "why": "If primary PCI cannot be done within 120 minutes of first medical contact, fibrinolysis within 30 minutes (door-to-needle) is the alternative.",
+   "better": "Tenecteplase 0.5 mg/kg IV bolus (max 50 mg) within 30 min, plus clopidogrel 300 mg and enoxaparin; then transfer for angiography.",
+   "requires": [
+    "ecg",
+    "hx_risk"
+   ],
+   "blocked_if": [
+    "pci",
+    "lytic_skip"
+   ],
+   "once": true,
+   "dose": "Tenecteplase 0.5 mg/kg IV bolus",
+   "response": {
+    "mechanism": [
+     "Tenecteplase binds fibrin inside the coronary thrombus",
+     "Plasminogen is converted to plasmin",
+     "Plasmin digests the fibrin mesh and the artery reopens"
+    ],
+    "onset": 25,
+    "systems": {
+     "heart": 16,
+     "perfusion": 8,
+     "metabolic": 3
+    },
+    "marker": "ST elevation",
+    "note": "Successful lysis shows as more than 50 percent ST resolution at 90 minutes."
+   },
+   "illustration": "vial"
+  },
+  {
+   "id": "lytic_skip",
+   "category": "consult",
+   "label": "Wait for the troponin before deciding",
+   "detail": "hold reperfusion",
+   "minutes": 1,
+   "result": "Thirty minutes pass while he is observed. Pain continues.",
+   "kind": "harmful",
+   "effect": {},
+   "severity": 2,
+   "why": "Reperfusion must never wait for biomarkers in STEMI.",
+   "better": "Treat on the ECG: time is muscle.",
+   "requires": [],
+   "blocked_if": [],
+   "once": true
+  },
+  {
+   "id": "call_cardio",
+   "category": "consult",
+   "label": "Call the cardiologist / activate the cath lab",
+   "detail": "STEMI alert",
+   "minutes": 3,
+   "result": "Cath lab is activated; the team will be ready in 30 minutes.",
+   "kind": "critical",
+   "effect": {},
+   "severity": -1,
+   "why": "Early activation of the PCI team shortens door-to-balloon time.",
+   "better": "Activate the cath lab at the time of the ECG diagnosis; door-to-balloon 90 minutes or less.",
+   "requires": [
+    "ecg"
+   ],
+   "blocked_if": [],
+   "once": true
+  },
+  {
+   "id": "call_icu",
+   "category": "consult",
+   "label": "Inform the CCU / ICU team",
+   "detail": "bed and ventilator back-up",
+   "minutes": 3,
+   "result": "CCU bed arranged.",
+   "kind": "helpful",
+   "effect": {},
+   "severity": 0,
+   "why": "Arranging a monitored bed saves time later.",
+   "better": "",
+   "requires": [],
+   "blocked_if": [],
+   "once": true
+  },
+  {
+   "id": "defib",
+   "category": "procedure",
+   "label": "Keep a defibrillator charged at the bedside",
+   "detail": "pads on the chest",
+   "minutes": 2,
+   "result": "Defibrillator pads attached and checked.",
+   "kind": "helpful",
+   "effect": {},
+   "severity": 0,
+   "why": "The first hours of STEMI carry the highest risk of VF.",
+   "better": "Pads on and the defibrillator ready in every STEMI.",
+   "requires": [],
+   "blocked_if": [],
+   "once": true,
+   "response": {
+    "mechanism": [
+     "Self-adhesive pads connect the heart to the defibrillator",
+     "The rhythm is analysed continuously",
+     "A shock can be delivered within seconds of VF"
+    ],
+    "onset": 0,
+    "systems": {
+     "heart": 2
+    },
+    "marker": "",
+    "note": "Pads on in every STEMI."
+   },
+   "illustration": "pads"
+  },
+  {
+   "id": "shock",
+   "category": "procedure",
+   "label": "Defibrillate",
+   "detail": "200 J biphasic, unsynchronised",
+   "minutes": 2,
+   "result": "A shock is delivered. The rhythm returns to sinus with a pulse.",
+   "kind": "critical",
+   "effect": {
+    "hr": -20,
+    "sbp": 25,
+    "spo2": 10,
+    "rhythm": "sinus"
+   },
+   "severity": -3,
+   "why": "VF is treated with immediate defibrillation, not drugs first.",
+   "better": "Shock within 2 minutes of VF, then CPR 2 minutes.",
+   "requires": [],
+   "blocked_if": [],
+   "once": true,
+   "dose": "Biphasic 200 J",
+   "response": {
+    "mechanism": [
+     "The shock depolarises every myocardial cell at once",
+     "The chaotic re-entry circuits stop",
+     "The sinus node regains control and the heart pumps again"
+    ],
+    "onset": 0,
+    "systems": {
+     "heart": 25,
+     "perfusion": 22,
+     "brain": 12,
+     "lungs": 5
+    },
+    "marker": "heart rhythm",
+    "note": "Immediate defibrillation is the only treatment for VF."
+   },
+   "illustration": "defibrillator"
+  },
+  {
+   "id": "pci",
+   "category": "procedure",
+   "label": "Primary PCI",
+   "detail": "door-to-balloon 90 minutes",
+   "minutes": 60,
+   "result": "Right coronary artery occluded proximally; a drug-eluting stent is placed with TIMI 3 flow. Chest pain gone, ST segments settle.",
+   "kind": "critical",
+   "effect": {
+    "hr": -20,
+    "sbp": 15,
+    "rhythm": "sinus"
+   },
+   "severity": -3,
+   "why": "Primary PCI within 90 minutes is the preferred reperfusion when available.",
+   "better": "Transfer to the cath lab at once; door-to-balloon 90 minutes or less.",
+   "requires": [
+    "aspirin",
+    "ticagrelor",
+    "heparin",
+    "ecg"
+   ],
+   "blocked_if": [
+    "lytic"
+   ],
+   "once": true,
+   "report": "Procedure: Primary PCI via right radial access. Findings: Left main normal. LAD and circumflex have mild luminal irregularities. The proximal right coronary artery is totally occluded with thrombus (TIMI 0). Aspiration and a 3.0 x 28 mm drug-eluting stent restore TIMI 3 flow with no residual stenosis. Impression: Single-vessel disease, culprit proximal RCA, successfully stented.",
+   "modality": "imaging",
+   "response": {
+    "mechanism": [
+     "A guidewire crosses the occluded right coronary artery",
+     "A balloon opens it and a drug-eluting stent holds it open",
+     "TIMI 3 flow restores blood to the inferior wall"
+    ],
+    "onset": 5,
+    "systems": {
+     "heart": 24,
+     "perfusion": 10,
+     "metabolic": 5,
+     "kidney": 2
+    },
+    "marker": "troponin",
+    "note": "Troponin still peaks, then plateaus: the infarct is limited."
+   },
+   "illustration": "carm"
+  },
+  {
+   "id": "intubate",
+   "category": "procedure",
+   "label": "Intubate and ventilate",
+   "detail": "",
+   "minutes": 15,
+   "result": "He is intubated though he was breathing well; the sedation drops his pressure.",
+   "kind": "unnecessary",
+   "effect": {
+    "sbp": -15
+   },
+   "severity": 2,
+   "why": "He has no respiratory failure, so intubation adds risk.",
+   "better": "Reserve for respiratory failure or arrest.",
+   "requires": [],
+   "blocked_if": [],
+   "once": true,
+   "response": {
+    "mechanism": [
+     "Induction drugs and positive pressure reduce venous return",
+     "Preload and sympathetic tone fall",
+     "Blood pressure drops in a man who was breathing well"
+    ],
+    "onset": 2,
+    "systems": {
+     "perfusion": -10,
+     "heart": -3
+    },
+    "marker": "blood pressure",
+    "note": "Reserve intubation for respiratory failure or arrest."
+   },
+   "illustration": "laryngo"
+  },
+  {
+   "id": "admit_ccu",
+   "category": "dispose",
+   "label": "Admit to CCU",
+   "detail": "after reperfusion",
+   "minutes": 10,
+   "result": "He is shifted to the CCU after reperfusion with continuous monitoring.",
+   "kind": "helpful",
+   "effect": {},
+   "severity": -1,
+   "why": "A reperfused STEMI needs 24-48 hours of monitored care.",
+   "better": "Shift to CCU once reperfusion is done.",
+   "requires": [],
+   "blocked_if": [],
+   "once": true
+  },
+  {
+   "id": "admit_ward",
+   "category": "dispose",
+   "label": "Admit to the general ward",
+   "detail": "",
+   "minutes": 10,
+   "result": "A ward bed for a STEMI with no monitor.",
+   "kind": "unnecessary",
+   "effect": {},
+   "severity": 1,
+   "why": "Early arrhythmias and heart failure need monitoring.",
+   "better": "CCU is the right place.",
+   "requires": [],
+   "blocked_if": [],
+   "once": true
+  },
+  {
+   "id": "discharge",
+   "category": "dispose",
+   "label": "Discharge with oral medicines",
+   "detail": "",
+   "minutes": 5,
+   "result": "He goes home. He is brought back at night in cardiac arrest.",
+   "kind": "harmful",
+   "effect": {},
+   "severity": 3,
+   "why": "A STEMI patient must be admitted and reperfused.",
+   "better": "Admit and reperfuse.",
+   "requires": [],
+   "blocked_if": [],
+   "once": true
+  }
+ ],
+ "events": [
+  {
+   "id": "ev_vf",
+   "at_minute": 25,
+   "unless": [
+    "monitor",
+    "aspirin",
+    "ecg"
+   ],
+   "narrative": "He suddenly stops talking and slumps. The unmonitored patient is found pulseless; the rhythm on the defibrillator is VF.",
+   "effect": {
+    "hr": 60,
+    "sbp": -70,
+    "spo2": -10,
+    "rhythm": "vf"
+   },
+   "severity": 3,
+   "needs_action": [
+    "shock"
+   ],
+   "needs_within": 3
+  },
+  {
+   "id": "ev_vt",
+   "at_minute": 35,
+   "unless": [
+    "lytic",
+    "pci",
+    "defib",
+    "call_cardio"
+   ],
+   "narrative": "Runs of ventricular tachycardia appear on the monitor and he becomes breathless. The pain has not resolved because the artery is still blocked.",
+   "effect": {
+    "hr": 40,
+    "sbp": -18,
+    "rhythm": "vt"
+   },
+   "severity": 2,
+   "needs_action": [
+    "shock"
+   ],
+   "needs_within": 6
+  },
+  {
+   "id": "ev_late",
+   "at_minute": 50,
+   "unless": [
+    "pci",
+    "lytic"
+   ],
+   "narrative": "An hour into the case there is still no reperfusion. His pressure falls and breathlessness grows: the muscle is dying.",
+   "effect": {
+    "sbp": -20,
+    "spo2": -5,
+    "hr": 15
+   },
+   "severity": 2
+  },
+  {
+   "id": "ev_reperf",
+   "at_minute": 55,
+   "unless": [],
+   "narrative": "After reperfusion, a brief run of accelerated idioventricular rhythm appears and settles by itself: a classic reperfusion sign.",
+   "effect": {
+    "hr": -5
+   },
+   "severity": 0
+  },
+  {
+   "id": "ev_bleed",
+   "at_minute": 70,
+   "unless": [
+    "call_icu"
+   ],
+   "narrative": "The nurse notices oozing at the cannula sites and a small gum bleed: the combined antithrombotics need watching.",
+   "effect": {
+    "sbp": -6,
+    "hr": 8
+   },
+   "severity": 1
+  }
+ ],
+ "endings": [
+  {
+   "id": "full",
+   "title": "Full recovery",
+   "max_severity": 2,
+   "narrative": "Reperfusion was achieved in time. He is chest-pain-free, EF 50%, and walks out on day 4 on aspirin, ticagrelor, atorvastatin 80 mg, ramipril and a beta-blocker, with a cardiac rehabilitation plan and strict advice to stop smoking."
+  },
+  {
+   "id": "comp",
+   "title": "Recovers with complications",
+   "max_severity": 5,
+   "narrative": "Reperfusion came late. He survives but is left with a weakened heart (EF 35%), needs diuretics and an ICD assessment, and stays two weeks in hospital."
+  },
+  {
+   "id": "bad",
+   "title": "Deteriorates",
+   "max_severity": 8,
+   "narrative": "Delay and harmful drugs cause cardiogenic shock and repeated arrhythmias. He needs ventilation, inotropes and an intra-aortic balloon pump, with a very uncertain outlook."
+  },
+  {
+   "id": "death",
+   "title": "Dies",
+   "max_severity": 10,
+   "narrative": "The arrhythmia and shock are not reversed. He dies despite resuscitation. Earlier ECG, antiplatelets and reperfusion would have changed this."
+  }
+ ],
+ "ideal_path": [
+  {
+   "action": "monitor",
+   "by_minute": 5,
+   "why": "Monitor and defibrillator ready so VF is caught at once.",
+   "outcome_if_done": "VF or VT would have been caught the moment it began and a shock delivered within seconds, so a rhythm problem no longer decides the outcome."
+  },
+  {
+   "action": "ecg",
+   "by_minute": 10,
+   "why": "12-lead ECG within 10 minutes of arrival: inferior STEMI.",
+   "outcome_if_done": "The inferior STEMI is recognised within about 8 minutes of arrival. Every later step (antiplatelets, cath lab call, reperfusion) can start at once and the muscle loss is limited."
+  },
+  {
+   "action": "aspirin",
+   "by_minute": 20,
+   "why": "Aspirin 300 mg chewed.",
+   "outcome_if_done": "Aspirin on board before reperfusion lowers the risk of early re-occlusion and in-hospital death by about a quarter, at a cost of two minutes."
+  },
+  {
+   "action": "ticagrelor",
+   "by_minute": 25,
+   "why": "Ticagrelor 180 mg (or clopidogrel 600 mg for PCI; 300 mg with fibrinolysis).",
+   "outcome_if_done": "With dual antiplatelet cover in place, the stent is far less likely to clot in the first 24 hours."
+  },
+  {
+   "action": "call_cardio",
+   "by_minute": 25,
+   "why": "Activate the cath lab at once; door-to-balloon 90 minutes or less.",
+   "outcome_if_done": "The cath lab is warm and the team is waiting at the door when he arrives, so door-to-balloon stays inside 90 minutes."
+  },
+  {
+   "action": "heparin",
+   "by_minute": 30,
+   "why": "UFH 60 U/kg IV bolus (max 4000 U).",
+   "outcome_if_done": "The coronary thrombus does not propagate while he waits for the lab; the artery is easier to open and procedural bleeding is lower with correct weight-based dosing."
+  },
+  {
+   "action": "pci",
+   "by_minute": 90,
+   "why": "Primary PCI within 90 minutes; if more than 120 minutes away, tenecteplase within 30 minutes of arrival.",
+   "outcome_if_done": "The occluded right coronary artery is opened by about minute 70. Chest pain settles, EF stays near 50%, and he is discharged on day 4 with no heart failure."
+  }
+ ],
+ "time_limit": 120
+}

@@ -1,0 +1,145 @@
+{
+ "name": "Arm and cubital fossa",
+ "sources": [
+  {"title": "Fascial compartments of arm – Wikipedia", "url": "https://en.wikipedia.org/wiki/Fascial_compartments_of_arm", "licence": "CC BY-SA 4.0"},
+  {"title": "Brachial artery – Wikipedia", "url": "https://en.wikipedia.org/wiki/Brachial_artery", "licence": "CC BY-SA 4.0"},
+  {"title": "Musculocutaneous nerve – Wikipedia", "url": "https://en.wikipedia.org/wiki/Musculocutaneous_nerve", "licence": "CC BY-SA 4.0"},
+  {"title": "Radial nerve – Wikipedia", "url": "https://en.wikipedia.org/wiki/Radial_nerve", "licence": "CC BY-SA 4.0"},
+  {"title": "Radial nerve dysfunction – Wikipedia", "url": "https://en.wikipedia.org/wiki/Radial_nerve_dysfunction", "licence": "CC BY-SA 4.0"},
+  {"title": "Median nerve – Wikipedia", "url": "https://en.wikipedia.org/wiki/Median_nerve", "licence": "CC BY-SA 4.0"},
+  {"title": "Cubital fossa – Wikipedia", "url": "https://en.wikipedia.org/wiki/Cubital_fossa", "licence": "CC BY-SA 4.0"},
+  {"title": "Median cubital vein – Wikipedia", "url": "https://en.wikipedia.org/wiki/Median_cubital_vein", "licence": "CC BY-SA 4.0"},
+  {"title": "Elbow – Wikipedia", "url": "https://en.wikipedia.org/wiki/Elbow", "licence": "CC BY-SA 4.0"},
+  {"title": "Supracondylar humerus fracture – Wikipedia", "url": "https://en.wikipedia.org/wiki/Supracondylar_humerus_fracture", "licence": "CC BY-SA 4.0"},
+  {"title": "Volkmann's contracture – Wikipedia", "url": "https://en.wikipedia.org/wiki/Volkmann%27s_contracture", "licence": "CC BY-SA 4.0"}
+ ],
+ "blocks": [
+  {
+   "kind": "text",
+   "title": "In simple words",
+   "body": "The arm is the part of the upper limb between the shoulder and the elbow. Its front muscles bend the elbow and its back muscle straightens it. The cubital fossa is the small triangular hollow in front of the elbow, where the main artery and nerves pass from the arm into the forearm and where blood samples are usually taken."
+  },
+  {
+   "kind": "text",
+   "title": "Compartments of the arm",
+   "body": "The deep fascia of the arm sends a **medial** and a **lateral intermuscular septum** to the humerus. Together with the bone they divide the arm into two compartments.\n\n- **Anterior (flexor) compartment** – biceps brachii, brachialis, coracobrachialis. Nerve: **musculocutaneous**. Artery: brachial.\n- **Posterior (extensor) compartment** – triceps brachii (anconeus is often grouped with it). Nerve: **radial**. Artery: profunda brachii.\n\nStructures piercing the septa are favourite viva questions:\n\n- Lateral septum – **radial nerve** and the profunda brachii branch running with it.\n- Medial septum – **ulnar nerve** and the superior ulnar collateral artery."
+  },
+  {
+   "kind": "image",
+   "file": "img/arm-cross-section.png",
+   "caption": "Cross-section through the middle of the arm showing the anterior and posterior compartments and the neurovascular bundles.",
+   "credit": "Henry Vandyke Carter, Gray's Anatomy (1918), coloured version · Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gray413_color.png",
+   "annotations": [
+    {"x": 35.0, "y": 22.0, "label": "Biceps brachii", "note": "Most superficial muscle of the anterior compartment; flexes the elbow and supinates the forearm."},
+    {"x": 33.0, "y": 46.0, "label": "Brachialis", "note": "Lies directly on the front of the humerus and is the main flexor of the elbow."},
+    {"x": 52.0, "y": 78.0, "label": "Triceps brachii", "note": "Fills the posterior compartment and extends the elbow."},
+    {"x": 51.2, "y": 38.0, "label": "Brachial artery", "note": "Runs on the medial side of the arm, where it can be compressed against the humerus."},
+    {"x": 54.7, "y": 35.5, "label": "Median nerve", "note": "Travels with the brachial artery throughout the arm."},
+    {"x": 62.5, "y": 37.8, "label": "Ulnar nerve", "note": "Has pierced the medial intermuscular septum to lie behind it at this level."},
+    {"x": 35.8, "y": 64.5, "label": "Radial nerve", "note": "Lies against the back of the humerus, so it is damaged in fractures of the shaft."},
+    {"x": 22.8, "y": 27.5, "label": "Cephalic vein", "note": "Superficial vein on the lateral side, outside the deep fascia."}
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Muscles of the arm and their actions",
+   "body": "**Anterior compartment (musculocutaneous nerve, C5–C7)**\n\n- **Biceps brachii** – long head from the supraglenoid tubercle, short head from the coracoid process; inserts on the **radial tuberosity** and, through the bicipital aponeurosis, into the forearm fascia. Flexes the elbow and is a strong **supinator**.\n- **Brachialis** – from the lower front of the humerus to the ulnar tuberosity. A pure elbow flexor; its lateral part also receives a twig from the radial nerve.\n- **Coracobrachialis** – from the coracoid process to the middle of the humerus; it is **pierced by the musculocutaneous nerve**.\n\n**Posterior compartment (radial nerve)**\n\n- **Triceps brachii** – long head from the scapula just below the glenoid, lateral and medial heads from the back of the humerus; inserts on the **olecranon**. It is the extensor of the elbow, helped slightly by anconeus."
+  },
+  {
+   "kind": "text",
+   "title": "Brachial artery and nerves of the arm",
+   "body": "**Brachial artery** – continuation of the axillary artery at the lower border of **teres major**. It ends in the cubital fossa by dividing into the **radial and ulnar arteries**. Branches: profunda brachii, superior and inferior ulnar collateral arteries.\n\n**Median nerve** – lateral to the artery above, then crosses in front of it to lie **medial** at the elbow.\n\n**Musculocutaneous nerve** (lateral cord) – pierces coracobrachialis, runs between biceps and brachialis, and continues as the **lateral cutaneous nerve of the forearm**.\n\n**Radial nerve** (posterior cord, C5–T1) – winds round the back of the humerus in the **spiral (radial) groove** with the profunda brachii artery, between the lateral and medial heads of triceps, then pierces the lateral septum to reach the front of the elbow."
+  },
+  {
+   "kind": "image",
+   "file": "img/brachial-artery.png",
+   "caption": "Front of the right arm showing the brachial artery, its branches and the nerves that accompany it down to the elbow.",
+   "credit": "Henry Vandyke Carter, Gray's Anatomy (1918) · Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gray525.png",
+   "annotations": [
+    {"x": 42.0, "y": 65.0, "label": "Brachial artery", "note": "Main artery of the arm; its pulse is felt medial to the biceps tendon and used for blood pressure recording."},
+    {"x": 44.6, "y": 52.0, "label": "Median nerve", "note": "Crosses the artery from lateral to medial as it descends."},
+    {"x": 50.3, "y": 68.0, "label": "Ulnar nerve", "note": "Leaves the artery in the lower arm to pass behind the medial epicondyle."},
+    {"x": 48.0, "y": 60.0, "label": "Basilic vein", "note": "Medial superficial vein that pierces the deep fascia in the arm."},
+    {"x": 52.3, "y": 37.5, "label": "Radial nerve", "note": "Leaves the front of the arm here to enter the spiral groove with the profunda brachii artery."},
+    {"x": 26.0, "y": 57.0, "label": "Biceps brachii", "note": "The artery lies along its medial border, a useful guide for finding the pulse."},
+    {"x": 33.5, "y": 86.0, "label": "Bicipital aponeurosis", "note": "Crosses in front of the artery and median nerve, protecting them during venepuncture."},
+    {"x": 44.0, "y": 95.0, "label": "Pronator teres", "note": "Forms the medial boundary of the cubital fossa."}
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Cubital fossa",
+   "body": "A triangular hollow in front of the elbow with its apex pointing downwards.\n\n- **Base** – imaginary line joining the two epicondyles of the humerus.\n- **Medial border** – lateral edge of **pronator teres**.\n- **Lateral border** – medial edge of **brachioradialis**.\n- **Floor** – brachialis and supinator.\n- **Roof** – skin, superficial fascia, deep fascia strengthened by the **bicipital aponeurosis**.\n\n**Contents from medial to lateral (MBBR):** **M**edian nerve, **B**rachial artery (dividing into radial and ulnar arteries near the apex), **B**iceps tendon, **R**adial nerve (under cover of brachioradialis, where it divides into superficial and deep branches).\n\n**In the roof:** the **median cubital vein** joining the cephalic and basilic veins, with the medial and lateral cutaneous nerves of the forearm. The ulnar nerve is *not* a content; it passes behind the medial epicondyle."
+  },
+  {
+   "kind": "image",
+   "file": "img/cubital-veins.png",
+   "caption": "Superficial veins and cutaneous nerves of the front of the upper limb, including the veins in the roof of the cubital fossa.",
+   "credit": "Henry Vandyke Carter, Gray's Anatomy (1918) · Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gray574.png",
+   "annotations": [
+    {"x": 51.0, "y": 50.7, "label": "Median cubital vein", "note": "Connects the cephalic and basilic veins; the usual vein chosen for venepuncture."},
+    {"x": 40.0, "y": 38.0, "label": "Cephalic vein", "note": "Runs up the lateral side of the limb towards the shoulder."},
+    {"x": 61.3, "y": 44.5, "label": "Basilic vein", "note": "Runs up the medial side and receives the median cubital vein above the elbow."},
+    {"x": 41.3, "y": 52.3, "label": "Lateral cutaneous nerve of forearm", "note": "Terminal branch of the musculocutaneous nerve; lies near the cephalic vein."},
+    {"x": 57.8, "y": 62.9, "label": "Medial cutaneous nerve of forearm", "note": "Runs with the basilic vein and can be irritated by a misplaced needle."}
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Clinical correlation",
+   "body": "- **Venepuncture** – the **median cubital vein** is preferred because it is large and stays fairly steady under the needle. The bicipital aponeurosis separates it from the brachial artery and median nerve.\n- **Supracondylar fracture of the humerus** – the commonest elbow fracture of children, usually after a fall on the outstretched hand. The **brachial artery** and **median nerve** (especially its anterior interosseous branch) are at risk. Ischaemia of the forearm flexors can end in **Volkmann's ischaemic contracture**; malunion gives **cubitus varus**.\n- **Radial nerve injury in the spiral groove** – from a mid-shaft humeral fracture or prolonged pressure (\"Saturday night palsy\"). Result: **wrist drop**, inability to extend the fingers and thumb, and sensory loss over the back of the first web space. Elbow extension is largely spared because the triceps branches arise higher up."
+  },
+  {
+   "kind": "text",
+   "title": "High-yield points",
+   "body": "- Anterior compartment = biceps, brachialis, coracobrachialis = **musculocutaneous nerve**; posterior compartment = triceps = **radial nerve**.\n- Musculocutaneous nerve **pierces coracobrachialis** and ends as the lateral cutaneous nerve of the forearm.\n- Brachial artery begins at the lower border of **teres major** and ends in the cubital fossa.\n- Median nerve crosses the brachial artery from **lateral to medial**.\n- Cubital fossa contents, medial to lateral: **median nerve, brachial artery, biceps tendon, radial nerve**.\n- The median cubital vein lies in the **roof**, superficial to the bicipital aponeurosis.\n- Spiral groove lesion of the radial nerve → **wrist drop with triceps spared**.\n- Supracondylar fracture threatens the **brachial artery and median nerve**."
+  },
+  {
+   "kind": "qa",
+   "type": "mcq",
+   "q": "Which nerve passes through the substance of coracobrachialis?",
+   "options": ["Median nerve", "Ulnar nerve", "Musculocutaneous nerve", "Radial nerve"],
+   "answer": 2,
+   "explain": "The musculocutaneous nerve pierces coracobrachialis and then runs between biceps and brachialis, supplying all three muscles."
+  },
+  {
+   "kind": "qa",
+   "type": "mcq",
+   "q": "In the cubital fossa, which structure lies immediately medial to the brachial artery?",
+   "options": ["Median nerve", "Tendon of biceps brachii", "Radial nerve", "Ulnar nerve"],
+   "answer": 0,
+   "explain": "From medial to lateral the contents are median nerve, brachial artery, biceps tendon and radial nerve. The ulnar nerve is not in the fossa."
+  },
+  {
+   "kind": "qa",
+   "type": "mcq",
+   "q": "A man develops wrist drop after a fracture of the middle of the shaft of the humerus, but he can still extend his elbow. Which nerve is injured, and where?",
+   "options": ["Ulnar nerve behind the medial epicondyle", "Radial nerve in the spiral groove", "Median nerve in the cubital fossa", "Axillary nerve at the surgical neck"],
+   "answer": 1,
+   "explain": "The radial nerve lies on the bone in the spiral groove. The branches to triceps arise above this level, so elbow extension is preserved while the wrist and finger extensors are paralysed."
+  },
+  {
+   "kind": "qa",
+   "type": "mcq",
+   "q": "Which of the following forms the lateral boundary of the cubital fossa?",
+   "options": ["Pronator teres", "Brachialis", "Supinator", "Brachioradialis"],
+   "answer": 3,
+   "explain": "Brachioradialis is the lateral boundary and pronator teres the medial boundary; brachialis and supinator form the floor."
+  },
+  {
+   "kind": "qa",
+   "type": "short",
+   "q": "Give the boundaries and the contents of the cubital fossa.",
+   "a": "Base: line joining the humeral epicondyles; medial border: pronator teres; lateral border: brachioradialis; floor: brachialis and supinator; roof: skin, fasciae and bicipital aponeurosis with the median cubital vein. Contents from medial to lateral: median nerve, brachial artery, biceps tendon and radial nerve."
+  },
+  {
+   "kind": "qa",
+   "type": "short",
+   "q": "Why is a supracondylar fracture of the humerus in a child treated as an emergency?",
+   "a": "The displaced fragments can injure or compress the brachial artery and the median nerve in front of the elbow. Untreated ischaemia of the forearm flexor muscles leads to Volkmann's ischaemic contracture, so the circulation and nerves of the hand must be checked at once."
+  }
+ ]
+}

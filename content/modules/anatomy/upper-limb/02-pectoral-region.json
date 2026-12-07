@@ -1,0 +1,151 @@
+{
+ "name": "Pectoral region and breast",
+ "sources": [
+  {"title": "Pectoralis major – Wikipedia", "url": "https://en.wikipedia.org/wiki/Pectoralis_major", "licence": "CC BY-SA 4.0"},
+  {"title": "Pectoralis minor – Wikipedia", "url": "https://en.wikipedia.org/wiki/Pectoralis_minor", "licence": "CC BY-SA 4.0"},
+  {"title": "Serratus anterior muscle – Wikipedia", "url": "https://en.wikipedia.org/wiki/Serratus_anterior_muscle", "licence": "CC BY-SA 4.0"},
+  {"title": "Long thoracic nerve – Wikipedia", "url": "https://en.wikipedia.org/wiki/Long_thoracic_nerve", "licence": "CC BY-SA 4.0"},
+  {"title": "Winged scapula – Wikipedia", "url": "https://en.wikipedia.org/wiki/Winged_scapula", "licence": "CC BY-SA 4.0"},
+  {"title": "Clavipectoral fascia – Wikipedia", "url": "https://en.wikipedia.org/wiki/Clavipectoral_fascia", "licence": "CC BY-SA 4.0"},
+  {"title": "Breast – Wikipedia", "url": "https://en.wikipedia.org/wiki/Breast", "licence": "CC BY-SA 4.0"},
+  {"title": "Axillary lymph nodes – Wikipedia", "url": "https://en.wikipedia.org/wiki/Axillary_lymph_nodes", "licence": "CC BY-SA 4.0"},
+  {"title": "Internal thoracic artery – Wikipedia", "url": "https://en.wikipedia.org/wiki/Internal_thoracic_artery", "licence": "CC BY-SA 4.0"},
+  {"title": "Lateral thoracic artery – Wikipedia", "url": "https://en.wikipedia.org/wiki/Lateral_thoracic_artery", "licence": "CC BY-SA 4.0"},
+  {"title": "Cooper's ligaments – Wikipedia", "url": "https://en.wikipedia.org/wiki/Cooper%27s_ligaments", "licence": "CC BY-SA 4.0"},
+  {"title": "Tail of Spence – Wikipedia", "url": "https://en.wikipedia.org/wiki/Tail_of_Spence", "licence": "CC BY-SA 4.0"},
+  {"title": "Peau d'orange – Wikipedia", "url": "https://en.wikipedia.org/wiki/Peau_d%27orange", "licence": "CC BY-SA 4.0"},
+  {"title": "Gray's Anatomy (1918) plates 410, 411, 607 – Wikimedia Commons", "url": "https://commons.wikimedia.org/wiki/Category:Gray%27s_Anatomy_plates", "licence": "Public domain"}
+ ],
+ "blocks": [
+  {
+   "kind": "text",
+   "title": "In simple words",
+   "body": "The pectoral region is the front of the chest, where muscles join the upper limb to the trunk. The big fan-shaped pectoralis major lies on top; under it are the small pectoralis minor and a sheet of fascia, and round the side of the chest is the serratus anterior. The breast sits in the fat in front of these muscles, and its lymph drains mostly to the armpit, which is why the armpit is examined in breast cancer."
+  },
+  {
+   "kind": "text",
+   "title": "Pectoralis major",
+   "body": "A thick, fan-shaped muscle forming the bulk of the chest and the **anterior wall of the axilla**.\n\n- **Origin:** *clavicular head* from the front of the **medial half of the clavicle**; *sternocostal head* from the front of the sternum, the upper costal cartilages and the aponeurosis of the external oblique.\n- **Insertion:** by a two-layered tendon into the **lateral lip of the bicipital groove** of the humerus.\n- **Nerve supply:** **medial and lateral pectoral nerves** (a dual supply; clavicular head C5, C6; sternocostal head C7, C8, T1).\n- **Actions:** **adduction and medial rotation** of the arm; the clavicular head also flexes the arm.\n\nCongenital absence of the muscle, usually on one side, is seen in **Poland syndrome**."
+  },
+  {
+   "kind": "image",
+   "file": "img/pectoralis-major-gray.png",
+   "caption": "Superficial muscles of the left side of the chest and front of the arm (Gray's Anatomy, fig. 410).",
+   "credit": "Henry Vandyke Carter / Gray's Anatomy 1918 · Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gray410.png",
+   "annotations": [
+    {"x": 32.0, "y": 15.0, "label": "Clavicle", "note": "Its medial half gives origin to the clavicular head of pectoralis major."},
+    {"x": 34.0, "y": 21.5, "label": "Clavicular head", "note": "Supplied by the lateral pectoral nerve (C5, C6); flexes the arm."},
+    {"x": 28.0, "y": 46.0, "label": "Sternocostal head", "note": "The larger part; a strong adductor and medial rotator of the arm."},
+    {"x": 6.0, "y": 41.0, "label": "Sternum", "note": "The sternocostal head arises from its anterior surface."},
+    {"x": 57.0, "y": 41.0, "label": "Converging fibres", "note": "All fibres narrow to a tendon that passes deep to deltoid to reach the lateral lip of the bicipital groove."},
+    {"x": 62.0, "y": 25.0, "label": "Deltoid", "note": "Lies lateral to pectoralis major; the cephalic vein runs in the groove between them."},
+    {"x": 72.5, "y": 66.0, "label": "Biceps brachii", "note": "Its long tendon lies in the bicipital groove, on whose lateral lip pectoralis major inserts."}
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Pectoralis minor and clavipectoral fascia",
+   "body": "**Pectoralis minor** is a thin triangular muscle deep to pectoralis major.\n\n- **Origin:** **3rd, 4th and 5th ribs** near their costal cartilages. **Insertion:** medial border and upper surface of the **coracoid process**.\n- **Nerve:** **medial pectoral nerve**, which pierces the muscle.\n- **Action:** draws the scapula forwards and downwards and steadies it on the chest wall.\n- It is a key **landmark**: it divides the axillary artery into three parts and the axillary nodes into three levels.\n\n**Clavipectoral fascia** fills the gap between the clavicle and pectoralis minor. Above, it splits to enclose **subclavius**; below, it splits to enclose pectoralis minor and continues to the axillary fascia. It is pierced by the **cephalic vein, thoraco-acromial vessels, lateral pectoral nerve and lymphatics**."
+  },
+  {
+   "kind": "text",
+   "title": "Serratus anterior",
+   "body": "A broad muscle wrapping round the side of the chest, forming the **medial wall of the axilla**.\n\n- **Origin:** fleshy slips (digitations) from the outer surfaces of the **upper eight or nine ribs**.\n- **Insertion:** costal (anterior) aspect of the whole **medial border of the scapula**, with the strongest part reaching the inferior angle.\n- **Nerve supply:** **long thoracic nerve (C5, C6, C7)**, which runs down on the outer surface of the muscle.\n- **Actions:** **protracts** the scapula, as in pushing or punching, and keeps it pressed against the chest wall. Its lower fibres, working with trapezius, **rotate the scapula upwards** so the arm can be lifted above the head."
+  },
+  {
+   "kind": "image",
+   "file": "img/pectoral-deep-gray.png",
+   "caption": "Deep muscles of the left side of the chest after removal of pectoralis major (Gray's Anatomy, fig. 411).",
+   "credit": "Henry Vandyke Carter / Gray's Anatomy 1918 · Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gray411.png",
+   "annotations": [
+    {"x": 35.5, "y": 41.0, "label": "Pectoralis minor", "note": "Runs from ribs 3–5 up to the coracoid process; landmark for the parts of the axillary artery."},
+    {"x": 43.5, "y": 10.5, "label": "Coracoid process", "note": "Insertion of pectoralis minor and lateral attachment of the clavipectoral fascia."},
+    {"x": 27.0, "y": 14.0, "label": "Subclavius", "note": "Small muscle under the clavicle, enclosed by the clavipectoral fascia."},
+    {"x": 48.0, "y": 54.0, "label": "Serratus anterior", "note": "Its saw-toothed slips arise from the ribs; paralysis causes winging of the scapula."},
+    {"x": 70.0, "y": 24.0, "label": "Cut tendon of pectoralis major", "note": "Turned aside to show its insertion on the lateral lip of the bicipital groove."},
+    {"x": 5.0, "y": 47.0, "label": "Sternum", "note": "Medial limit of the pectoral region."},
+    {"x": 73.0, "y": 56.0, "label": "Biceps brachii", "note": "Its short head arises from the coracoid process beside pectoralis minor."}
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Breast: extent, structure and blood supply",
+   "body": "The breast is a modified gland lying in the **superficial fascia** of the pectoral region.\n\n- **Extent:** vertically from the **2nd to the 6th rib**; horizontally from the side of the sternum to about the mid-axillary line. An **axillary tail (of Spence)** runs up towards the axilla through an opening in the deep fascia.\n- **Bed:** mainly pectoralis major, and laterally serratus anterior. The loose **retromammary space** between gland and deep fascia lets the normal breast move freely.\n- **Structure:** roughly 15–20 lobes, each draining by a lactiferous duct to the nipple; fat; and fibrous **suspensory ligaments of Cooper** tying the gland to the skin.\n- **Arteries:** branches of the **internal thoracic artery**, the **lateral thoracic** and other branches of the axillary artery, and the **posterior intercostal arteries**.\n- **Nerves:** 4th to 6th intercostal nerves; the nipple lies in the **T4 dermatome**."
+  },
+  {
+   "kind": "text",
+   "title": "Lymphatic drainage of the breast",
+   "body": "- About **75% of lymph goes to the axillary nodes** of the same side, chiefly the **anterior (pectoral) group** lying along the lower border of pectoralis minor.\n- Most of the remainder goes to the **parasternal (internal mammary) nodes** beside the sternum.\n- A little crosses to the **opposite breast** or passes down towards **abdominal nodes**.\n- Beneath the areola is the **subareolar plexus (of Sappey)**.\n\nThe axillary groups are anterior, posterior (subscapular), lateral, central and apical. The first three drain to the central and then the **apical** nodes, which empty into the subclavian lymph trunk.\n\nSurgeons describe three **levels relative to pectoralis minor**: level I lateral to it, level II behind it, level III medial to it."
+  },
+  {
+   "kind": "image",
+   "file": "img/breast-lymph-gray.png",
+   "caption": "Lymphatic vessels of the breast and the axillary lymph nodes (Gray's Anatomy, fig. 607).",
+   "credit": "Henry Vandyke Carter / Gray's Anatomy 1918 · Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gray607.png",
+   "annotations": [
+    {"x": 66.0, "y": 69.5, "label": "Subareolar plexus", "note": "Network of lymph vessels beneath the nipple and areola (plexus of Sappey)."},
+    {"x": 44.0, "y": 57.0, "label": "Pectoral (anterior) nodes", "note": "First station for most lymph from the breast."},
+    {"x": 36.0, "y": 34.0, "label": "Lateral nodes", "note": "Lie along the axillary vein and receive most lymph from the upper limb."},
+    {"x": 56.0, "y": 32.0, "label": "Apical (subclavicular) nodes", "note": "Final axillary group; receive lymph from all the others before the subclavian trunk."},
+    {"x": 80.0, "y": 73.0, "label": "Medial part of breast", "note": "Vessels from here pass to the parasternal (internal mammary) nodes."}
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Clinical correlation",
+   "body": "- **Carcinoma of the breast** spreads early by lymphatics, so the **axillary nodes are palpated** and their involvement is used in staging. The **sentinel node** (first node reached) can be sampled before a full axillary clearance.\n- **Peau d'orange:** blocked skin lymphatics cause oedema, but hair follicles and Cooper's ligaments hold points of skin down, giving an orange-peel look.\n- **Skin dimpling:** tumour shortens the **suspensory ligaments of Cooper**.\n- **Lymphoedema of the arm** may follow axillary node dissection.\n- **Winging of the scapula:** injury to the **long thoracic nerve**, for example during axillary surgery, paralyses serratus anterior. The medial border stands out when the patient **pushes against a wall**, and raising the arm overhead is difficult.\n- **Poland syndrome:** absent pectoralis major, sometimes with an absent breast."
+  },
+  {
+   "kind": "text",
+   "title": "High-yield points",
+   "body": "- Pectoralis major: inserted into the **lateral lip of the bicipital groove**; supplied by **both** pectoral nerves.\n- Pectoralis minor: ribs 3–5 to the **coracoid process**; supplied by the medial pectoral nerve.\n- Clavipectoral fascia is pierced by the **cephalic vein, thoraco-acromial vessels, lateral pectoral nerve and lymphatics**.\n- Serratus anterior: **long thoracic nerve (C5–C7)**; paralysis gives a **winged scapula**.\n- Breast extends from the **2nd to 6th rib** and lies in the superficial fascia.\n- **75% of breast lymph drains to the axillary nodes**, mainly the anterior (pectoral) group; most of the rest to the parasternal nodes.\n- Axillary node levels I, II and III are lateral to, behind and medial to **pectoralis minor**.\n- Peau d'orange = lymphatic obstruction; dimpling = pull on Cooper's ligaments."
+  },
+  {
+   "kind": "qa",
+   "type": "mcq",
+   "q": "Which structure does NOT pierce the clavipectoral fascia?",
+   "options": ["Cephalic vein", "Lateral pectoral nerve", "Thoraco-acromial artery", "Medial cutaneous nerve of the arm"],
+   "answer": 3,
+   "explain": "The fascia is pierced by the cephalic vein, thoraco-acromial vessels, lateral pectoral nerve and lymphatics; the medial cutaneous nerve of the arm does not pass through it."
+  },
+  {
+   "kind": "qa",
+   "type": "mcq",
+   "q": "After an axillary lymph node clearance, a woman's scapula stands away from her back when she pushes against a wall. Which nerve has been damaged?",
+   "options": ["Thoracodorsal nerve", "Long thoracic nerve", "Medial pectoral nerve", "Axillary nerve"],
+   "answer": 1,
+   "explain": "The long thoracic nerve (C5–C7) lies on serratus anterior and is at risk in axillary surgery; paralysis of the muscle produces winging of the scapula."
+  },
+  {
+   "kind": "qa",
+   "type": "mcq",
+   "q": "Most of the lymph from the breast drains first to which group of nodes?",
+   "options": ["Parasternal (internal mammary) nodes", "Anterior (pectoral) axillary nodes", "Supraclavicular nodes", "Posterior intercostal nodes"],
+   "answer": 1,
+   "explain": "About three-quarters of breast lymph passes to the axillary nodes, chiefly the anterior (pectoral) group; most of the remainder goes to the parasternal nodes."
+  },
+  {
+   "kind": "qa",
+   "type": "mcq",
+   "q": "Pectoralis major is inserted into the:",
+   "options": ["Medial lip of the bicipital groove", "Floor of the bicipital groove", "Lateral lip of the bicipital groove", "Lesser tubercle of the humerus"],
+   "answer": 2,
+   "explain": "Its bilaminar tendon attaches to the lateral lip of the bicipital groove; teres major takes the medial lip and latissimus dorsi the floor."
+  },
+  {
+   "kind": "qa",
+   "type": "short",
+   "q": "Explain the anatomical basis of peau d'orange in carcinoma of the breast.",
+   "a": "Tumour cells block the lymphatics of the skin, so the skin becomes oedematous. Points where the skin is tethered by hair follicles, sweat glands and the suspensory ligaments of Cooper cannot swell, producing the pitted, orange-peel appearance."
+  },
+  {
+   "kind": "qa",
+   "type": "short",
+   "q": "How is pectoralis minor used to classify the axillary lymph nodes surgically?",
+   "a": "Nodes lateral to (below) pectoralis minor are level I, those behind the muscle are level II, and those medial to (above) it are level III."
+  }
+ ]
+}

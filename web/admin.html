@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DocTutorials Admin</title>
+<link rel="icon" href="/static/doctutorials-mark.png">
+<link rel="stylesheet" href="/static/style.css">
+<style>
+  body { background: var(--bg); }
+  [hidden] { display: none !important; }
+  .shell { display: grid; grid-template-columns: 232px minmax(0, 1fr); min-height: 100vh; }
+  .side { background: #fff; border-right: 1px solid var(--line); padding: 18px 12px; display: flex; flex-direction: column; gap: 4px; position: sticky; top: 0; height: 100vh; }
+  .side img { height: 40px; align-self: flex-start; margin: 0 8px 4px; }
+  .side .role { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); font-weight: 700; margin: 0 8px 14px; }
+  .side button { all: unset; cursor: pointer; padding: 9px 12px; border-radius: 10px; font-weight: 600; color: var(--muted); display: flex; justify-content: space-between; align-items: center; }
+  .side button:hover { background: var(--card-2); color: var(--text); }
+  .side button.on { background: var(--accent-soft); color: #0f5fc4; }
+  .side button:focus-visible { outline: 2px solid var(--accent); }
+  .side .count { background: var(--bad); color: #fff; border-radius: 999px; font-size: 11px; padding: 0 7px; font-weight: 700; }
+  .side a { margin-top: auto; padding: 9px 12px; color: var(--muted); font-weight: 600; text-decoration: none; }
+  main { padding: 26px 30px 60px; max-width: 1180px; width: 100%; }
+  main > section { display: none; } main > section.on { display: block; }
+  h1 { font-size: 22px; color: var(--navy); margin-bottom: 4px; }
+  .lead { color: var(--muted); max-width: 70ch; margin-bottom: 18px; }
+  .steps { display: flex; gap: 8px; flex-wrap: wrap; margin: 4px 0 18px; }
+  .steps span { background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; font-size: 12.5px; font-weight: 600; color: var(--muted); }
+  .steps span b { color: var(--accent); margin-right: 6px; }
+  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-bottom: 18px; }
+  .kpi { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; }
+  .kpi b { display: block; font-size: 26px; color: var(--navy); font-variant-numeric: tabular-nums; } .kpi span { color: var(--muted); font-size: 12.5px; }
+  .qrow { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; align-items: center; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; cursor: pointer; }
+  .qrow:hover { border-color: var(--accent); }
+  .editor { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 16px; align-items: start; }
+  .editor textarea { min-height: 64px; font-size: 13.5px; }
+  .editor .src { position: sticky; top: 16px; max-height: calc(100vh - 40px); overflow: auto; white-space: pre-wrap; font-size: 13px; line-height: 1.5; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 14px; }
+  .field2 { margin-bottom: 12px; } .field2 > label { display: flex; justify-content: space-between; align-items: baseline; }
+  .warn-note { color: var(--warn); font-size: 12px; font-weight: 600; }
+  .flagged { border-color: #f1cf9a !important; background: #fdf6ea !important; }
+  .imgpick { display: flex; gap: 8px; flex-wrap: wrap; } .imgpick figure { margin: 0; width: 96px; cursor: pointer; border: 2px solid transparent; border-radius: 10px; overflow: hidden; background: #fff; }
+  .imgpick figure.on { border-color: var(--accent); } .imgpick img { width: 100%; height: 66px; object-fit: cover; display: block; } .imgpick figcaption { font-size: 10.5px; padding: 2px 4px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .bar2 { height: 8px; background: var(--card-2); border-radius: 99px; overflow: hidden; margin: 8px 0; } .bar2 i { display: block; height: 100%; background: var(--accent); transition: width .4s; }
+  .sticky-actions { position: sticky; bottom: 0; background: linear-gradient(transparent, var(--bg) 30%); padding: 18px 0 6px; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  @media (max-width: 900px) { .shell { grid-template-columns: 1fr; } .side { position: static; height: auto; flex-direction: row; flex-wrap: wrap; } .side a { margin: 0; } .editor { grid-template-columns: 1fr; } .editor .src { position: static; max-height: 300px; } main { padding: 16px; } }
+</style>
+</head>
+<body>
+<div class="shell">
+  <nav class="side" aria-label="Admin">
+    <img src="/static/doctutorials-logo.png" alt="DocTutorials">
+    <div class="role">Content admin</div>
+    <button data-go="upload" class="on">1 · Upload material</button>
+    <button data-go="review">2 · Review queue <span class="count" id="n-review" hidden></span></button>
+    <button data-go="store">3 · Validated library</button>
+    <button data-go="train">4 · Training centre</button>
+    <button data-go="cases">Solve case</button>
+    <button data-go="syllabus">Syllabus map</button>
+    <a href="/admin/content" style="display:block;padding:9px 12px;border-radius:10px;font-weight:700;color:#1e88ff;text-decoration:none">Content editor →</a>
+    <button data-go="images">Image review <span class="count" id="n-images" hidden></span></button>
+    <button data-go="demand">Student demand <span class="count" id="n-demand" hidden></span></button>
+    <a href="/">← Student app</a>
+  </nav>
+  <main>
+    <section id="s-upload" class="on">
+      <h1>Upload material</h1>
+      <p class="lead">Upload one file or many at once: notes, chapters, handouts. Files queue up and are processed one after another; cards appear in the review queue as each section finishes. The AI turns each section into a topic card using only what your text says, then checks every point against the source. Nothing reaches students until a reviewer approves it.</p>
+      <div class="steps"><span><b>1</b>Extract text</span><span><b>2</b>Split into topics</span><span><b>3</b>Transform into cards</span><span><b>4</b>Check against source</span><span><b>5</b>Your review</span><span><b>6</b>Validated library</span></div>
+      <div class="card">
+        <div class="row" style="margin-top:0">
+          <input type="file" id="up-file" multiple accept=".pdf,.txt,.md,.markdown,.html,.htm,.rst,.tex">
+          <select id="up-subject" aria-label="Subject" style="flex:1 1 180px"></select>
+          <select id="up-topic" aria-label="Syllabus topic" style="flex:1 1 220px"><option value="">Syllabus topic (choose the subject first)</option></select>
+          <input id="up-by" placeholder="Your name (uploader)" style="flex:1 1 180px">
+          <button id="up-btn" class="primary">Upload and process</button>
+        </div>
+        <div id="up-status"></div>
+      </div>
+      <div class="kpis" id="kpis"></div>
+    </section>
+
+    <section id="s-review">
+      <h1>Review queue</h1>
+      <p class="lead">Each card was written from the section shown beside it. Points marked in amber could not be found in the source text: check or delete them. Edit anything, attach clinical images, then approve.</p>
+      <div id="review-list" class="list"></div>
+      <div id="editor" hidden></div>
+    </section>
+
+    <section id="s-store">
+      <h1>Validated library</h1>
+      <p class="lead">Approved topics. These are what students see first when they open or ask about a topic, and what the tutor is allowed to speak from.</p>
+      <div id="store-list" class="list"></div>
+    </section>
+
+    <section id="s-cases">
+      <h1>Solve case (clinical cases)</h1>
+      <p class="lead">Upload case write-ups (one case per file, patient details removed). Each is arranged into stages using only what the write-up says: history, examination, reports, imaging, diagnosis, treatment, recovery and outcome. Lines not found in the write-up are marked. Students see a case only after you approve it.</p>
+      <div class="card">
+        <div class="row"><div style="flex:1 1 220px"><label for="cs-spec">Super-speciality</label><select id="cs-spec"></select></div>
+          <div style="flex:2 1 280px"><label for="cs-file">Case write-ups (PDF or text, several at once)</label><input type="file" id="cs-file" multiple accept=".pdf,.txt,.md,.markdown,.html,.htm,.rst,.tex"></div>
+          <div style="align-self:flex-end"><button id="cs-up" class="primary">Upload and arrange</button></div></div>
+        <div id="cs-jobs" class="muted small"></div>
+      </div>
+      <div class="row" style="margin:14px 0 6px"><button id="cs-tab-review" class="primary">In review</button><button id="cs-tab-approved" class="ghost">Published</button></div>
+      <div id="cs-list"></div>
+      <div id="cs-editor" hidden></div>
+    </section>
+
+    <section id="s-syllabus">
+      <h1>Syllabus map</h1>
+      <p class="lead">The MBBS course as year, subject and topic. Every upload is filed under one of these topics, so this page shows exactly where validated notes exist and where they are still missing. The topic list is a draft that follows the medical council curriculum headings; edit <code>tools/build_syllabus.py</code> to match the official document.</p>
+      <div id="syl-map"></div>
+    </section>
+
+    <section id="s-train">
+      <h1>Training centre</h1>
+      <p class="lead">Approved topics are indexed so student questions find them. Training turns each topic's flashcard questions into examples and retrains the recall model that matches a question to the right validated topic. The language model itself is not retrained.</p>
+      <div class="kpis" id="train-kpis"></div>
+      <div class="card"><div class="row between" style="margin:0"><div><strong>Rebuild index and train</strong><div class="muted small">Run after approving a batch of topics. Takes under a minute.</div></div><button id="train-btn" class="primary">Train now</button></div><div id="train-out" class="muted small" style="margin-top:8px"></div></div>
+    </section>
+
+    <section id="s-images">
+      <h1>Image review</h1>
+      <p class="lead">Library images are collected with their source captions. Approve the ones that are correct for their topic; reject wrong or unsuitable ones (students never see rejected images).</p>
+      <div class="row" style="margin-bottom:12px"><input id="ir-q" placeholder="Search images" style="flex:1 1 220px"><select id="ir-subject" style="flex:0 1 220px"></select>
+        <select id="ir-status" style="flex:0 1 180px"><option value="unreviewed">Awaiting review</option><option value="approved">Approved</option><option value="rejected">Rejected</option></select></div>
+      <div id="ir-grid" class="imgrid"></div>
+    </section>
+
+    <section id="s-demand">
+      <h1>Student demand</h1>
+      <p class="lead">What students searched for that has no validated topic yet, ranked by how often and how recently it was asked. Upload material for the top items first.</p>
+      <div class="kpis" id="demand-kpis"></div>
+      <h3>Unmet searches, highest priority first</h3>
+      <div id="demand-list" class="tbl-wrap"></div>
+      <h3>Most viewed validated topics</h3>
+      <div id="viewed-list" class="tbl-wrap"></div>
+    </section>
+  </main>
+</div>
+<div id="toasts" class="toasts" aria-live="polite"></div>
+<script type="module">
+const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const when = (ts) => new Date(ts * 1000).toLocaleString([], { month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' });
+function toast(msg, err) { const t = document.createElement('div'); t.className = 'toast' + (err ? ' err' : ''); t.textContent = msg; $('#toasts').append(t); setTimeout(() => t.remove(), err ? 7000 : 3500); }
+async function api(path, opts = {}) {
+  if (opts.json !== undefined) opts = { ...opts, method: opts.method || 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(opts.json) };
+  const r = await fetch(path, opts);
+  if (!r.ok) { let d = r.statusText; try { d = (await r.json()).detail; } catch {} throw new Error(typeof d === 'string' ? d : JSON.stringify(d)); }
+  return r.json();
+}
+const SECTIONS = [['causes', 'Causes / aetiology'], ['clinical_features', 'Clinical features'], ['investigations', 'Investigations'], ['treatment', 'Treatment'], ['complications', 'Complications']];
+const store = { get: (k) => { try { return localStorage.getItem(k) || ''; } catch { return ''; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch {} } };
+
+function go(name) {
+  $$('.side button').forEach((b) => b.classList.toggle('on', b.dataset.go === name));
+  $$('main > section').forEach((s) => s.classList.toggle('on', s.id === 's-' + name));
+  ({ upload: loadOverview, review: loadReview, store: loadStore, demand: loadDemand, images: loadImages, train: loadTrain, cases: loadCases, syllabus: loadSyllabusMap })[name]?.();
+}
+$('.side').addEventListener('click', (e) => { const b = e.target.closest('[data-go]'); if (b) go(b.dataset.go); });
+
+// ---- upload and pipeline progress
+async function loadOverview() {
+  const [o, meta, d] = await Promise.all([api('/api/admin/overview'), api('/api/exam/meta'), api('/api/admin/demand')]);
+  if (!$('#up-subject').options.length) $('#up-subject').innerHTML = '<option value="">Subject…</option>' + meta.subjects.map((s) => `<option>${esc(s)}</option>`).join('');
+  $('#up-by').value ||= store.get('admin-name');
+  const t = o.topics;
+  $('#kpis').innerHTML = [[o.materials, 'materials uploaded'], [t.in_review || 0, 'cards awaiting review'], [t.approved || 0, 'validated topics'], [t.rejected || 0, 'rejected'], [o.images.by_status.unreviewed || 0, 'images awaiting review']]
+    .map(([n, l]) => `<div class="kpi"><b>${n}</b><span>${l}</span></div>`).join('');
+  const nr = $('#n-review'); nr.hidden = !(t.in_review > 0); nr.textContent = t.in_review || '';
+  const ni = $('#n-images'), un = o.images.by_status.unreviewed || 0; ni.hidden = !un; ni.textContent = un;
+  const high = d.unmet.filter((u) => u.priority === 'high').length, nd = $('#n-demand'); nd.hidden = !high; nd.textContent = high;
+}
+$('#up-btn').addEventListener('click', async () => {
+  const files = [...$('#up-file').files];
+  if (!files.length) return toast('Choose one or more files first.', true);
+  if (!$('#up-subject').value) return toast('Choose the subject.', true);
+  if (!$('#up-topic').value) return toast('Choose the syllabus topic this material belongs to.', true);
+  store.set('admin-name', $('#up-by').value);
+  const fd = new FormData(); for (const f of files) fd.append('files', f); fd.append('subject', $('#up-subject').value); fd.append('by', $('#up-by').value); fd.append('topic', $('#up-topic').value);
+  const btn = $('#up-btn'); btn.disabled = true;
+  try {
+    const res = await api('/api/admin/materials', { method: 'POST', body: fd });
+    const bad = res.filter((r) => r.error);
+    if (bad.length) toast(bad.map((b) => `${b.name}: ${b.error}`).join('; '), true);
+    $('#up-file').value = ''; watchJobs();
+  } catch (e) { toast(e.message, true); }
+  btn.disabled = false;
+});
+let watching = false;
+async function watchJobs() {
+  if (watching) return; watching = true;
+  for (;;) {
+    const jobs = await api('/api/admin/jobs').catch(() => []);
+    $('#up-status').innerHTML = jobs.length ? '<div class="label" style="margin-top:14px">Processing queue</div>' + jobs.slice().reverse().map((j) => {
+      const pct = j.finished ? 100 : j.total ? Math.round((j.done / j.total) * 100) : 3;
+      return `<div style="margin:8px 0"><div class="row between" style="margin:0"><strong>${esc(j.name)}</strong><span class="pill ${j.finished ? (j.stage === 'Failed' ? 'bad' : 'good') : 'warn'}">${j.finished ? (j.stage === 'Failed' ? 'failed' : 'done') : 'working'}</span></div>
+        <div class="bar2"><i style="width:${pct}%"></i></div><div class="muted small">${esc(j.stage)} · ${j.topics} card(s)${j.skipped ? `, ${j.skipped} section(s) skipped` : ''}${j.error ? ` · <span class="warn-note">${esc(j.error)}</span>` : ''}</div></div>`; }).join('') : '';
+    loadOverview();
+    if (!jobs.some((j) => !j.finished)) break;
+    await new Promise((r) => setTimeout(r, 2500));
+  }
+  watching = false;
+}
+watchJobs();
+
+// ---- review
+async function loadReview() {
+  $('#editor').hidden = true; $('#review-list').hidden = false;
+  const rows = await api('/api/admin/topics?status=in_review');
+  $('#review-list').innerHTML = rows.length ? rows.map((t) => `<div class="qrow" data-topic="${t.id}"><div><strong>${esc(t.title)}</strong> <span class="tag">${esc(t.subject || 'no subject')}</span>
+      <div class="muted small">from ${esc(t.material || 'material')} · ${when(t.created)}${t.flags.length ? ` · <span class="warn-note">${t.flags.length} point(s) not found in source</span>` : ' · all points found in source'}</div></div><button class="primary small">Review</button></div>`).join('')
+    : '<div class="muted">Nothing is waiting for review. Upload material to create topic cards.</div>';
+}
+$('#review-list').addEventListener('click', (e) => { const r = e.target.closest('[data-topic]'); if (r) openEditor(+r.dataset.topic); });
+
+let cur = null;
+async function openEditor(id) {
+  cur = await api('/api/admin/topics/' + id);
+  const c = cur.content, flagged = (k) => cur.flags.some((f) => f === k || f.startsWith(k + '.'));
+  const count = (k) => cur.flags.filter((f) => f.startsWith(k + '.')).length;
+  const area = (key, label, lines) => `<div class="field2"><label for="f-${key}"><span>${label}</span>${flagged(key) ? `<span class="warn-note">${key === 'definition' ? 'not found in source' : count(key) + ' line(s) not found in source'}</span>` : ''}</label>
+      <textarea id="f-${key}" class="${flagged(key) ? 'flagged' : ''}" rows="${Math.max(2, Math.min(8, lines.length + 1))}">${esc(lines.join('\n'))}</textarea></div>`;
+  $('#review-list').hidden = true; $('#editor').hidden = false;
+  $('#editor').innerHTML = `<div class="row between" style="margin:0 0 12px"><button class="ghost" id="ed-back">← Back to queue</button><span class="muted small">Source: ${esc(cur.material || '')}</span></div>
+    <div class="editor"><div>
+      <div class="field2"><label for="f-title">Topic title</label><input id="f-title" value="${esc(cur.title)}"></div>
+      <div class="row" style="margin:0 0 12px"><div style="flex:1 1 200px"><label for="f-subject">Subject</label><select id="f-subject">${$('#up-subject').innerHTML}</select></div>
+        <div style="flex:1 1 200px"><label for="f-chapter">Chapter / system <span class="muted small">groups topics for students</span></label><input id="f-chapter" value="${esc(cur.chapter || '')}"></div></div>
+      ${area('definition', 'Definition', [c.definition || ''])}
+      ${area('simple', 'In simple words', [c.simple || ''])}
+      ${area('steps', 'Learn it in small steps (step title | explanation, one per line)', (c.steps || []).map((x) => `${x.title} | ${x.text}`))}
+      ${area('high_yield', 'High-yield points (one per line)', c.high_yield || [])}
+      ${SECTIONS.map(([k, l]) => area(k, l + ' (one per line)', c[k] || [])).join('')}
+      <div class="field2"><label for="f-mnemonic">Mnemonic (optional)</label><input id="f-mnemonic" value="${esc(c.mnemonic || '')}"></div>
+      ${area('flashcards', 'Flashcards (question | answer, one per line)', (c.flashcards || []).map((f) => `${f.q} | ${f.a}`))}
+      <div class="field2"><label>Clinical images <span class="muted small">click to attach or remove</span></label>
+        <div class="row" style="margin:0 0 8px"><input id="img-q" placeholder="Search the image library" value="${esc(cur.title)}"><button id="img-search">Search</button></div>
+        <div class="imgpick" id="img-pick"></div></div>
+      <div class="field2"><label>Check-yourself questions <span class="muted small">real exam questions with answer keys, linked automatically; untick any that do not fit</span> <button type="button" id="mcq-relink" class="ghost" style="padding:2px 10px;font-size:12px">Find again from the title</button></label>
+        <div id="mcq-pick">${(cur.mcq_rows || []).map((q) => `<label style="display:flex;gap:8px;font-weight:500;margin:6px 0"><input type="checkbox" data-mcq="${q.id}" checked><span>${esc(q.stem)} <span class="muted small">Answer: ${esc((q.options.find((o) => o[0] === q.answer) || [])[1] || q.answer)}</span></span></label>`).join('') || '<span class="muted small">No matching exam questions were found.</span>'}</div></div>
+    </div><div class="src"><strong>Source text for this card</strong>\n\n${esc(cur.source_text)}</div></div>
+    <div class="sticky-actions"><input id="reviewer" placeholder="Reviewer name (required to approve)" style="max-width:280px" value="${esc(store.get('admin-name'))}">
+      <button id="ed-save">Save changes</button><button id="ed-approve" class="primary">Approve and publish</button><button id="ed-reject" class="ghost danger">Reject</button></div>`;
+  $('#f-subject').value = cur.subject || '';
+  picked = new Set(cur.images); pickRows = cur.image_rows || [];
+  await searchImages();
+}
+let picked = new Set(), pickRows = [];
+async function searchImages() {
+  const found = await api('/api/library?q=' + encodeURIComponent($('#img-q').value)).then((r) => r.images.slice(0, 12)).catch(() => []);
+  const all = [...pickRows, ...found.filter((f) => !pickRows.some((p) => p.id === f.id))];
+  pickRows = all;
+  $('#img-pick').innerHTML = all.length ? all.map((im) => `<figure data-img="${im.id}" class="${picked.has(im.id) ? 'on' : ''}" title="${esc(im.caption)}"><img src="/library/${esc(im.file)}" alt=""><figcaption>${esc(im.topic)}</figcaption></figure>`).join('') : '<span class="muted small">No library images match.</span>';
+}
+function collect() {
+  const lines = (k) => $('#f-' + k).value.split('\n').map((x) => x.trim()).filter(Boolean);
+  const content = { definition: $('#f-definition').value.trim(), simple: $('#f-simple').value.trim(), high_yield: lines('high_yield'), mnemonic: $('#f-mnemonic').value.trim(),
+    steps: lines('steps').map((l) => { const [t, ...x] = l.split('|'); return x.length ? { title: t.trim(), text: x.join('|').trim() } : { title: '', text: t.trim() }; }),
+    flashcards: lines('flashcards').map((l) => { const [q, ...a] = l.split('|'); return { q: q.trim(), a: a.join('|').trim() }; }).filter((f) => f.q && f.a) };
+  for (const [k] of SECTIONS) content[k] = lines(k);
+  return { title: $('#f-title').value, subject: $('#f-subject').value, chapter: $('#f-chapter').value, content, images: [...picked],
+    mcqs: $$('#mcq-pick [data-mcq]').filter((c) => c.checked).map((c) => +c.dataset.mcq) };
+}
+$('#editor').addEventListener('click', async (e) => {
+  const fig = e.target.closest('[data-img]');
+  if (fig) { const id = +fig.dataset.img; picked.has(id) ? picked.delete(id) : picked.add(id); fig.classList.toggle('on'); return; }
+  const id = e.target.id;
+  try {
+    if (id === 'ed-back') return loadReview();
+    if (id === 'img-search') return searchImages();
+    if (id === 'mcq-relink') { await api('/api/admin/topics/' + cur.id, { method: 'PUT', json: collect() }); await api(`/api/admin/topics/${cur.id}/relink`, { method: 'POST' }); toast('Exam questions linked again from the title.'); return openEditor(cur.id); }
+    if (id === 'ed-save') { await api('/api/admin/topics/' + cur.id, { method: 'PUT', json: collect() }); toast('Saved and re-checked against the source.'); return openEditor(cur.id); }
+    if (id === 'ed-approve') {
+      const who = $('#reviewer').value.trim();
+      if (!who) return toast('Enter the reviewer name first.', true);
+      store.set('admin-name', who);
+      await api('/api/admin/topics/' + cur.id, { method: 'PUT', json: collect() });
+      await api(`/api/admin/topics/${cur.id}/decision`, { json: { action: 'approve', reviewer: who } });
+      toast('Approved. Students will now see this validated topic.'); await loadOverview(); return loadReview();
+    }
+    if (id === 'ed-reject') { if (!confirm('Reject this card? Students will never see it.')) return; await api(`/api/admin/topics/${cur.id}/decision`, { json: { action: 'reject', reviewer: $('#reviewer').value } }); await loadOverview(); return loadReview(); }
+  } catch (err) { toast(err.message, true); }
+});
+
+// ---- validated library and demand
+async function loadStore() {
+  const rows = await api('/api/admin/topics?status=approved');
+  let last = '';
+  $('#store-list').innerHTML = rows.length ? rows.map((t) => { const g = `${t.subject || 'No subject'} › ${t.chapter || 'General'}`; const head = g !== last ? `<h3 style="margin:14px 0 2px">${esc(g)}</h3>` : ''; last = g;
+      return head + `<div class="qrow" style="cursor:default"><div><strong>${esc(t.title)}</strong>
+      <div class="muted small">approved by ${esc(t.reviewed_by)} · ${when(t.reviewed_at)} · ${t.views} view(s) · ${t.images.length} image(s) · ${t.mcqs.length} exam question(s)</div></div><span class="pill good">validated</span></div>`; }).join('')
+    : '<div class="muted">No validated topics yet. Approve cards in the review queue.</div>';
+}
+async function loadDemand() {
+  const d = await api('/api/admin/demand');
+  const pct = d.searches ? Math.round((d.answered_from_validated / d.searches) * 100) : 0;
+  $('#demand-kpis').innerHTML = [[d.searches, 'student searches (60 days)'], [pct + '%', 'answered from validated topics'], [d.unmet.length, 'distinct unmet searches']].map(([n, l]) => `<div class="kpi"><b>${n}</b><span>${l}</span></div>`).join('');
+  $('#demand-list').innerHTML = d.unmet.length ? `<table><tr><th>Search</th><th>Priority</th><th>Times asked</th><th>Last asked</th></tr>${d.unmet.map((u) => `<tr><td>${esc(u.query)}</td><td><span class="pill ${u.priority === 'high' ? 'bad' : u.priority === 'medium' ? 'warn' : ''}">${u.priority}</span></td><td class="num">${u.count}</td><td>${when(u.last)}</td></tr>`).join('')}</table>` : '<div class="muted">No unmet searches recorded yet.</div>';
+  $('#viewed-list').innerHTML = d.most_viewed.length ? `<table><tr><th>Topic</th><th>Subject</th><th>Views</th></tr>${d.most_viewed.map((t) => `<tr><td>${esc(t.title)}</td><td>${esc(t.subject)}</td><td class="num">${t.views}</td></tr>`).join('')}</table>` : '<div class="muted">No validated topics yet.</div>';
+}
+// ---- syllabus: uploads are filed under its topics, and the map shows the gaps
+let syl = null;
+async function getSyllabus(fresh) { if (!syl || fresh) syl = await api('/api/syllabus'); return syl; }
+async function fillTopics() {
+  const s = await getSyllabus(), subj = $('#up-subject').value;
+  const sub = s.phases.flatMap((p) => p.subjects.map((x) => ({ ...x, year: p.year }))).find((x) => x.name === subj);
+  $('#up-topic').innerHTML = sub ? `<option value="">Syllabus topic · ${esc(sub.year)} ${esc(subj)}</option>` + sub.topics.map((t) => `<option value="${esc(t.name)}">${esc(t.name)}${t.validated.length ? ' ✓' : ''}</option>`).join('') : '<option value="">Syllabus topic (choose the subject first)</option>';
+}
+$('#up-subject').addEventListener('change', fillTopics);
+setTimeout(fillTopics, 800);
+async function loadSyllabusMap() {
+  const s = await getSyllabus(true);
+  $('#syl-map').innerHTML = s.phases.map((p) => `<h3 style="margin:18px 0 6px">${esc(p.year)} · ${esc(p.name)}</h3>` + p.subjects.map((sub) => `<div class="card" style="margin-bottom:8px"><div class="row between" style="margin:0 0 8px"><strong>${esc(sub.name)}</strong><span class="pill ${sub.covered === sub.topics.length ? 'good' : sub.covered ? 'warn' : 'bad'}">${sub.covered} of ${sub.topics.length} topics covered</span></div>
+      <div style="display:flex;flex-wrap:wrap;gap:6px">${sub.topics.map((t) => `<span class="pill ${t.validated.length ? 'good' : t.in_review ? 'warn' : ''}" title="${t.validated.map((v) => esc(v.title)).join(', ') || 'No validated notes yet'}" style="${t.validated.length || t.in_review ? '' : 'background:#f1f4fa;color:#5d6b89'}">${esc(t.name)}${t.validated.length ? ' · ' + t.validated.length : t.in_review ? ' · in review' : ''}</span>`).join('')}</div></div>`).join('')).join('');
+}
+
+// ---- clinical cases
+let csStatus = 'in_review', csMeta = null, csCur = null, csPicked = new Set();
+async function loadCases() {
+  const r = await api('/api/admin/cases?status=' + csStatus);
+  csMeta = r;
+  if (!$('#cs-spec').options.length) $('#cs-spec').innerHTML = r.specialities.map((s) => `<option>${esc(s)}</option>`).join('');
+  $('#cs-tab-review').textContent = `In review (${r.summary.in_review})`; $('#cs-tab-approved').textContent = `Published (${r.summary.approved})`;
+  $('#cs-tab-review').className = csStatus === 'in_review' ? 'primary' : 'ghost'; $('#cs-tab-approved').className = csStatus === 'approved' ? 'primary' : 'ghost';
+  $('#cs-editor').hidden = true; $('#cs-list').hidden = false;
+  $('#cs-list').innerHTML = r.cases.length ? r.cases.map((c) => `<div class="qrow" data-case="${c.id}"><div><strong>${esc(c.title)}</strong> <span class="tag exam">${esc(c.speciality || 'No speciality')}</span>
+      <div class="muted small">${esc(c.disease)} · from ${esc(c.name)}${c.flags.length ? ` · <span class="warn-note">${c.flags.length} line(s) not found in the write-up</span>` : ''}${c.status === 'approved' ? ` · approved by ${esc(c.reviewed_by)} · ${c.views} view(s)` : ''}</div></div>
+      <span class="pill ${c.status === 'approved' ? 'good' : 'warn'}">${c.status === 'approved' ? 'published' : 'review'}</span></div>`).join('')
+    : `<div class="card muted">${csStatus === 'approved' ? 'No published cases yet.' : 'Nothing waiting for review.'}</div>`;
+}
+$('#cs-tab-review').addEventListener('click', () => { csStatus = 'in_review'; loadCases(); });
+$('#cs-tab-approved').addEventListener('click', () => { csStatus = 'approved'; loadCases(); });
+$('#cs-up').addEventListener('click', async () => {
+  const files = [...$('#cs-file').files];
+  if (!files.length) return toast('Choose one or more case write-ups first.', true);
+  const fd = new FormData(); for (const f of files) fd.append('files', f); fd.append('speciality', $('#cs-spec').value); fd.append('by', store.get('admin-name') || '');
+  try {
+    const res = await api('/api/admin/cases', { method: 'POST', body: fd });
+    const bad = res.filter((r) => r.error);
+    if (bad.length) toast(bad.map((b) => `${b.name}: ${b.error}`).join('; '), true);
+    $('#cs-file').value = ''; watchCaseJobs();
+  } catch (e) { toast(e.message, true); }
+});
+let csWatching = false;
+async function watchCaseJobs() {
+  if (csWatching) return; csWatching = true;
+  for (;;) {
+    const jobs = (await api('/api/admin/jobs').catch(() => [])).filter((j) => String(j.id).startsWith('case-'));
+    $('#cs-jobs').innerHTML = jobs.slice(-8).reverse().map((j) => `<div style="margin-top:8px"><strong>${esc(j.name)}</strong> · ${esc(j.stage)}${j.error ? ` · <span class="warn-note">${esc(j.error)}</span>` : ''}</div>`).join('');
+    if (!jobs.some((j) => !j.finished)) break;
+    await new Promise((r) => setTimeout(r, 2500));
+  }
+  csWatching = false; loadCases();
+}
+$('#cs-list').addEventListener('click', (e) => { const r = e.target.closest('[data-case]'); if (r) openCaseEditor(+r.dataset.case); });
+async function openCaseEditor(id) {
+  const c = csCur = await api('/api/admin/cases/' + id), k = c.content;
+  const bad = (key) => c.flags.some((f) => f === key || f.startsWith(key + '.'));
+  const n = (key) => c.flags.filter((f) => f.startsWith(key + '.')).length;
+  const area = (key, label, lines) => `<div class="field2"><label for="c-${key}"><span>${label}</span>${bad(key) ? `<span class="warn-note">${n(key) || ''} not found in the write-up</span>` : ''}</label>
+      <textarea id="c-${key}" class="${bad(key) ? 'flagged' : ''}" rows="${Math.max(2, Math.min(9, lines.length + 1))}">${esc(lines.join('\n'))}</textarea></div>`;
+  $('#cs-list').hidden = true; $('#cs-editor').hidden = false;
+  $('#cs-editor').innerHTML = `<div class="row between" style="margin:0 0 12px"><button class="ghost" id="ce-back">← Back to cases</button><span class="muted small">Write-up: ${esc(c.name)}</span></div>
+    <div class="editor"><div>
+      <div class="field2"><label for="c-title">Case title</label><input id="c-title" value="${esc(c.title)}"></div>
+      <div class="row" style="margin:0 0 12px"><div style="flex:1 1 200px"><label for="c-disease">Disease (final diagnosis)</label><input id="c-disease" value="${esc(c.disease)}"></div>
+        <div style="flex:1 1 200px"><label for="c-spec">Super-speciality</label><select id="c-spec">${csMeta.specialities.map((s) => `<option>${esc(s)}</option>`).join('')}</select></div></div>
+      ${area('patient', 'Patient (one line)', [k.patient || ''])}
+      ${area('abstract', 'Abstract', [k.abstract || ''])}
+      ${csMeta.stages.map(([key, label]) => area(key, label + ' (one per line)', k[key] || [])).join('')}
+      ${area('outcome', 'Outcome', [k.outcome || ''])}
+      <div class="field2"><label>Teaching images from the library <span class="muted small">click to attach or remove; shown as library images, not this patient's</span></label>
+        <div class="row" style="margin:0 0 8px"><input id="ce-imgq" placeholder="Search the image library" value="${esc(c.disease)}"><button id="ce-imgs">Search</button></div>
+        <div class="imgpick" id="ce-pick"></div></div>
+    </div><div class="src"><strong>The case write-up</strong>\n\n${esc(c.source_text)}</div></div>
+    <div class="sticky-actions"><input id="ce-reviewer" placeholder="Reviewer name (required to approve)" style="max-width:280px" value="${esc(store.get('admin-name'))}">
+      <button id="ce-save">Save changes</button><button id="ce-approve" class="primary">Approve and publish</button><button id="ce-reject" class="ghost danger">Reject</button></div>`;
+  $('#c-spec').value = c.speciality || csMeta.specialities[0];
+  csPicked = new Set(c.images); csRows = c.image_rows || [];
+  caseImages();
+}
+let csRows = [];
+async function caseImages() {
+  const found = await api('/api/library?q=' + encodeURIComponent($('#ce-imgq').value)).then((r) => r.images.slice(0, 12)).catch(() => []);
+  csRows = [...csRows, ...found.filter((f) => !csRows.some((p) => p.id === f.id))];
+  $('#ce-pick').innerHTML = csRows.length ? csRows.map((im) => `<figure data-cimg="${im.id}" class="${csPicked.has(im.id) ? 'on' : ''}" title="${esc(im.caption)}"><img src="/library/${esc(im.file)}" alt=""><figcaption>${esc(im.topic)}</figcaption></figure>`).join('') : '<span class="muted small">No library images match.</span>';
+}
+function collectCase() {
+  const lines = (key) => $('#c-' + key).value.split('\n').map((x) => x.trim()).filter(Boolean);
+  const content = { patient: $('#c-patient').value.trim(), abstract: $('#c-abstract').value.trim(), outcome: $('#c-outcome').value.trim() };
+  for (const [key] of csMeta.stages) content[key] = lines(key);
+  return { title: $('#c-title').value, disease: $('#c-disease').value, speciality: $('#c-spec').value, content, images: [...csPicked] };
+}
+$('#cs-editor').addEventListener('click', async (e) => {
+  const fig = e.target.closest('[data-cimg]');
+  if (fig) { const id = +fig.dataset.cimg; csPicked.has(id) ? csPicked.delete(id) : csPicked.add(id); fig.classList.toggle('on'); return; }
+  const id = e.target.id;
+  try {
+    if (id === 'ce-back') return loadCases();
+    if (id === 'ce-imgs') return caseImages();
+    if (id === 'ce-save') { await api('/api/admin/cases/' + csCur.id, { method: 'PUT', json: collectCase() }); toast('Saved and re-checked against the write-up.'); return openCaseEditor(csCur.id); }
+    if (id === 'ce-approve') {
+      const who = $('#ce-reviewer').value.trim();
+      if (!who) return toast('Enter the reviewer name first.', true);
+      store.set('admin-name', who);
+      await api('/api/admin/cases/' + csCur.id, { method: 'PUT', json: collectCase() });
+      await api(`/api/admin/cases/${csCur.id}/decision`, { json: { action: 'approve', reviewer: who } });
+      toast('Published. Students can now work through this case.'); return loadCases();
+    }
+    if (id === 'ce-reject') { if (!confirm('Reject this case? Students will never see it.')) return; await api(`/api/admin/cases/${csCur.id}/decision`, { json: { action: 'reject', reviewer: $('#ce-reviewer').value } }); return loadCases(); }
+  } catch (err) { toast(err.message, true); }
+});
+
+// ---- training centre
+async function loadTrain() {
+  const t = await api('/api/admin/training');
+  $('#train-kpis').innerHTML = [[t.indexed, 'topics indexed'], [t.pairs, 'training examples from flashcards'], [t.linked_mcqs, 'exam questions linked to topics']].map(([n, l]) => `<div class="kpi"><b>${n}</b><span>${l}</span></div>`).join('');
+  if (t.last?.reason && !$('#train-out').textContent) $('#train-out').textContent = 'Last run: ' + t.last.reason;
+}
+$('#train-btn').addEventListener('click', async (e) => {
+  e.target.disabled = true; $('#train-out').textContent = 'Indexing and training…';
+  try { const r = await api('/api/admin/train', { method: 'POST' }); $('#train-out').textContent = `${r.topics} topic(s) indexed, ${r.new_pairs} new training example(s). ${r.report.reason || ''}`; loadTrain(); }
+  catch (err) { $('#train-out').textContent = err.message; }
+  e.target.disabled = false;
+});
+
+// ---- image review
+async function loadImages() {
+  if ($('#ir-subject').options.length < 2) $('#ir-subject').innerHTML = '<option value="">All subjects</option>' + [...$('#up-subject').options].slice(1).map((o) => `<option>${esc(o.value)}</option>`).join('');
+  const r = await api(`/api/library?q=${encodeURIComponent($('#ir-q').value)}&subject=${encodeURIComponent($('#ir-subject').value)}&status=${$('#ir-status').value}`);
+  $('#ir-grid').innerHTML = r.images.length ? r.images.slice(0, 80).map((im) => `<figure class="imcard" data-img="${im.id}"><a href="/library/${esc(im.file)}" target="_blank" rel="noopener"><img loading="lazy" src="/library/${esc(im.file)}" alt=""></a>
+      <figcaption><b>${esc(im.topic)}</b><span class="muted small">${esc(im.subject)} · ${esc(im.kind)}</span><span class="small">${esc(im.caption.slice(0, 140))}</span>
+      <span class="rev"><button class="small primary" data-rev="approved">Approve</button><button class="small ghost danger" data-rev="rejected">Reject</button></span></figcaption></figure>`).join('') : '<div class="muted">No images with this status.</div>';
+}
+let irTimer = null;
+$('#ir-q').addEventListener('input', () => { clearTimeout(irTimer); irTimer = setTimeout(loadImages, 300); });
+for (const id of ['#ir-subject', '#ir-status']) $(id).addEventListener('change', loadImages);
+$('#ir-grid').addEventListener('click', async (e) => {
+  const st = e.target.dataset.rev, card = e.target.closest('[data-img]');
+  if (!st || !card) return;
+  await api('/api/library/' + card.dataset.img, { json: { status: st } });
+  card.remove(); loadOverview();
+});
+loadOverview().catch((e) => toast(e.message, true));
+</script>
+</body>
+</html>

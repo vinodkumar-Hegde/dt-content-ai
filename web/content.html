@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Module editor · DocTutorials</title>
+<link rel="icon" href="/static/doctutorials-mark.png">
+<style>
+:root { --accent: #1e88ff; --navy: #1b2357; --text: #172042; --muted: #5d6b89; --line: rgba(27,35,87,.16); --ok: #059669; --bad: #dc2626; --warn: #b45309; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #fff; color: var(--text); font: 15px/1.5 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+header { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; padding: 10px 22px; border-bottom: 1px solid var(--line); position: sticky; top: 0; background: #fff; z-index: 20; }
+header img { height: 40px; } header .crumb { color: var(--muted); font-size: 14px; } header .crumb b { color: var(--navy); } header nav { margin-left: auto; display: flex; gap: 16px; } header a { color: var(--accent); font-weight: 650; text-decoration: none; }
+main { display: grid; grid-template-columns: 250px minmax(0, 1fr) 290px; gap: 20px; padding: 18px 22px 90px; align-items: start; max-width: 1500px; margin: 0 auto; }
+aside { position: sticky; top: 76px; border: 1px solid var(--line); border-radius: 16px; padding: 14px; }
+aside h2 { margin: 0 0 8px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+label { display: block; font-size: 11.5px; font-weight: 750; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin-bottom: 3px; }
+input, select, textarea { width: 100%; font: inherit; color: inherit; padding: 9px 10px; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+textarea { resize: vertical; line-height: 1.5; } textarea.mono { font: 13.5px/1.55 ui-monospace, SFMono-Regular, Menlo, monospace; }
+input:focus, select:focus, textarea:focus { outline: 2px solid var(--accent); border-color: transparent; }
+button { font: inherit; font-weight: 650; cursor: pointer; padding: 8px 14px; border-radius: 10px; border: 1px solid var(--line); background: #fff; color: var(--navy); }
+button:hover:not(:disabled) { border-color: var(--accent); color: var(--accent); } button:disabled { opacity: .5; cursor: default; }
+button.primary { background: var(--accent); border-color: var(--accent); color: #fff; } button.primary:hover:not(:disabled) { color: #fff; filter: brightness(1.07); }
+button.small { padding: 3px 10px; font-size: 13px; border-radius: 8px; } button.danger { color: var(--bad); } button.block { width: 100%; text-align: left; margin-bottom: 7px; }
+.sub { display: grid; grid-template-columns: 24px minmax(0, 1fr) auto; gap: 8px; align-items: center; padding: 7px 8px; border-radius: 10px; cursor: pointer; border: 1px solid transparent; }
+.sub:hover { border-color: var(--line); } .sub.on { border: 2px solid var(--accent); padding: 6px 7px; }
+.sub .n { width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; font-weight: 800; font-size: 12px; border: 2px solid var(--muted); color: var(--muted); } .sub.pub .n { border-color: var(--ok); color: var(--ok); }
+.sub b { font-weight: 650; line-height: 1.25; display: block; } .sub small { color: var(--muted); font-size: 11.5px; }
+.sub .mv { display: flex; flex-direction: column; } .sub .mv button { padding: 0 5px; font-size: 9px; line-height: 13px; border-radius: 4px; border-color: transparent; }
+.add { display: flex; gap: 6px; margin-top: 10px; } .add input { padding: 7px 9px; }
+.title { font-size: 26px; font-weight: 750; color: var(--navy); border: 0; padding: 4px 0; letter-spacing: -.02em; } .title:focus { outline: none; border-bottom: 2px solid var(--accent); border-radius: 0; }
+.pill { display: inline-block; padding: 1px 10px; border-radius: 999px; font-size: 11.5px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; border: 1.5px solid var(--warn); color: var(--warn); } .pill.pub { border-color: var(--ok); color: var(--ok); }
+.row { display: flex; gap: 10px; flex-wrap: wrap; align-items: flex-end; } .row > * { flex: 1 1 150px; } .row > .fit { flex: 0 0 auto; }
+.ins { display: flex; gap: 6px; align-items: center; justify-content: center; margin: 2px 0 8px; opacity: .3; transition: opacity .15s; } .ins:hover, .ins:focus-within { opacity: 1; }
+.ins span { font-size: 12px; font-weight: 700; color: var(--accent); } .ins button { padding: 2px 10px; font-size: 12px; border-radius: 999px; }
+.blk { border: 1px solid var(--line); border-left: 5px solid var(--c, var(--accent)); border-radius: 14px; padding: 12px 14px; margin-bottom: 4px; }
+.blk > .head { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; } .blk > .head b { color: var(--c); text-transform: uppercase; letter-spacing: .07em; font-size: 12px; } .blk > .head span { margin-left: auto; display: flex; gap: 4px; }
+.b-text { --c: #2563eb; } .b-image { --c: #7c3aed; } .b-video { --c: #db2777; } .b-qa { --c: #059669; } .b-diagram { --c: #d97706; }
+.b-image.over, .b-video.over { outline: 3px solid var(--accent); outline-offset: 2px; }
+.field { margin-bottom: 8px; }
+.stu-fig { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(240px, 1fr); gap: 16px; align-items: start; } .stu-fig .left { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; } .stu-fig .right { min-width: 0; }
+.pinbox { position: relative; display: inline-block; max-width: 100%; border: 2px solid var(--navy); border-radius: 10px; overflow: hidden; cursor: crosshair; line-height: 0; }
+.pinbox img { max-width: 100%; max-height: 540px; display: block; }
+.pin { position: absolute; width: 26px; height: 26px; margin: -13px 0 0 -13px; border-radius: 50%; background: #e11d48; color: #fff; font: 800 12px/22px system-ui; text-align: center; border: 2px solid #fff; box-shadow: 0 2px 6px rgba(0,0,0,.35); cursor: grab; user-select: none; }
+.pins { display: grid; gap: 6px; } .pinrow { display: grid; grid-template-columns: 26px minmax(100px, 1fr) minmax(0, 1.6fr) auto; gap: 6px; align-items: center; } .pinrow input { padding: 6px 8px; }
+.pinrow .k { width: 24px; height: 24px; border-radius: 50%; background: #e11d48; color: #fff; font: 800 12px/24px system-ui; text-align: center; }
+.lg-head2 { margin: 8px 0 4px; font-size: 12px; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); }
+.dropzone { display: grid; place-items: center; gap: 6px; padding: 28px 16px; border: 2px dashed #7c3aed; border-radius: 14px; text-align: center; color: var(--navy); } .dropzone b { font-size: 16px; } .dropzone span { color: var(--muted); }
+.btnlike { display: inline-block; font-weight: 650; cursor: pointer; padding: 7px 14px; border-radius: 10px; border: 1px solid var(--line); color: var(--navy); margin: 0; text-transform: none; letter-spacing: 0; font-size: 14px; } .btnlike:hover { border-color: var(--accent); color: var(--accent); } .btnlike.small { padding: 3px 9px; font-size: 12px; border-radius: 8px; }
+details.speed { margin-top: 8px; } details.speed summary { cursor: pointer; font-size: 13px; font-weight: 650; color: var(--accent); } details.speed textarea, details.speed p { margin-top: 6px; }
+.dgm { display: grid; grid-template-columns: minmax(250px, 1fr) minmax(0, 1.5fr); gap: 16px; align-items: start; } .dgm .dr { border: 1px solid var(--line); border-radius: 12px; padding: 10px; overflow: auto; max-height: 560px; } .dgm .dl > * { margin-bottom: 8px; }
+.opt { display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: 8px; align-items: center; margin-bottom: 6px; } .opt input[type=radio] { width: 18px; height: 18px; padding: 0; }
+.hint { font-size: 12.5px; color: var(--muted); margin: 4px 0 0; } .muted { color: var(--muted); }
+.bar { position: fixed; left: 0; right: 0; bottom: 0; display: flex; gap: 10px; align-items: center; justify-content: flex-end; padding: 10px 22px; background: #fff; border-top: 1px solid var(--line); z-index: 20; } .bar .state { margin-right: auto; color: var(--muted); }
+video { max-width: 100%; max-height: 320px; border-radius: 10px; background: #000; }
+#toast { position: fixed; left: 50%; bottom: 74px; transform: translateX(-50%); background: var(--navy); color: #fff; padding: 9px 16px; border-radius: 10px; opacity: 0; transition: opacity .2s; pointer-events: none; z-index: 40; max-width: 90vw; } #toast.on { opacity: 1; } #toast.err { background: var(--bad); }
+dialog#picker { width: min(900px, 94vw); border: 0; border-radius: 18px; padding: 20px; box-shadow: 0 30px 80px rgba(27,35,87,.35); } dialog::backdrop { background: rgba(255,255,255,.9); }
+.tabs { display: flex; gap: 8px; margin: 10px 0; flex-wrap: wrap; } .tabs button.on { border: 2px solid var(--accent); color: var(--accent); }
+.cres { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; margin-top: 10px; max-height: 440px; overflow-y: auto; }
+.cres button { display: grid; gap: 3px; padding: 6px; text-align: left; font-weight: 500; } .cres img { width: 100%; height: 110px; object-fit: contain; border-radius: 6px; border: 1px solid var(--line); } .cres span { font-size: 11.5px; line-height: 1.25; overflow-wrap: anywhere; } .cres small { font-size: 10.5px; color: var(--muted); }
+@media (max-width: 1150px) { main { grid-template-columns: minmax(0, 1fr); } aside { position: static; } .stu-fig, .dgm { grid-template-columns: minmax(0, 1fr); } }
+</style>
+</head>
+<body>
+<header><img src="/static/doctutorials-logo.png" alt="DocTutorials"><span class="crumb" id="crumb"></span><nav><a href="/admin">← Content Studio</a><a href="/">Student app</a></nav></header>
+<main>
+  <aside id="left"><h2>Modules in this topic</h2><div id="subs"></div><div class="add"><input id="new-sub" placeholder="New module name" aria-label="New module name"><button id="add-sub" class="primary fit">Add</button></div></aside>
+  <section id="editor"><p class="muted">Loading…</p></section>
+  <aside id="helper">
+    <h2>Helper</h2>
+    <button class="primary block" id="auto">Write this module from my sources</button>
+    <p class="hint" id="auto-state" style="margin:-2px 0 12px"></p>
+    <button class="block" id="h-pic">Add a picture…</button>
+    <button class="block" data-gen="flow">Make a flowchart</button>
+    <button class="block" data-gen="mind">Make a mind map</button>
+    <button class="block" id="h-q">Add exam questions</button>
+    <h2 style="margin-top:14px">Or add by hand</h2>
+    <div class="row"><button class="small" data-add="text">Text</button><button class="small" data-add="image">Picture</button><button class="small" data-add="video">Video</button><button class="small" data-add="qa">Question</button><button class="small" data-add="diagram">Diagram</button></div>
+  </aside>
+</main>
+<div class="bar" id="bar" hidden><span class="state" id="state"></span><button id="del-sub" class="danger">Delete</button><button id="preview">Preview as student</button><button id="unpub">Unpublish</button><button id="save">Save</button><button id="publish" class="primary">Save and publish</button></div>
+<dialog id="picker">
+  <div class="row" style="align-items:center"><h2 style="margin:0;font-size:20px;color:var(--navy)">Add a picture</h2><button id="pk-close" class="fit">Close</button></div>
+  <div class="tabs" id="pk-tabs"><button data-pk="mine" class="on">My uploads</button><button data-pk="library">Image library</button><button data-pk="commons">Wikimedia Commons</button></div>
+  <div class="row"><input id="pk-q" placeholder="Search by structure or topic"><button id="pk-go" class="primary fit">Search</button></div>
+  <p class="hint" id="pk-hint"></p>
+  <div id="pk-res" class="cres"></div>
+</dialog>
+<div id="toast" role="status"></div>
+<script type="module">
+import { renderDiagram, EXAMPLES } from '/static/diagram.js';
+const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+let tt; const toast = (m, err) => { const t = $('#toast'); t.textContent = m; t.className = 'on' + (err ? ' err' : ''); clearTimeout(tt); tt = setTimeout(() => (t.className = ''), 3200); };
+async function api(path, opts = {}) {
+  if (opts.json !== undefined) opts = { ...opts, method: opts.method || 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(opts.json) };
+  const r = await fetch(path, opts);
+  if (!r.ok) { let d = r.statusText; try { d = (await r.json()).detail || d; } catch {} throw new Error(typeof d === 'string' ? d : JSON.stringify(d)); }
+  return r.json();
+}
+let cur = null, blocks = [], subs = [], dirty = false, srcCount = 0, pickAt = null, pkTab = 'mine', crumbInfo = {};
+const mark = (d = true) => { dirty = d; $('#state').textContent = cur ? `${cur.name} · ${cur.status === 'published' ? 'published' : 'draft'}${d ? ' · unsaved changes' : ' · saved'}` : ''; };
+window.addEventListener('beforeunload', (e) => { if (dirty) e.preventDefault(); });
+const leave = () => !dirty || confirm('Discard the unsaved changes to this module?');
+
+// ---- open a module (always reached from the Content Studio)
+async function init() {
+  const id = +new URLSearchParams(location.search).get('sub');
+  if (!id) return (location.href = '/admin');
+  await openSub(id);
+}
+async function openSub(id) {
+  try { cur = await api('/api/admin/modules/' + id); } catch (e) { $('#editor').innerHTML = `<p class="muted">${esc(e.message)}</p>`; return; }
+  blocks = cur.blocks.map((b) => ({ ...b }));
+  history.replaceState(null, '', '?sub=' + id);
+  const q = new URLSearchParams({ course: cur.course || 'mbbs', subject: cur.subject, topic: cur.topic });
+  const [list, syl, src] = await Promise.all([api('/api/admin/modules?' + q), api('/api/syllabus?course=' + encodeURIComponent(cur.course || 'mbbs')), api('/api/admin/sources?subject=' + encodeURIComponent(cur.subject))]);
+  subs = list; srcCount = src.sources.length;
+  const ph = syl.phases.find((p) => p.subjects.some((s) => s.name === cur.subject));
+  $('#crumb').innerHTML = [syl.course?.name, ph?.year, cur.subject, cur.topic].filter(Boolean).map((x, i, a) => i === a.length - 1 ? `<b>${esc(x)}</b>` : esc(x)).join(' › ');
+  document.title = cur.name + ' · Module editor';
+  $('#bar').hidden = false; mark(false); drawSubs(); render();
+  $('#auto-state').textContent = srcCount ? `Uses the ${srcCount} source${srcCount === 1 ? '' : 's'} you uploaded for ${cur.subject}.` : `No sources uploaded for ${cur.subject} yet, so Wikipedia will be used. Add your own sources in the Content Studio.`;
+}
+function drawSubs() {
+  $('#subs').innerHTML = subs.map((s, i) => `<div class="sub ${s.status === 'published' ? 'pub' : ''} ${s.id === cur.id ? 'on' : ''}" data-id="${s.id}"><span class="n">${i + 1}</span><span><b>${esc(s.name)}</b><small>${s.n} block${s.n === 1 ? '' : 's'} · ${s.status}</small></span>
+    <span class="mv"><button data-mv="-1" ${i ? '' : 'disabled'} aria-label="Move up">▲</button><button data-mv="1" ${i < subs.length - 1 ? '' : 'disabled'} aria-label="Move down">▼</button></span></div>`).join('');
+}
+$('#subs').addEventListener('click', async (e) => {
+  const row = e.target.closest('.sub'); if (!row) return;
+  const id = +row.dataset.id, mv = e.target.dataset.mv;
+  if (mv) { const i = subs.findIndex((s) => s.id === id), j = i + +mv; [subs[i], subs[j]] = [subs[j], subs[i]]; await Promise.all(subs.map((s, k) => api('/api/admin/modules/' + s.id, { method: 'PUT', json: { pos: k } }))); return drawSubs(); }
+  if (id !== cur.id && leave()) openSub(id);
+});
+$('#add-sub').addEventListener('click', async () => {
+  const name = $('#new-sub').value.trim(); if (!name) return toast('Type the module name first.', true);
+  if (!leave()) return;
+  try { const s = await api('/api/admin/modules', { json: { subject: cur.subject, topic: cur.topic, name, course: cur.course || 'mbbs' } }); $('#new-sub').value = ''; await openSub(s.id); } catch (err) { toast(err.message, true); }
+});
+$('#new-sub').addEventListener('keydown', (e) => { if (e.key === 'Enter') $('#add-sub').click(); });
+
+// ---- the page: blocks in the order a student meets them
+const NAMES = { text: 'Text', image: 'Picture with pins', video: 'Video', qa: 'Question', diagram: 'Diagram' };
+const insBar = (i) => `<div class="ins"><span>＋ Add here</span><button data-addat="text" data-at="${i}">Text</button><button data-addat="image" data-at="${i}">Picture</button><button data-addat="diagram" data-at="${i}">Diagram</button><button data-addat="video" data-at="${i}">Video</button><button data-addat="qa" data-at="${i}">Question</button></div>`;
+function render() {
+  $('#editor').innerHTML = `<div class="row" style="align-items:center;margin-bottom:6px"><input class="title" id="s-name" value="${esc(cur.name)}" aria-label="Module name"><span class="pill fit ${cur.status === 'published' ? 'pub' : ''}">${cur.status}</span></div>
+    <div id="blocks">${blocks.map((b, i) => insBar(i) + blockHTML(b, i)).join('')}${insBar(blocks.length)}</div>
+    ${blocks.length ? '' : '<p class="muted" style="text-align:center">This module is empty. Press <b>Write this module from my sources</b> on the right, or add content by hand.</p>'}
+    ${cur.sources?.length ? `<p class="hint">Drafted from: ${cur.sources.map((s) => s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>` : esc(s.title)).join(', ')}</p>` : ''}`;
+  $$('[data-prev]').forEach((el) => (el.innerHTML = renderDiagram(blocks[+el.dataset.prev])));
+}
+function blockHTML(b, i) {
+  const head = `<div class="head"><b>${i + 1} · ${NAMES[b.kind]}</b><span><button class="small" data-up="${i}" ${i ? '' : 'disabled'}>▲</button><button class="small" data-down="${i}" ${i < blocks.length - 1 ? '' : 'disabled'}>▼</button><button class="small danger" data-del="${i}">Remove</button></span></div>`;
+  let body = '';
+  if (b.kind === 'text') body = `<div class="field"><label>Heading</label><input data-f="title" value="${esc(b.title)}" placeholder="e.g. In simple words, Clinical correlation, High-yield points"></div>
+    <div class="field"><label>Text</label><textarea data-f="body" rows="${Math.max(4, Math.min(16, (b.body || '').split('\n').length + 2))}" placeholder="Short paragraphs. Use - for bullets and **bold** for key terms.">${esc(b.body)}</textarea></div>`;
+  if (b.kind === 'image') body = !b.file
+    ? `<div class="dropzone"><b>Drop a picture here</b><span>or</span><div class="row" style="justify-content:center"><label class="btnlike fit">Choose a file<input type="file" accept="image/*" data-upload="${i}" hidden></label><button class="fit" data-pickat="${i}">Find a picture…</button></div></div>`
+    : `<div class="stu-fig"><div class="left"><div class="pinbox" data-pinbox="${i}"><img src="/media/${esc(b.file)}" alt="" draggable="false">${(b.annotations || []).map((p, k) => `<span class="pin" data-pin="${k}" style="left:${p.x}%;top:${p.y}%">${k + 1}</span>`).join('')}</div>
+        <p class="hint">Click the picture to place a pin. Drag a pin to move it.</p>
+        ${b.labels_from ? '<p class="hint" style="color:var(--ok);font-weight:650">These labels come from the picture saved in Memory. Save the module to keep them here.</p>' : ''}
+        <div class="row"><label class="btnlike small fit">Replace picture<input type="file" accept="image/*" data-upload="${i}" hidden></label><button class="small fit" data-pickat="${i}">Find another…</button></div></div>
+      <div class="right"><div class="field"><label>Caption (what the picture shows)</label><input data-f="caption" value="${esc(b.caption)}"></div>
+        <div class="lg-head2">${(b.annotations || []).length} structures</div>
+        <div class="pins">${(b.annotations || []).map((p, k) => `<div class="pinrow"><span class="k">${k + 1}</span><input data-pf="label" data-k="${k}" value="${esc(p.label)}" placeholder="Name of the structure"><input data-pf="note" data-k="${k}" value="${esc(p.note)}" placeholder="Why it matters (one line)"><button class="small danger" data-pdel="${k}" aria-label="Remove pin ${k + 1}">✕</button></div>`).join('') || '<p class="muted">No pins yet. Click a structure on the picture.</p>'}</div>
+        <details class="speed" ${(b._queue || '').trim() ? 'open' : ''}><summary>Faster: type all the names first</summary>
+          <textarea data-queue rows="${Math.max(3, Math.min(8, (b._queue || '').split('\n').length + 1))}" placeholder="One per line, as: name | why it matters. Then click each structure on the picture: every click places the next name.">${esc(b._queue || '')}</textarea>
+          <div class="row" style="margin-top:6px"><button class="small fit" data-suggest="${i}">Suggest names from the text</button><span class="hint">${(b._queue || '').trim() ? 'Next click places: <b>' + esc((b._queue || '').trim().split('\n')[0].split('|')[0]) + '</b>' : ''}</span></div></details>
+        <div class="field" style="margin-top:8px"><label>Credit (author · licence)</label><input data-f="credit" value="${esc(b.credit)}"></div></div></div>`;
+  if (b.kind === 'video') body = b.file
+    ? `<video controls preload="metadata" src="/media/${esc(b.file)}"></video><div class="row" style="margin-top:8px"><label class="btnlike small fit">Replace video<input type="file" accept="video/*" data-upload="${i}" hidden></label><div><label>Caption</label><input data-f="caption" value="${esc(b.caption)}"></div></div>`
+    : `<div class="dropzone"><b>Drop a video clip here</b><span>mp4, webm or mov · short clips work best</span><label class="btnlike">Choose a file<input type="file" accept="video/*" data-upload="${i}" hidden></label></div>`;
+  if (b.kind === 'diagram') body = `<div class="dgm"><div class="dl"><div class="row"><div class="fit"><label>Kind</label><select data-f="type"><option value="flow" ${b.type !== 'mind' ? 'selected' : ''}>Flowchart</option><option value="mind" ${b.type === 'mind' ? 'selected' : ''}>Mind map</option></select></div><div><label>Title</label><input data-f="title" value="${esc(b.title)}"></div></div>
+      <div><label>Outline</label><textarea class="mono" data-f="text" rows="${Math.max(9, Math.min(18, (b.text || '').split('\n').length + 2))}" spellcheck="false" placeholder="One box per line.">${esc(b.text)}</textarea></div>
+      <div class="row"><button class="small fit" data-dgen="${i}">Create from my sources</button><button class="small fit" data-dex="${i}">Insert an example</button></div>
+      <details class="speed"><summary>How to write it</summary><p class="hint">${b.type === 'mind' ? 'One idea per line. Indent a line (two spaces) to make it a sub-idea of the line above.' : 'One box per line. <b>A -&gt; B -&gt; C</b> chains boxes. Indent a line to branch from the box above. Start a decision with <b>?</b> and label its branches with <b>[Yes]</b> or <b>[No]</b>.'}</p></details></div>
+      <div class="dr" data-prev="${i}"></div></div>`;
+  if (b.kind === 'qa') body = `<div class="row"><div class="fit"><label>Type</label><select data-f="type"><option value="mcq" ${b.type === 'mcq' ? 'selected' : ''}>Multiple choice</option><option value="short" ${b.type !== 'mcq' ? 'selected' : ''}>Short answer</option></select></div><div><label>Question</label><input data-f="q" value="${esc(b.q)}"></div></div>
+    ${b.type === 'mcq' ? `<div class="field" style="margin-top:8px"><label>Options · mark the correct one</label>${[0, 1, 2, 3].map((k) => `<div class="opt"><input type="radio" name="ans-${i}" data-ans="${k}" ${+b.answer === k ? 'checked' : ''} aria-label="Option ${k + 1} is correct"><input data-opt="${k}" value="${esc((b.options || [])[k] || '')}" placeholder="Option ${'ABCD'[k]}"></div>`).join('')}</div><div class="field"><label>Explanation shown after answering</label><textarea data-f="explain" rows="2">${esc(b.explain)}</textarea></div>`
+      : `<div class="field" style="margin-top:8px"><label>Answer</label><textarea data-f="a" rows="3">${esc(b.a)}</textarea></div>`}`;
+  return `<div class="blk b-${b.kind}" data-i="${i}">${head}${body}</div>`;
+}
+const blank = { text: () => ({ kind: 'text', title: '', body: '' }), image: () => ({ kind: 'image', file: '', caption: '', credit: '', source_url: '', annotations: [] }), video: () => ({ kind: 'video', file: '', caption: '' }),
+  diagram: () => ({ kind: 'diagram', type: 'flow', title: '', text: '', caption: '' }), qa: () => ({ kind: 'qa', type: 'mcq', q: '', options: ['', '', '', ''], answer: 0, explain: '', a: '' }) };
+
+// ---- typing
+$('#editor').addEventListener('input', (e) => {
+  if (e.target.id === 's-name') { cur.name = e.target.value; return mark(); }
+  const box = e.target.closest('.blk'); if (!box) return;
+  const b = blocks[+box.dataset.i], t = e.target;
+  if (t.dataset.f && t.type !== 'file') {
+    b[t.dataset.f] = t.value; mark();
+    if (b.kind === 'diagram') { if (t.dataset.f === 'type') render(); else $(`[data-prev="${box.dataset.i}"]`).innerHTML = renderDiagram(b); }
+    else if (t.dataset.f === 'type') render();
+  }
+  if (t.dataset.opt) { b.options = b.options || []; b.options[+t.dataset.opt] = t.value; mark(); }
+  if (t.dataset.ans) { b.answer = +t.dataset.ans; mark(); }
+  if (t.dataset.pf) { b.annotations[+t.dataset.k][t.dataset.pf] = t.value; mark(); }
+  if (t.dataset.queue !== undefined) b._queue = t.value;
+});
+
+// ---- pictures and videos: choose a file, or drop one on the block
+async function uploadTo(i, file) {
+  const fd = new FormData(); fd.append('file', file);
+  try { const r = await api('/api/admin/media', { method: 'POST', body: fd }); if (r.kind !== blocks[i].kind) throw new Error(`That is ${r.kind === 'image' ? 'a picture' : 'a video'}; use a ${blocks[i].kind === 'image' ? 'picture' : 'video'} block for it.`); blocks[i].file = r.file; if (blocks[i].kind === 'image') blocks[i].annotations = []; mark(); render(); toast(r.kind === 'image' ? 'Picture added. Click a structure on it to place the first pin.' : 'Video added.'); }
+  catch (err) { toast(err.message, true); }
+}
+$('#editor').addEventListener('change', (e) => { const up = e.target.dataset.upload; if (up !== undefined && e.target.files[0]) uploadTo(+up, e.target.files[0]); });
+for (const ev of ['dragenter', 'dragover']) $('#editor').addEventListener(ev, (e) => { const z = e.target.closest('.b-image, .b-video'); if (z) { e.preventDefault(); z.classList.add('over'); } });
+for (const ev of ['dragleave', 'drop']) $('#editor').addEventListener(ev, (e) => { e.target.closest('.b-image, .b-video')?.classList.remove('over'); });
+$('#editor').addEventListener('drop', (e) => { const z = e.target.closest('.b-image, .b-video'); if (!z || !e.dataTransfer.files[0]) return; e.preventDefault(); uploadTo(+z.dataset.i, e.dataTransfer.files[0]); });
+
+// ---- clicks anywhere in the page (blocks, helper, insert bars)
+const textContext = () => blocks.filter((x) => x.kind === 'text').map((x) => `${x.title}: ${x.body}`).join('\n');
+function addBlock(kind, at) { const i = at ?? blocks.length; blocks.splice(i, 0, blank[kind]()); mark(); render(); $(`#blocks .blk[data-i="${i}"]`)?.scrollIntoView({ behavior: 'smooth', block: 'center' }); return i; }
+document.querySelector('main').addEventListener('click', (e) => {
+  const t = e.target, d = t.dataset;
+  if (d.addat) return addBlock(d.addat, +d.at);
+  if (d.add) return addBlock(d.add);
+  if (d.gen) return generate(d.gen);
+  if (t.id === 'auto') return autoDraft();
+  if (t.id === 'h-pic') return openPicker(null);
+  if (t.id === 'h-q') return addQuestions();
+  if (d.pickat !== undefined) return openPicker(+d.pickat);
+  if (d.dgen !== undefined) return generateInto(+d.dgen);
+  if (d.dex !== undefined) { const b = blocks[+d.dex]; b.text = EXAMPLES[b.type === 'mind' ? 'mind' : 'flow']; mark(); return render(); }
+  if (d.up !== undefined) { const i = +d.up; [blocks[i - 1], blocks[i]] = [blocks[i], blocks[i - 1]]; mark(); return render(); }
+  if (d.down !== undefined) { const i = +d.down; [blocks[i + 1], blocks[i]] = [blocks[i], blocks[i + 1]]; mark(); return render(); }
+  if (d.del !== undefined) { if (!confirm('Remove this block?')) return; blocks.splice(+d.del, 1); mark(); return render(); }
+  if (d.suggest !== undefined) return suggest(+d.suggest, t);
+  const box = t.closest('.blk'); if (!box || !$('#editor').contains(t)) return;
+  const b = blocks[+box.dataset.i];
+  if (d.pdel !== undefined) { b.annotations.splice(+d.pdel, 1); mark(); return render(); }
+  const pb = t.closest('.pinbox');
+  if (pb && !t.classList.contains('pin') && !moved) {              // a click on the picture drops a pin; the next waiting name is used
+    const r = $('img', pb).getBoundingClientRect();
+    b.annotations = b.annotations || [];
+    const q = (b._queue || '').split('\n').map((x) => x.trim()).filter(Boolean), [lab, ...note] = (q.shift() || '').split('|');
+    b._queue = q.join('\n');
+    b.annotations.push({ x: +(((e.clientX - r.left) / r.width) * 100).toFixed(1), y: +(((e.clientY - r.top) / r.height) * 100).toFixed(1), label: (lab || '').trim(), note: note.join('|').trim() });
+    mark(); render();
+    if (!b.annotations.at(-1).label) $(`.blk[data-i="${box.dataset.i}"] .pinrow:last-child [data-pf="label"]`)?.focus();
+  }
+});
+let drag = null, moved = false;
+$('#editor').addEventListener('pointerdown', (e) => { if (!e.target.classList.contains('pin')) return; const box = e.target.closest('.blk'); drag = { el: e.target, b: blocks[+box.dataset.i], k: +e.target.dataset.pin, img: $('img', e.target.parentElement) }; moved = false; e.target.setPointerCapture(e.pointerId); e.preventDefault(); });
+$('#editor').addEventListener('pointermove', (e) => {
+  if (!drag) return; moved = true;
+  const r = drag.img.getBoundingClientRect(), x = Math.max(0, Math.min(100, ((e.clientX - r.left) / r.width) * 100)), y = Math.max(0, Math.min(100, ((e.clientY - r.top) / r.height) * 100));
+  drag.el.style.left = x + '%'; drag.el.style.top = y + '%'; drag.b.annotations[drag.k].x = +x.toFixed(1); drag.b.annotations[drag.k].y = +y.toFixed(1);
+});
+$('#editor').addEventListener('pointerup', () => { if (drag && moved) mark(); drag = null; setTimeout(() => (moved = false), 0); });
+
+// ---- the Helper: the system acts as the brain
+async function autoDraft() {
+  if (dirty) return toast('Save your changes first.', true);
+  const id = cur.id; $('#auto').disabled = true;
+  try { await api(`/api/admin/modules/${id}/autodraft`, { method: 'POST' }); } catch (err) { $('#auto').disabled = false; return toast(err.message, true); }
+  for (;;) {
+    await new Promise((r) => setTimeout(r, 2500));
+    const j = (await api('/api/admin/jobs').catch(() => [])).find((x) => x.id === 'draft-' + id);
+    if (cur?.id === id) $('#auto-state').textContent = j ? `${j.stage}${j.error ? ' · ' + j.error : ''}` : 'Working…';
+    if (!j || j.finished) { $('#auto').disabled = false; if (cur?.id === id && !dirty) { if (j?.error) toast(j.error, true); else { await openSub(id); toast('Draft written. Check every line before publishing.'); } } break; }
+  }
+}
+async function makeDiagram(kind, btn) {
+  const old = btn?.textContent; if (btn) { btn.disabled = true; btn.textContent = 'Drawing… about a minute'; }
+  try { return await api('/api/admin/diagram', { json: { kind, subject: cur.subject, name: cur.name, topic: cur.topic, context: textContext() } }); }
+  finally { if (btn) { btn.disabled = false; btn.textContent = old; } }
+}
+async function generate(kind) {
+  const btn = $(`[data-gen="${kind}"]`);
+  try { const r = await makeDiagram(kind, btn); blocks.push({ kind: 'diagram', type: kind, title: r.title, text: r.text, caption: '' }); mark(); render(); toast(`Drawn from ${r.from.join(', ')}. Edit the outline to change it.`); $('#blocks .blk:last-child')?.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+  catch (err) { toast(err.message, true); }
+}
+async function generateInto(i) {
+  const b = blocks[i];
+  try { const r = await makeDiagram(b.type, $(`[data-dgen="${i}"]`)); b.text = r.text; if (!b.title) b.title = r.title; mark(); render(); toast(`Drawn from ${r.from.join(', ')}.`); } catch (err) { toast(err.message, true); }
+}
+async function addQuestions() {
+  try { const qs = await api(`/api/admin/modules/${cur.id}/questions`); if (!qs.length) return toast('No exam questions about this name were found in the question bank.', true); blocks.push(...qs); mark(); render(); toast(`${qs.length} real exam questions added, with their answer keys.`); } catch (err) { toast(err.message, true); }
+}
+async function suggest(i, btn) {
+  const b = blocks[i]; btn.disabled = true; btn.textContent = 'Thinking…';
+  try {
+    const rows = await api('/api/admin/labels', { json: { caption: b.caption, context: textContext() } });
+    b._queue = [(b._queue || '').trim(), ...rows.map((r) => `${r.label} | ${r.note}`)].filter(Boolean).join('\n'); render();
+    toast(rows.length ? 'Names suggested. Remove any that are not in this picture, then click each structure.' : 'No names could be suggested; type them instead.', !rows.length);
+  } catch (err) { btn.disabled = false; btn.textContent = 'Suggest names from the text'; toast(err.message, true); }
+}
+
+// ---- picture finder: my uploads, the image library, Wikimedia Commons
+function openPicker(at) { pickAt = at; $('#pk-q').value = cur.name; $('#picker').showModal(); pickerSearch(); }
+$('#pk-close').addEventListener('click', () => $('#picker').close());
+$('#pk-tabs').addEventListener('click', (e) => { const b = e.target.closest('[data-pk]'); if (!b) return; pkTab = b.dataset.pk; $$('#pk-tabs button').forEach((x) => x.classList.toggle('on', x === b)); pickerSearch(); });
+$('#pk-go').addEventListener('click', pickerSearch);
+$('#pk-q').addEventListener('keydown', (e) => { if (e.key === 'Enter') pickerSearch(); });
+async function pickerSearch() {
+  const q = $('#pk-q').value.trim(), out = $('#pk-res');
+  $('#pk-hint').textContent = { mine: `Pictures you uploaded for ${cur.subject}.`, library: 'The built-in image library: slides, specimens, signs and diagrams with their credits.', commons: 'Openly licensed pictures from Wikimedia Commons. A copy is saved with its credit.' }[pkTab];
+  out.innerHTML = '<p class="muted">Searching…</p>';
+  try {
+    let rows;
+    if (pkTab === 'commons') rows = (await api('/api/admin/commons?q=' + encodeURIComponent(q))).map((r) => ({ key: 'c:' + r.title, img: r.thumb, name: r.title.replace(/^File:/, ''), sub: `${r.licence} · ${r.width || '?'} px wide` }));
+    else { const r = await api(`/api/admin/pictures?q=${encodeURIComponent(q)}&subject=${encodeURIComponent(cur.subject)}`); rows = pkTab === 'mine' ? r.mine.map((x) => ({ key: 'm:' + x.file, img: '/media/' + x.file, name: x.caption || x.name, sub: 'Your upload' })) : r.library.map((x) => ({ key: 'l:' + x.id, img: '/library/' + x.file, name: x.title, sub: x.licence })); }
+    out.innerHTML = rows.length ? rows.map((r) => `<button data-key="${esc(r.key)}"><img src="${esc(r.img)}" alt="" loading="lazy"><span>${esc(r.name.slice(0, 60))}</span><small>${esc(r.sub)}</small></button>`).join('') : `<p class="muted">Nothing found. ${pkTab === 'mine' ? 'Upload pictures to this subject in the Content Studio, or try the other tabs.' : 'Try other words.'}</p>`;
+  } catch (err) { out.innerHTML = `<p class="muted">${esc(err.message)}</p>`; }
+}
+$('#pk-res').addEventListener('click', async (e) => {
+  const btn = e.target.closest('[data-key]'); if (!btn) return;
+  const [kind, ...rest] = btn.dataset.key.split(':'), id = rest.join(':'); btn.disabled = true;
+  try {
+    let r;
+    if (kind === 'c') r = await api('/api/admin/commons/import', { json: { title: id } });
+    else if (kind === 'l') r = await api('/api/admin/pictures/import', { json: { id: +id } });
+    else { const src = (await api(`/api/admin/pictures?q=&subject=${encodeURIComponent(cur.subject)}`)).mine.find((x) => x.file === id); r = { file: id, caption: src?.caption || '', credit: '', source_url: '', annotations: src?.annotations || [] }; }
+    const img = { kind: 'image', file: r.file, caption: r.caption || '', credit: r.credit || '', source_url: r.source_url || '', annotations: (r.annotations || []).map((p) => ({ ...p })) };
+    let at = blocks.length;
+    if (pickAt !== null && blocks[pickAt]?.kind === 'image') { img._queue = blocks[pickAt]._queue; blocks[pickAt] = img; at = pickAt; } else blocks.push(img);
+    $('#picker').close(); mark(); render(); toast(img.annotations.length ? `Picture added with its ${img.annotations.length} labelled parts.` : 'Picture added. Now click each structure on it.'); $(`#blocks .blk[data-i="${at}"]`)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  } catch (err) { btn.disabled = false; toast(err.message, true); }
+});
+
+// ---- save, publish, preview
+const reviewerName = () => { let n = ''; try { n = localStorage.getItem('st-reviewer') || ''; } catch {} if (!n) { n = (prompt('Your name. It is recorded as the person who verified this:') || '').trim(); try { if (n) localStorage.setItem('st-reviewer', n); } catch {} } return n; };
+async function save(status) {
+  const bad = blocks.find((b) => b.kind === 'image' && (b.annotations || []).some((p) => !p.label.trim()));
+  if (bad) return toast('Name every pin on the picture, or remove the unnamed ones.', true);
+  const reviewer = status === 'published' ? reviewerName() : undefined;
+  if (status === 'published' && !reviewer) return false;
+  try {
+    cur = await api('/api/admin/modules/' + cur.id, { method: 'PUT', json: { name: cur.name, status: status || undefined, blocks, reviewer } });
+    blocks = cur.blocks.map((b) => ({ ...b })); subs = await api(`/api/admin/modules?course=${encodeURIComponent(cur.course || 'mbbs')}&subject=${encodeURIComponent(cur.subject)}&topic=${encodeURIComponent(cur.topic)}`);
+    mark(false); drawSubs(); render();
+    toast(status === 'published' ? 'Verified and published. Students can study this module now.' : status === 'draft' ? 'Unpublished.' : 'Saved.');
+    return true;
+  } catch (err) { toast(err.message, true); return false; }
+}
+$('#save').addEventListener('click', () => save());
+$('#publish').addEventListener('click', async () => { if (await save('published')) api('/api/admin/studio/train', { method: 'POST' }).catch(() => {}); });
+$('#unpub').addEventListener('click', () => save('draft'));
+$('#preview').addEventListener('click', async () => { if (!dirty || (await save())) window.open('/?preview=' + cur.id, '_blank'); });
+$('#del-sub').addEventListener('click', async () => {
+  if (!confirm(`Delete the module “${cur.name}” and all its content? This cannot be undone.`)) return;
+  await api('/api/admin/modules/' + cur.id, { method: 'DELETE' }); mark(false); location.href = '/admin';
+});
+init().catch((e) => toast(e.message, true));
+</script>
+</body>
+</html>

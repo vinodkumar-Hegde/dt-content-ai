@@ -1,0 +1,771 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Content Studio · DocTutorials</title>
+<link rel="icon" href="/static/doctutorials-mark.png">
+<style>
+:root { --accent: #1e88ff; --navy: #1b2357; --text: #172042; --muted: #5d6b89; --line: rgba(27,35,87,.16); --ok: #059669; --bad: #dc2626; --warn: #b45309; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #fff; color: var(--text); font: 15px/1.5 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+header { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; padding: 10px 22px; border-bottom: 1px solid var(--line); }
+header img { height: 40px; } header strong { font-size: 19px; color: var(--navy); } header nav { margin-left: auto; display: flex; gap: 16px; } header a { color: var(--accent); font-weight: 650; text-decoration: none; }
+.bar { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; padding: 0 22px; border-bottom: 1px solid var(--line); position: sticky; top: 0; background: #fff; z-index: 10; }
+.bar .tabs { display: flex; gap: 4px; } .bar .tabs button { border: 0; border-bottom: 3px solid transparent; border-radius: 0; padding: 12px 18px; font-size: 16px; } .bar .tabs button.on { border-bottom-color: var(--accent); color: var(--accent); }
+.bar .sp { margin-left: auto; display: flex; gap: 10px; align-items: center; } .bar select { width: auto; min-width: 170px; font-weight: 700; color: var(--navy); padding: 7px 10px; }
+main { max-width: 1120px; margin: 0 auto; padding: 18px 22px 80px; }
+label { display: block; font-size: 11.5px; font-weight: 750; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin-bottom: 3px; }
+select, input[type=text], input:not([type]) { width: 100%; font: inherit; color: inherit; padding: 9px 10px; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+button { font: inherit; font-weight: 650; cursor: pointer; padding: 8px 15px; border-radius: 10px; border: 1px solid var(--line); background: #fff; color: var(--navy); }
+button:hover:not(:disabled) { border-color: var(--accent); color: var(--accent); } button:disabled { opacity: .5; cursor: default; }
+button.primary { background: var(--accent); border-color: var(--accent); color: #fff; } button.primary:hover:not(:disabled) { color: #fff; filter: brightness(1.07); }
+button.small { padding: 3px 11px; font-size: 13px; border-radius: 8px; } button.danger { color: var(--bad); } button.ghost { border-style: dashed; color: var(--accent); } a.btn { text-decoration: none; }
+button.ic { padding: 0 7px; font-size: 14px; line-height: 24px; border-color: transparent; color: var(--muted); background: none; } button.ic:hover { border-color: var(--line); color: var(--accent); }
+.muted { color: var(--muted); }
+/* ---- the nested view */
+.tools { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-bottom: 12px; } .tools input[type=search] { flex: 1 1 260px; padding: 9px 12px; border: 1px solid var(--line); border-radius: 999px; font: inherit; }
+.tools label.ck { display: flex; gap: 6px; align-items: center; text-transform: none; letter-spacing: 0; font-size: 13.5px; margin: 0; cursor: pointer; font-weight: 600; color: var(--text); }
+.nr { display: flex; align-items: center; gap: 8px; padding: 7px 10px; border-radius: 10px; cursor: pointer; border: 1px solid transparent; }
+.nr:hover { border-color: var(--line); } .nr .ar { width: 14px; color: var(--muted); font-size: 12px; flex: none; } .nr .lb { font-weight: 700; color: var(--navy); }
+.nr .meta { margin-left: 8px; color: var(--muted); font-size: 13px; } .nr .acts { margin-left: auto; display: flex; gap: 4px; opacity: 0; transition: opacity .12s; } .nr:hover .acts, .nr:focus-within .acts { opacity: 1; }
+.l0 > .nr .lb { font-size: 17px; } .l1 { margin-left: 22px; } .l2 { margin-left: 22px; } .l1 > .nr .lb { font-size: 15.5px; } .l2 > .nr .lb { font-weight: 650; font-size: 15px; }
+.kids { border-left: 2px solid var(--line); margin-left: 16px; padding-left: 4px; }
+.pub-dot { width: 9px; height: 9px; border-radius: 50%; border: 2px solid var(--line); flex: none; } .pub-dot.on { border-color: var(--ok); background: var(--ok); } .pub-dot.dr { border-color: var(--warn); background: var(--warn); }
+.mr { display: grid; grid-template-columns: 24px minmax(0, 1fr) auto; gap: 10px; align-items: center; margin: 3px 0 3px 22px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 12px; }
+.mr .no { width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; font-size: 12px; font-weight: 800; border: 2px solid var(--muted); color: var(--muted); } .mr.pub .no { border-color: var(--ok); color: var(--ok); }
+.mr b { color: var(--navy); } .mr small { display: block; color: var(--muted); font-size: 12.5px; }
+.mr .go { display: flex; gap: 5px; align-items: center; flex-wrap: wrap; justify-content: flex-end; } .st { font-size: 11.5px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; margin-right: 4px; } .st.pub { color: var(--ok); } .st.dr { color: var(--warn); }
+.empty { padding: 20px; text-align: center; color: var(--muted); border: 2px dashed var(--line); border-radius: 14px; margin: 6px 0; }
+.strip { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; padding: 10px 14px; border: 1.5px solid var(--warn); border-radius: 12px; margin-bottom: 12px; color: var(--warn); font-weight: 650; } .strip .sp { margin-left: auto; }
+/* ---- memory */
+.up { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; } .drop { display: grid; place-items: center; gap: 4px; text-align: center; padding: 22px 14px; border: 2px dashed var(--accent); border-radius: 14px; cursor: pointer; color: var(--navy); } .drop.over { border-style: solid; } .drop b { font-size: 16px; } .drop span { color: var(--muted); font-size: 13px; }
+.drop.pics { border-color: #7c3aed; } .mapline { display: flex; gap: 10px; align-items: end; flex-wrap: wrap; margin: 12px 0; } .mapline > div { flex: 1 1 280px; }
+.files { margin: 8px 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 6px; } .files li { border: 1px solid var(--line); border-radius: 999px; padding: 2px 11px; font-size: 13px; }
+.pipe { display: flex; align-items: stretch; gap: 0; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; margin: 16px 0; } .pipe > div { flex: 1; padding: 10px 14px; border-right: 1px solid var(--line); } .pipe > div:last-child { border: 0; flex: 1.4; display: flex; gap: 8px; align-items: center; justify-content: center; flex-wrap: wrap; }
+.pipe b { display: block; font-size: 22px; color: var(--navy); line-height: 1.1; } .pipe span { font-size: 12.5px; color: var(--muted); }
+.card { border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; margin-bottom: 12px; }
+.it { display: grid; grid-template-columns: 52px minmax(0, 1fr) minmax(190px, 270px) auto; gap: 12px; align-items: center; margin: 3px 0 3px 22px; padding: 7px 10px; border: 1px solid var(--line); border-radius: 12px; }
+.it .ico { width: 52px; height: 52px; border-radius: 9px; border: 1px solid var(--line); display: grid; place-items: center; overflow: hidden; font-size: 11px; font-weight: 800; color: var(--accent); } .it .ico img { width: 100%; height: 100%; object-fit: cover; }
+.it b { color: var(--navy); display: block; line-height: 1.25; overflow-wrap: anywhere; } .it small { color: var(--muted); font-size: 12.5px; } .it select { padding: 6px 8px; font-size: 13.5px; }
+.it .go { display: flex; gap: 6px; align-items: center; } .chip { font-size: 11px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; border: 1.5px solid var(--line); border-radius: 999px; padding: 0 8px; color: var(--muted); } .chip.trained { border-color: var(--ok); color: var(--ok); } .chip.verified { border-color: #7c3aed; color: #7c3aed; } .chip.mapped { border-color: var(--accent); color: var(--accent); } .chip.unmapped { border-color: var(--warn); color: var(--warn); }
+.job { margin-top: 10px; } .job .top { display: flex; justify-content: space-between; gap: 10px; font-weight: 650; } .job small { color: var(--muted); font-weight: 500; }
+.pbar { height: 8px; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; margin: 4px 0 2px; } .pbar i { display: block; height: 100%; background: var(--accent); transition: width .4s; } .job.done .pbar i { background: var(--ok); } .job.fail .pbar i { background: var(--bad); }
+.pass { border-left: 4px solid var(--accent); padding: 6px 12px; margin: 8px 0; font-size: 14px; } .pass small { color: var(--muted); display: block; font-weight: 650; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; } .row > input { flex: 1 1 260px; }
+/* ---- picture annotation */
+dialog#ann { width: min(1100px, 96vw); border: 0; border-radius: 18px; padding: 18px; box-shadow: 0 30px 80px rgba(27,35,87,.35); } dialog::backdrop { background: rgba(255,255,255,.92); }
+.annbody { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(260px, 1fr); gap: 16px; align-items: start; margin-top: 12px; }
+.pinbox { position: relative; display: inline-block; max-width: 100%; border: 2px solid var(--navy); border-radius: 10px; overflow: hidden; cursor: crosshair; line-height: 0; } .pinbox img { max-width: 100%; max-height: 66vh; display: block; }
+.pin { position: absolute; width: 26px; height: 26px; margin: -13px 0 0 -13px; border-radius: 50%; background: #e11d48; color: #fff; font: 800 12px/22px system-ui; text-align: center; border: 2px solid #fff; box-shadow: 0 2px 6px rgba(0,0,0,.35); cursor: grab; user-select: none; }
+.pinrow { display: grid; grid-template-columns: 26px minmax(90px, 1fr) minmax(0, 1.4fr) auto; gap: 6px; align-items: center; margin-bottom: 6px; } .pinrow input { padding: 6px 8px; } .pinrow .k { width: 24px; height: 24px; border-radius: 50%; background: #e11d48; color: #fff; font: 800 12px/24px system-ui; text-align: center; }
+textarea { width: 100%; font: inherit; padding: 8px 10px; border: 1px solid var(--line); border-radius: 10px; resize: vertical; }
+#toast { position: fixed; left: 50%; bottom: 26px; transform: translateX(-50%); background: var(--navy); color: #fff; padding: 10px 18px; border-radius: 10px; opacity: 0; transition: opacity .2s; pointer-events: none; z-index: 60; max-width: 90vw; } #toast.on { opacity: 1; } #toast.err { background: var(--bad); }
+@media (max-width: 900px) { .up, .annbody { grid-template-columns: 1fr; } .it { grid-template-columns: 52px minmax(0, 1fr); } .it select, .it .go { grid-column: 2; } .mr { grid-template-columns: 24px minmax(0, 1fr); } .mr .go { grid-column: 2; justify-content: flex-start; } .pipe { flex-wrap: wrap; } }
+
+.mm-intro h2 { margin: 0 0 4px; color: var(--navy); } .mm-intro p { margin: 0 0 16px; color: var(--muted); max-width: 80ch; }
+.mm-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-bottom: 18px; }
+.mm-step { border: 1px solid var(--line); border-radius: 14px; padding: 16px; position: relative; } .mm-step h3 { margin: 0 0 6px; font-size: 17px; color: var(--navy); } .mm-step p { margin: 0 0 10px; font-size: 13.5px; color: var(--muted); } .mm-step .w { color: var(--warn); font-weight: 700; }
+.mm-n { position: absolute; top: 14px; right: 14px; width: 26px; height: 26px; border-radius: 50%; border: 1.5px solid var(--accent); color: var(--accent); display: grid; place-items: center; font-weight: 800; font-size: 13px; }
+.mm-step .up { grid-template-columns: 1fr 1fr; gap: 8px; } .mm-step .drop { padding: 10px; } .mm-step button.primary:disabled { opacity: .45; }
+.mm-list { border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; margin-top: 8px; } .mm-head { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-bottom: 8px; } .mm-head h3 { margin: 0; font-size: 16px; color: var(--navy); } .mm-head input { margin-left: auto; width: 200px; }
+.mm-tabs { display: flex; gap: 4px; flex-wrap: wrap; } .mm-tabs button { border: 1px solid transparent; background: #fff; border-radius: 999px; padding: 4px 12px; font-size: 13px; color: var(--muted); font-weight: 650; } .mm-tabs button.on { border-color: var(--accent); color: #0f5fc4; } .mm-tabs small { margin-left: 3px; opacity: .8; }
+.mt { width: 100%; border-collapse: collapse; } .mt th { text-align: left; font-size: 11.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); padding: 6px 8px; border-bottom: 1px solid var(--line); } .mt td { padding: 9px 8px; border-bottom: 1px solid var(--line); vertical-align: middle; } .mt tr:last-child td { border-bottom: 0; }
+.mt-name { display: flex; align-items: center; gap: 10px; min-width: 220px; } .mt-name img { width: 42px; height: 42px; object-fit: cover; border-radius: 8px; border: 1px solid var(--line); } .mt-doc { width: 42px; height: 42px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 8px; font-size: 11px; font-weight: 800; color: var(--muted); } .mt-name b { display: block; color: var(--navy); } .mt-name small { color: var(--muted); }
+.mt select { max-width: 230px; } .mt-act { white-space: nowrap; text-align: right; } .mt-act button { margin-left: 4px; }
+.st { display: inline-block; padding: 3px 10px; border-radius: 999px; border: 1.5px solid var(--line); font-size: 12px; font-weight: 700; white-space: nowrap; } .st.warn { color: var(--warn); border-color: var(--warn); } .st.wait { color: #b45309; border-color: #e0a85a; } .st.ok { color: #0f5fc4; border-color: var(--accent); } .st.done { color: #047857; border-color: #10b981; }
+.mm-h { margin: 20px 0 8px; color: var(--navy); font-size: 16px; } .learned { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; } .learned > div { border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; } .learned b { display: block; font-size: 24px; color: var(--navy); } .learned span { font-size: 12.5px; color: var(--muted); }
+.mm-adv { margin-top: 14px; border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; } .mm-adv summary { cursor: pointer; font-weight: 700; color: var(--navy); } .mm-adv p { color: var(--muted); font-size: 13.5px; }
+@media (max-width: 1000px) { .mm-steps, .learned { grid-template-columns: 1fr; } }
+
+.lib-tabs { margin-bottom: 14px; } .lgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px; }
+.lc { border: 1px solid var(--line); border-radius: 14px; padding: 10px; display: flex; flex-direction: column; gap: 6px; min-width: 0; } .lc img, .lc video { width: 100%; height: 160px; object-fit: contain; background: #f7f9fc; border-radius: 10px; border: 1px solid var(--line); } .lc b { color: var(--navy); font-size: 14px; } .lc small { color: var(--muted); } .lc p { margin: 0; font-size: 13px; color: var(--muted); }
+.lc .lr { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; margin-top: auto; } .lc .lr .btn { margin-left: auto; text-decoration: none; }
+.lc .ap { position: relative; } .lc .ap img { height: auto; max-height: 220px; } .lc .ap .pin { position: absolute; width: 20px; height: 20px; margin: -10px 0 0 -10px; font-size: 10px; line-height: 16px; cursor: default; }
+.lc .al { margin: 0; padding-left: 20px; font-size: 13px; max-height: 120px; overflow-y: auto; } .lc .al span { color: var(--muted); }
+
+.dgrid { grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); } .dsys { margin: 18px 0 8px; font-size: 14px; letter-spacing: .08em; text-transform: uppercase; color: var(--navy); } .dsys small { color: var(--muted); }
+.dc .dpv { width: 100%; height: 170px; background: #fbfcfe; border: 1px solid var(--line); border-radius: 10px; } .dpv path { fill: none; stroke: #1f3a7a; stroke-width: 2; stroke-linejoin: round; } .dpv path.dd { stroke: #9aa6c7; stroke-width: 1.4; }
+.dc .kw { margin: 0; display: flex; flex-wrap: wrap; gap: 4px; } .dc .kw span { font-size: 11px; padding: 1px 8px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); }
+.dgprev .dpv.big { width: 100%; max-height: 420px; border: 1px solid var(--line); border-radius: 12px; background: #fff; } .dn { fill: #d32f2f; } .dnt { fill: #d32f2f; font-family: system-ui; font-weight: 700; }
+.dgrow { grid-template-columns: 26px minmax(110px, 1fr) minmax(0, 1.6fr); }
+.refup { border: 1px solid var(--line, #dbe3f1); border-radius: 14px; padding: 14px 16px; margin-bottom: 16px; } .refup h3 { margin: 0 0 4px; } .refrow { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin: 10px 0; } .refrow input[type=text], .refrow input:not([type]) { flex: 1; min-width: 220px; } .refs { margin-top: 10px; }
+
+/* ---- cases (scenario authoring) */
+.cs [hidden], dialog#csnew [hidden] { display: none !important; }
+.cs { --teal: #1f7a74; --tealbg: rgba(31,122,116,.07); }
+.cs button.primary { background: var(--teal); border-color: var(--teal); } .cs button:hover:not(:disabled) { border-color: var(--teal); color: var(--teal); } .cs button.primary:hover:not(:disabled) { color: #fff; }
+.cs input[type=number], .cs input[type=text], .cs select, .cs textarea { width: 100%; } .cs input[type=number] { font: inherit; padding: 9px 10px; border: 1px solid var(--line); border-radius: 10px; }
+.cs input:focus, .cs select:focus, .cs textarea:focus { outline: 2px solid rgba(31,122,116,.35); outline-offset: 0; border-color: var(--teal); }
+.cs h2 { margin: 0 0 4px; color: var(--navy); } .cs .lead { color: var(--muted); margin: 0 0 18px; max-width: 80ch; }
+.cs-hint { border-left: 4px solid var(--teal); background: var(--tealbg); padding: 10px 14px; border-radius: 0 10px 10px 0; margin-bottom: 18px; color: var(--text); }
+.cs-wrap { display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: 28px; align-items: start; }
+.cs-subs { position: sticky; top: 64px; display: flex; flex-direction: column; gap: 2px; max-height: calc(100vh - 90px); overflow: auto; }
+.cs-subs button { text-align: left; border: 0; border-radius: 10px; background: none; padding: 7px 12px; display: flex; justify-content: space-between; gap: 8px; font-weight: 600; color: var(--text); }
+.cs-subs button.on { background: var(--tealbg); color: var(--teal); } .cs-subs button.zero { color: var(--muted); font-weight: 500; } .cs-subs small { color: var(--muted); }
+.cs-tools { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin-bottom: 18px; } .cs-tools input[type=search] { flex: 1 1 240px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 999px; font: inherit; }
+.cs-sub-h { margin: 26px 0 8px; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.cs-dis { margin: 0 0 6px; font-size: 17px; color: var(--navy); } .cs-dis small { color: var(--muted); font-weight: 500; margin-left: 6px; }
+.cs-case { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; margin: 0 0 8px; }
+.cs-case .t { flex: 1 1 260px; min-width: 0; } .cs-case b { color: var(--navy); display: block; overflow-wrap: anywhere; } .cs-case small { color: var(--muted); }
+.cs-case .go { display: flex; gap: 6px; flex-wrap: wrap; }
+.cs-chip { display: inline-block; font-size: 12px; font-weight: 750; border: 1.5px solid var(--line); border-radius: 999px; padding: 2px 10px; color: var(--muted); white-space: nowrap; } .cs-chip.pub { color: var(--teal); border-color: var(--teal); } .cs-chip.dr { color: var(--warn); border-color: var(--warn); } .cs-chip.ok { color: var(--ok); border-color: var(--ok); }
+.cs-ed { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 30px; align-items: start; }
+.cs-top { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin-bottom: 16px; padding-bottom: 14px; border-bottom: 1px solid var(--line); position: sticky; top: 49px; background: #fff; z-index: 5; padding-top: 6px; }
+.cs-top .ttl { flex: 1 1 240px; min-width: 0; } .cs-top .ttl b { font-size: 18px; color: var(--navy); display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .cs-top .ttl small { color: var(--muted); }
+.cs-saved { font-size: 13.5px; color: var(--muted); min-width: 120px; text-align: right; } .cs-saved.ok { color: var(--ok); } .cs-saved.dirty { color: var(--warn); }
+.cs-steps { position: sticky; top: 130px; display: flex; flex-direction: column; gap: 2px; }
+.cs-steps button { display: flex; gap: 10px; align-items: center; text-align: left; border: 0; background: none; padding: 9px 10px; border-radius: 10px; font-weight: 600; color: var(--text); }
+.cs-steps button i { font-style: normal; flex: none; width: 26px; height: 26px; border-radius: 50%; border: 1.5px solid var(--line); display: grid; place-items: center; font-size: 12.5px; color: var(--muted); font-weight: 800; }
+.cs-steps button.on { background: var(--tealbg); color: var(--teal); } .cs-steps button.on i { border-color: var(--teal); background: var(--teal); color: #fff; } .cs-steps small { display: block; color: var(--muted); font-weight: 500; font-size: 12.5px; }
+.cs-body { min-width: 0; max-width: 900px; } .cs-body > h2 { font-size: 21px; }
+.cs-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 20px; margin-bottom: 20px; } .cs-grid.g3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } .cs-grid.g4 { grid-template-columns: repeat(4, minmax(0, 1fr)); } .cs-grid.g7 { align-items: end; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); } .cs-grid .wide { grid-column: 1 / -1; }
+.cs-f small { display: block; color: var(--muted); font-size: 13px; margin-top: 4px; } .cs-f textarea { line-height: 1.5; }
+.cs-sec { margin: 28px 0 10px; font-size: 16px; color: var(--navy); }
+.cs-banner { border: 1.5px solid var(--warn); color: var(--warn); border-radius: 12px; padding: 12px 16px; margin-bottom: 18px; font-weight: 650; background: #fffaf2; }
+.cs-nav { display: flex; justify-content: space-between; gap: 12px; margin-top: 30px; padding-top: 16px; border-top: 1px solid var(--line); }
+.cs-img { display: grid; grid-template-columns: 120px minmax(0, 1fr) auto; gap: 14px; align-items: center; border: 1px solid var(--line); border-radius: 12px; padding: 10px; margin-bottom: 10px; } .cs-img img { width: 120px; height: 90px; object-fit: contain; background: #f7f9fc; border-radius: 8px; border: 1px solid var(--line); }
+.cs-drop { display: grid; place-items: center; gap: 4px; text-align: center; padding: 26px 14px; border: 2px dashed var(--teal); border-radius: 14px; cursor: pointer; color: var(--navy); margin-bottom: 18px; } .cs-drop span { color: var(--muted); font-size: 13.5px; } .cs-drop.over { border-style: solid; background: var(--tealbg); }
+.cs-cats { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 14px; } .cs-cats button { border-radius: 999px; padding: 5px 14px; font-size: 14px; } .cs-cats button.on { border-color: var(--teal); color: var(--teal); background: var(--tealbg); } .cs-cats small { opacity: .75; margin-left: 4px; }
+.cs-act { border: 1px solid var(--line); border-radius: 12px; margin-bottom: 8px; } .cs-act.open { border-color: var(--teal); }
+.cs-ah { display: flex; gap: 10px; align-items: center; padding: 10px 14px; cursor: pointer; flex-wrap: wrap; } .cs-ah .lb { flex: 1 1 200px; font-weight: 700; color: var(--navy); min-width: 0; overflow-wrap: anywhere; } .cs-ah .lb small { font-weight: 500; color: var(--muted); margin-left: 8px; }
+.cs-ah .tools2 { display: flex; gap: 2px; } .cs-ab { padding: 4px 16px 18px; border-top: 1px solid var(--line); display: grid; gap: 16px; padding-top: 16px; }
+.cs-k { font-size: 12px; font-weight: 750; border-radius: 999px; padding: 2px 10px; border: 1.5px solid var(--line); color: var(--muted); } .cs-k.critical { color: var(--teal); border-color: var(--teal); } .cs-k.helpful { color: #3b82a0; border-color: #3b82a0; } .cs-k.unnecessary { color: var(--warn); border-color: var(--warn); } .cs-k.harmful { color: var(--bad); border-color: var(--bad); }
+.cs details.adv { border: 1px dashed var(--line); border-radius: 10px; padding: 8px 12px; } .cs details.adv summary { cursor: pointer; color: var(--muted); font-weight: 650; font-size: 14px; } .cs details.adv .cs-grid { margin: 12px 0 0; }
+.cs-pick { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; } .cs-pick .cs-chip { display: inline-flex; gap: 6px; align-items: center; color: var(--text); } .cs-pick .cs-chip button { border: 0; background: none; padding: 0; color: var(--muted); font-size: 14px; line-height: 1; } .cs-pick select { width: auto; min-width: 220px; max-width: 100%; }
+.cs-ev { border: 1px solid var(--line); border-radius: 12px; padding: 16px; margin-bottom: 14px; display: grid; gap: 16px; }
+.cs-ideal { display: grid; grid-template-columns: 28px minmax(0, 1.2fr) 110px minmax(0, 1.6fr) auto; gap: 10px; align-items: start; margin-bottom: 10px; } .cs-ideal .n { width: 26px; height: 26px; margin-top: 8px; border-radius: 50%; background: var(--teal); color: #fff; display: grid; place-items: center; font-weight: 800; font-size: 13px; }
+.cs-chk { list-style: none; margin: 0 0 22px; padding: 0; } .cs-chk li { display: flex; gap: 12px; align-items: baseline; padding: 9px 0; border-bottom: 1px solid var(--line); } .cs-chk b { width: 20px; flex: none; text-align: center; } .cs-chk .ok b { color: var(--ok); } .cs-chk .no b { color: var(--bad); } .cs-chk .tip b { color: var(--warn); } .cs-chk button { margin-left: auto; }
+.cs-note { color: var(--muted); font-size: 14px; margin: 0 0 14px; }
+dialog#csnew { width: min(560px, 94vw); border: 0; border-radius: 18px; padding: 24px; box-shadow: 0 30px 80px rgba(27,35,87,.35); }
+.cs-prog { display: grid; gap: 10px; text-align: center; padding: 20px 6px; color: var(--muted); } .cs-prog .pbar { max-width: 340px; margin: 0 auto; width: 100%; } .cs-prog .pbar i { width: 40%; animation: csm 1.8s ease-in-out infinite; background: var(--teal); } @keyframes csm { 0% { margin-left: -40%; } 100% { margin-left: 100%; } }
+table.cs-lab { width: 100%; border-collapse: collapse; } .cs-lab th { text-align: left; font-size: 13px; color: var(--muted); font-weight: 650; padding: 0 6px 6px 0; } .cs-lab td { padding: 0 6px 6px 0; } .cs-lab input, .cs-lab select { width: 100%; }
+.cs-kind { border-left: 3px solid var(--teal); padding: 4px 0 4px 16px; margin: 4px 0 20px; } .cs-leads { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; margin-bottom: 8px; } .cs-leads b { width: 120px; font-size: 14px; } .cs-leads label { text-transform: none; letter-spacing: 0; display: inline-flex; gap: 3px; gap: 4px; align-items: center; font-weight: 500; font-size: 14px; }
+.cs-thumb { display: flex; gap: 12px; align-items: center; margin-top: 10px; } .cs-thumb img { height: 72px; border-radius: 8px; border: 1px solid var(--line); } .cs-ideal .cs-outc { grid-column: 2 / -1; }
+@media (max-width: 900px) { .cs-wrap, .cs-ed { grid-template-columns: 1fr; } .cs-subs, .cs-steps { position: static; flex-direction: row; flex-wrap: wrap; max-height: none; } .cs-steps small { display: none; } .cs-grid, .cs-grid.g3, .cs-grid.g4 { grid-template-columns: 1fr; } .cs-img { grid-template-columns: 90px minmax(0, 1fr); } .cs-img img { width: 90px; height: 70px; } .cs-ideal { grid-template-columns: 28px minmax(0, 1fr); } }
+</style>
+</head>
+<body>
+<header><img src="/static/doctutorials-logo.png" alt="DocTutorials"><strong>Content Studio</strong><nav><a href="/admin/classic">Older tools</a><a href="/">Student app</a></nav></header>
+<div class="bar">
+  <div class="tabs"><button data-tab="content" class="on">Content</button><button data-tab="memory">Memory</button><button data-tab="library">Library</button><button data-tab="cases">Cases</button><button data-tab="mnemonics">Mnemonics</button></div>
+  <span class="sp"><select id="course" aria-label="Course"></select><button class="small" id="newcourse">+ New course</button><button class="small" id="rencourse" title="Rename this course">Rename</button><button class="small danger" id="delcourse" title="Delete this course">Delete</button></span>
+</div>
+<main id="main"></main>
+<dialog id="dgdlg" style="width:min(1000px,94vw)">
+  <div class="row" style="align-items:center"><h2 style="margin:0;font-size:20px;color:var(--navy);flex:1">Edit diagram</h2><button id="dg-x" class="small">Cancel</button><button id="dg-save" class="primary">Save</button></div>
+  <div class="annbody"><div id="dg-prev" class="dgprev"></div>
+    <div><label>Title</label><input id="dg-t"><label style="margin-top:10px">System</label><select id="dg-s"></select><label style="margin-top:10px">Topic words that should show this diagram (comma separated)</label><textarea id="dg-k" rows="3"></textarea>
+      <label style="margin-top:10px">Parts: name and teaching note</label><div id="dg-parts" style="max-height:300px;overflow:auto"></div>
+      <p class="muted" style="font-size:12.5px;margin:8px 0 0">The shapes stay as drawn. Once you save, a rebuild will not overwrite your changes.</p></div></div>
+</dialog>
+<dialog id="ann">
+  <div class="row" style="align-items:center"><h2 id="ann-t" style="margin:0;font-size:20px;color:var(--navy);flex:1">Annotate parts</h2><button id="ann-x" class="small">Cancel</button><button id="ann-save" class="primary">Save</button></div>
+  <div class="annbody"><div><div class="pinbox" id="ann-box"></div><p class="muted" style="font-size:13px;margin:6px 0 0">Click on the picture to place a pin. Drag a pin to move it. The pins travel with the picture into any module that uses it.</p></div>
+    <div><label>Caption</label><input id="ann-cap"><div style="margin:12px 0 4px"><label>Names waiting to be placed (one per line: name | why it matters)</label><textarea id="ann-q" rows="4" placeholder="Type the structures, then click each one on the picture."></textarea></div><label style="margin-top:10px">Pins</label><div id="ann-pins"></div></div></div>
+</dialog>
+<dialog id="csnew">
+  <h2 style="margin:0 0 6px;font-size:20px;color:var(--navy)">New case</h2>
+  <div id="csn-form"><p class="muted" style="margin:0 0 16px">Tell us the subject and disease. The tutor can write a first draft for you to correct, or you can start with an empty case.</p>
+    <label>Subject</label><select id="csn-s"></select><label style="margin-top:12px">Disease</label><input type="text" id="csn-d" placeholder="for example Acute myocardial infarction"><label style="margin-top:12px">Speciality (optional)</label><input type="text" id="csn-p" placeholder="for example Cardiology">
+    <div class="row" style="margin-top:20px;justify-content:flex-end"><button id="csn-x">Cancel</button><button id="csn-blank">Start with an empty case</button><button id="csn-draft" class="primary" style="background:#1f7a74;border-color:#1f7a74">Draft the case for me</button></div></div>
+  <div id="csn-prog" class="cs-prog" hidden><b style="color:var(--navy);font-size:17px">The tutor is writing your draft…</b><div class="pbar"><i></i></div><span>This can take a few minutes. Please keep this page open. Nothing is saved until you press Save.</span></div>
+</dialog>
+<div id="toast" role="status"></div>
+<script type="module">
+const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+let tt; const toast = (m, err) => { const t = $('#toast'); t.textContent = m; t.className = 'on' + (err ? ' err' : ''); clearTimeout(tt); tt = setTimeout(() => (t.className = ''), 3600); };
+async function api(path, opts = {}) {
+  if (opts.json !== undefined) opts = { ...opts, method: opts.method || 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(opts.json) };
+  const r = await fetch(path, opts);
+  if (!r.ok) { let d = r.statusText; try { d = (await r.json()).detail || d; } catch {} throw new Error(typeof d === 'string' ? d : JSON.stringify(d)); }
+  return r.json();
+}
+const keep = { get: (k) => { try { return localStorage.getItem('st-' + k); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem('st-' + k, v); } catch {} } };
+const ago = (t) => { if (!t) return ''; const s = Date.now() / 1000 - t; return s < 90 ? 'just now' : s < 3600 ? Math.round(s / 60) + ' min ago' : s < 86400 ? Math.round(s / 3600) + ' h ago' : Math.round(s / 86400) + ' days ago'; };
+const ask = (q, d = '') => { const v = prompt(q, d); return v == null ? null : v.trim(); };
+const who = () => { let n = keep.get('reviewer'); if (!n) { n = ask('Your name. It is recorded as the person who verified this:'); if (n) keep.set('reviewer', n); } return n; };
+
+let courses = [], course = '', map = null, studio = null, mem = null, tab = keep.get('tab') || 'content', q = '', draftsOnly = false, wasBusy = false, timer = null;
+let open = new Set(JSON.parse(keep.get('open') || '[]')), openM = new Set(JSON.parse(keep.get('openm') || '["unmapped"]'));
+let docs = [], pics = [], mapTo = '', ann = null;
+const info = () => courses.find((c) => c.slug === course) || {};
+const lvl = () => (info().level1 || 'Year').toLowerCase();
+const published = (x) => x.status === 'published' && x.blocks;
+const saveOpen = () => { keep.set('open', JSON.stringify([...open])); keep.set('openm', JSON.stringify([...openM])); };
+
+// ---- loading
+async function loadCourses() {
+  courses = await api('/api/courses');
+  if (!courses.some((c) => c.slug === course)) course = courses.some((c) => c.slug === keep.get('course')) ? keep.get('course') : courses[0]?.slug || '';
+  $('#course').innerHTML = courses.map((c) => `<option value="${c.slug}" ${c.slug === course ? 'selected' : ''}>${esc(c.name)}</option>`).join('');
+}
+const loadMap = async () => { map = await api('/api/admin/map?course=' + encodeURIComponent(course)); };
+const loadStudio = async () => { studio = await api('/api/admin/studio'); };
+const loadMem = async () => { mem = await api('/api/admin/memory?course=' + encodeURIComponent(course)); api('/api/admin/training/review').then((r) => { const first = !rev; rev = r; if (first && tab === 'memory' && !document.activeElement?.matches?.('input, select, textarea')) renderMemory(); }).catch(() => {}); };
+async function reload(msg) { if (msg) toast(msg); await loadCourses(); await Promise.all([loadMap(), loadStudio(), loadMem()]); render(); }
+
+// ---- drawing
+function render() {
+  $$('.bar .tabs button').forEach((b) => b.classList.toggle('on', b.dataset.tab === tab));
+  const cp = $('.bar .sp'); if (cp) cp.style.display = tab === 'cases' || tab === 'mnemonics' ? 'none' : '';
+  tab === 'memory' ? renderMemory() : tab === 'library' ? renderLibrary() : tab === 'cases' ? renderCases() : tab === 'mnemonics' ? renderMnemonics() : renderContent();
+}
+function renderContent() {
+  const want = q.trim().toLowerCase(), hit = (s) => want && s.toLowerCase().includes(want);
+  const untrained = studio?.untrained || 0;
+  const mods = (t, s, forced) => t.subtopics.filter((x) => (!draftsOnly || (x.blocks && !published(x))) && (!want || forced || hit(x.name))).map((x, i) => {
+    const rv = published(x) ? (x.reviewed_by ? `reviewed by ${x.reviewed_by}` : 'not reviewed yet') : '', bits = [rv, x.text && `${x.text} text`, x.image && `${x.image} picture${x.image === 1 ? '' : 's'}`, x.pins && `${x.pins} pins`, x.diagram && `${x.diagram} diagram${x.diagram === 1 ? '' : 's'}`, x.video && `${x.video} video`, x.qa && `${x.qa} question${x.qa === 1 ? '' : 's'}`].filter(Boolean).join(' · ');
+    return `<div class="mr ${published(x) ? 'pub' : ''}"><span class="no">${t.subtopics.indexOf(x) + 1}</span><span><b>${esc(x.name)}</b><small>${x.blocks ? esc(bits) + ' · updated ' + ago(x.updated) : 'empty: open it to add content'}</small></span>
+      <span class="go"><span class="st ${published(x) && x.reviewed_by ? 'pub' : 'dr'}">${x.blocks ? (published(x) ? (x.reviewed_by ? 'Verified' : 'Published · not reviewed') : 'Draft') : 'Empty'}</span><a class="btn" href="/admin/content?sub=${x.id}"><button class="small primary">Edit</button></a>${x.blocks ? `<a class="btn" href="/?preview=${x.id}" target="_blank" rel="noopener"><button class="small">Preview</button></a>${published(x) ? `${x.reviewed_by ? '' : `<button class="small primary" data-a="pub" data-id="${x.id}">Mark reviewed</button>`}<button class="small" data-a="unpub" data-id="${x.id}">Unpublish</button>` : `<button class="small" data-a="pub" data-id="${x.id}">Review &amp; publish</button>`}` : ''}<button class="ic" data-a="delmod" data-id="${x.id}" data-name="${esc(x.name)}" title="Delete">✕</button></span></div>`; }).join('');
+  const html = map.phases.map((y) => {
+    const ysubs = y.subjects.map((s) => {
+      const stops = s.topics.map((t) => {
+        const forced = hit(y.year) || hit(s.name) || hit(t.name), body = mods(t, s, forced), vis = (!want && !draftsOnly) || body || (forced && !draftsOnly && (hit(t.name)));
+        if (!vis) return '';
+        const k = `t:${y.id}|${s.name}|${t.name}`, o = open.has(k) || !!want || draftsOnly, pub = t.subtopics.filter(published).length, dr = t.subtopics.filter((x) => x.blocks && !published(x)).length;
+        return `<div class="l2"><div class="nr" data-k="${esc(k)}"><span class="ar">${o ? '▾' : '▸'}</span><span class="pub-dot ${pub ? 'on' : dr ? 'dr' : ''}"></span><span class="lb">${esc(t.name)}</span><span class="meta">${t.subtopics.length ? `${pub} of ${t.subtopics.length} published${dr ? ' · ' + dr + ' draft' : ''}` : 'no modules'}</span>
+          <span class="acts"><button class="small" data-a="addmod" data-subject="${esc(s.name)}" data-topic="${esc(t.name)}">+ module</button><button class="ic" data-a="rentopic" data-id="${t.nid}" data-name="${esc(t.name)}" title="Rename">✎</button><button class="ic" data-a="deltopic" data-id="${t.nid}" title="Delete">✕</button></span></div>
+          ${o ? `<div class="kids">${body || '<div class="empty" style="margin-left:22px">No modules here yet. Press <b>+ module</b>.</div>'}</div>` : ''}</div>`; }).join('');
+      if (!stops && (want || draftsOnly) && !hit(s.name)) return '';
+      const k = `s:${y.id}|${s.name}`, o = open.has(k) || !!want || draftsOnly;
+      return `<div class="l1"><div class="nr" data-k="${esc(k)}"><span class="ar">${o ? '▾' : '▸'}</span><span class="lb">${esc(s.name)}</span><span class="meta">${s.published} published${s.drafts ? ' · ' + s.drafts + ' draft' : ''} · ${s.topics.length} topics</span>
+        <span class="acts"><button class="small" data-a="newtopic" data-id="${s.nid}">+ topic</button><button class="ic" data-a="rensubject" data-id="${s.nid}" data-name="${esc(s.name)}" title="Rename">✎</button><button class="ic" data-a="delsubject" data-id="${s.nid}" title="Delete">✕</button></span></div>
+        ${o ? `<div class="kids">${stops || '<div class="empty" style="margin-left:22px">No topics yet. Press <b>+ topic</b>.</div>'}</div>` : ''}</div>`; }).join('');
+    if (!ysubs && (want || draftsOnly)) return '';
+    const k = `y:${y.id}`, o = open.has(k) || !!want || draftsOnly;
+    return `<div class="l0"><div class="nr" data-k="${esc(k)}"><span class="ar">${o ? '▾' : '▸'}</span><span class="lb">${esc(y.year)}</span><span class="meta">${y.subjects.length} subjects · ${y.subjects.reduce((n, s) => n + s.published, 0)} published</span>
+      <span class="acts"><button class="small" data-a="newsubject" data-id="${y.nid}">+ subject</button><button class="ic" data-a="renyear" data-id="${y.nid}" data-name="${esc(y.year)}" title="Rename">✎</button><button class="ic" data-a="delyear" data-id="${y.nid}" title="Delete">✕</button></span></div>
+      ${o ? `<div class="kids">${ysubs || '<div class="empty" style="margin-left:22px">No subjects yet. Press <b>+ subject</b>.</div>'}</div>` : ''}</div>`; }).join('');
+  $('#main').innerHTML = `${studio?.unreviewed ? `<div class="strip">${studio.unreviewed} published module${studio.unreviewed === 1 ? ' has' : 's have'} not been reviewed. The tutor does not learn them and they are left out of the training data until a reviewer verifies them.<span class="sp"></span></div>` : ''}${untrained ? `<div class="strip">${untrained} verified module${untrained === 1 ? '' : 's'} not yet learned by the tutor.<span class="sp"><button class="small primary" data-a="trainmods">Train now</button></span></div>` : ''}
+    <div class="tools"><input type="search" id="q" placeholder="Find a ${esc(lvl())}, subject, topic or module…" value="${esc(q)}" aria-label="Search"><label class="ck"><input type="checkbox" id="only" ${draftsOnly ? 'checked' : ''}> Drafts waiting for review</label><button class="small" data-a="expand">Expand all</button><button class="small" data-a="collapse">Collapse all</button><button class="small ghost" data-a="newyear">+ ${esc(info().level1 || 'Year')}</button></div>
+    ${html || (map.phases.length ? '<div class="empty">Nothing matches.</div>' : `<div class="empty">This course is empty. Press <b>+ ${esc(info().level1 || 'Year')}</b> to add its first ${esc(lvl())}.</div>`)}`;
+  const qi = $('#q'); if (document.activeElement === document.body && want) { qi.focus(); qi.setSelectionRange(want.length, want.length); }
+}
+
+// ---- memory: upload, process, map, train
+const placeOptions = (sel, withAuto) => `${withAuto ? `<option value="">Auto-map (recommended)</option>` : '<option value="">— not mapped —</option>'}${(map?.phases || []).flatMap((p) => p.subjects).map((s) => `<optgroup label="${esc(s.name)}"><option value="${esc(s.name)}|" ${sel === s.name + '|' ? 'selected' : ''}>${esc(s.name)} (any topic)</option>${s.topics.map((t) => `<option value="${esc(s.name)}|${esc(t.name)}" ${sel === s.name + '|' + t.name ? 'selected' : ''}>${esc(t.name)}</option>`).join('')}</optgroup>`).join('')}`;
+let refUps = [], mf = 'all', mq = '', rev = null, assets = null, diagrams = null, dgSystems = [], ls = keep.get('ls') || 'images';
+async function renderLibrary() {
+  $('#main').innerHTML = '<div class="empty">Loading the library…</div>';
+  try { assets = await api('/api/admin/assets?course=' + encodeURIComponent(course)); const dd = await api('/api/admin/diagrams'); diagrams = dd.diagrams; dgSystems = dd.systems; refUps = await api('/api/admin/library/uploads'); } catch (e) { return toast(e.message, true); }
+  drawLibrary();
+}
+function drawLibrary() {
+  const A = assets, tabs = [['images', 'Pictures', A.images.length], ['diagrams', 'Diagrams', (diagrams || []).length], ['videos', 'Videos', A.videos.length], ['texts', 'Text', A.texts.length], ['annotations', 'Annotations', A.annotations.length]];
+  const open = (x) => x.sub_id ? `<a class="btn" href="/admin/content?sub=${x.sub_id}"><button class="small">Open module</button></a>` : x.source_id ? `<button class="small" data-a="${x.file !== undefined ? 'annotate' : 'noop'}" data-id="${x.source_id}">${x.file !== undefined ? 'Label parts' : ''}</button>` : '';
+  const dsvg = (dg) => { const [x, y, w, hh] = dg.viewBox; return `<svg viewBox="${x} ${y} ${w} ${hh}" class="dpv">${(dg.details || []).map((p) => `<path d="${p}" class="dd"/>`).join('')}${dg.parts.filter((p) => p.d).map((p) => `<path d="${p.d}"/>`).join('')}</svg>`; };
+  const grid = {
+    diagrams: () => { const by = {}; (diagrams || []).forEach((dg) => (by[dg.system || 'Other'] ||= []).push(dg)); return Object.entries(by).map(([sys, list]) => `<h3 class="dsys">${esc(sys)} <small>${list.length}</small></h3><div class="lgrid dgrid">${list.map((dg) => `<div class="lc dc">${dsvg(dg)}<b>${esc(dg.title)}</b><small>${dg.parts.length} labelled parts${dg.locked ? ' · edited by faculty' : ''}</small><p class="kw">${dg.keywords.slice(0, 6).map((k) => `<span>${esc(k)}</span>`).join('')}</p><div class="lr"><button class="small" data-a="editdg" data-id="${esc(dg.id)}">Edit</button></div></div>`).join('')}</div>`).join(''); },
+    images: () => A.images.map((x) => `<div class="lc"><img src="/media/${esc(x.file)}" alt=""><b>${esc(x.caption || 'Untitled picture')}</b><small>${esc(x.where)}</small><div class="lr"><span class="chip">${x.labels} labelled</span><span class="chip">${esc(x.status)}</span>${open(x)}</div></div>`).join(''),
+    videos: () => A.videos.map((x) => `<div class="lc"><video src="/media/${esc(x.file)}" controls preload="metadata"></video><b>${esc(x.caption || 'Untitled video')}</b><small>${esc(x.where)}</small><div class="lr"><span class="chip">${esc(x.status)}</span>${open(x)}</div></div>`).join(''),
+    texts: () => A.texts.map((x) => `<div class="lc txt"><b>${esc(x.title)}</b><small>${esc(x.where)} · ${x.chars.toLocaleString()} characters</small>${x.preview ? `<p>${esc(x.preview)}…</p>` : ''}<div class="lr"><span class="chip">${x.origin === 'memory' ? 'document' : 'module text'}</span><span class="chip">${esc(x.status)}</span>${open(x)}</div></div>`).join(''),
+    annotations: () => A.annotations.map((x) => `<div class="lc"><div class="ap"><img src="/media/${esc(x.file)}" alt="">${x.annotations.map((p, k) => `<span class="pin" style="left:${p.x}%;top:${p.y}%">${k + 1}</span>`).join('')}</div><b>${esc(x.caption || 'Picture')}</b><small>${esc(x.where)}</small><ol class="al">${x.annotations.map((p) => `<li>${esc(p.label)}${p.note ? ` <span>${esc(p.note)}</span>` : ''}</li>`).join('')}</ol><div class="lr">${open({ ...x, file: x.file })}</div></div>`).join('')
+  };
+  const rows = grid[ls]();
+  $('#main').innerHTML = `<div class="mm-intro"><h2>Library</h2><p>Everything you have added, in one place: pictures, videos, text and the labelled parts (annotations) on pictures. Add new material in Memory, or inside a module in Content.</p></div>
+    <div class="mm-tabs lib-tabs">${tabs.map(([k, l, n]) => `<button class="${ls === k ? 'on' : ''}" data-ls="${k}">${l} <small>${n}</small></button>`).join('')}${ls === 'annotations' && A.annotations.length ? '<button class="small primary" data-a="dlann" style="margin-left:auto">Download annotations (JSON)</button>' : ''}</div>
+    ${ls === 'diagrams' ? `<p class="muted" style="margin:0 0 12px">The teaching diagrams the board draws, one for each body system. A topic whose name matches a diagram's keywords gets that diagram. Edit the names and notes, or add your own diagram as a JSON file.</p><div style="margin-bottom:14px"><label class="btn"><button class="small primary" type="button" onclick="this.nextElementSibling.click()">Upload a diagram (JSON)</button><input type="file" id="dgup" accept=".json,application/json" hidden></label></div>` : ''}
+    ${ls === 'images' ? `<div class="refup"><h3>Pictures for the board</h3><p class="muted">Add real photographs or drawings. Give a name and a short description, then choose the files. When a student's question matches the name or description, the board shows the picture next to the notes. Only pictures added here are shown on the board.</p>
+      <div class="refrow"><input id="ru-topic" placeholder="Name: e.g. Brain, Skull lateral view, Liver" maxlength="80"><input id="ru-desc" placeholder="Description: what it shows, so questions can find it (e.g. sagittal section showing lobes, brainstem, cerebellum)" maxlength="400" style="flex-basis:100%"><label class="btn"><button class="small primary" type="button" onclick="this.nextElementSibling.click()">Choose pictures and add</button><input type="file" id="ru-file" accept="image/png,image/jpeg,image/webp" multiple hidden></label></div>
+      ${refUps.length ? `<div class="lgrid refs">${refUps.map((u) => `<div class="lc"><img src="/library/${esc(u.file)}" alt=""><b>${esc(u.topic)}</b><small>${esc(u.caption || 'No description')}</small><div class="lr"><button class="small" data-ru-del="${u.id}">Remove</button></div></div>`).join('')}</div>` : ''}</div>` : ''}
+    ${ls === 'diagrams' ? rows : rows ? `<div class="lgrid">${rows}</div>` : `<div class="empty">${ls === 'videos' ? 'No videos yet. Add one inside a module: Content, open a module, then Add video.' : ls === 'annotations' ? 'No labelled pictures yet. Open a picture in Memory and choose Label parts.' : 'Nothing here yet.'}</div>`}`;
+}
+
+const STATE = { unmapped: ['Needs a place', 'warn'], mapped: ['Waiting for your check', 'wait'], verified: ['Verified, not yet taught', 'ok'], trained: ['Taught to the tutor', 'done'] };
+function renderMemory() {
+  const m = mem, S = m.summary, jobs = (studio?.jobs || []).filter((j) => /^(src|train)-/.test(j.id)).slice(-4).reverse();
+  const count = (k) => m.sources.filter((r) => r.state === k).length;
+  const rows = m.sources.filter((r) => (mf === 'all' || r.state === mf) && (!mq || (r.name + ' ' + (r.caption || '') + ' ' + r.subject + ' ' + r.topic).toLowerCase().includes(mq.toLowerCase())));
+  const toVerify = count('mapped'), toTeach = S.verified;
+  const row = (r) => `<tr><td class="mt-name">${r.kind === 'image' ? `<img src="/media/${esc(r.file)}" alt="">` : '<span class="mt-doc">DOC</span>'}<span><b>${esc(r.kind === 'image' ? (r.caption || r.name) : r.name)}</b><small>${r.kind === 'image' ? `Picture · ${r.annotations.length} part${r.annotations.length === 1 ? '' : 's'} labelled` : `${r.chunks} passage${r.chunks === 1 ? '' : 's'} read`}</small></span></td>
+      <td><select data-map="${r.id}" aria-label="Where it belongs">${placeOptions(r.subject ? r.subject + '|' + r.topic : '', false)}</select></td>
+      <td><span class="st ${STATE[r.state][1]}">${STATE[r.state][0]}</span></td>
+      <td class="mt-act">${r.state === 'mapped' ? `<button class="small primary" data-a="verify" data-id="${r.id}">Verify</button>` : r.state === 'verified' || r.state === 'trained' ? `<button class="small" data-a="unverify" data-id="${r.id}" title="Take it back: the tutor forgets it">Withdraw</button>` : ''}${r.kind === 'image' ? `<button class="small" data-a="annotate" data-id="${r.id}">Label parts</button>` : ''}<button class="small danger" data-a="delsrc" data-id="${r.id}" data-name="${esc(r.name)}">Remove</button></td></tr>`;
+  const tab_ = (k, label, n) => `<button class="${mf === k ? 'on' : ''}" data-mf="${k}">${label}${n !== undefined ? ` <small>${n}</small>` : ''}</button>`;
+  const learned = rev ? `<div class="learned"><div><b>${S.passages}</b><span>passages the tutor has read from your sources</span></div><div><b>${rev.verified_memories}</b><span>things in the tutor's memory that students may be answered from</span></div><div><b>${rev.recall?.active ? 'On' : 'Off'}</b><span>recall network (helps it find the right passage). ${rev.recall?.last?.reason ? esc(rev.recall.last.reason) : 'It is trained from verified material only.'}</span></div></div>` : '';
+  $('#main').innerHTML = `<div class="mm-intro"><h2>Memory</h2><p>This is the tutor's library. <b>Add</b> your material, <b>check</b> it, then <b>teach</b> it to the tutor. Students are answered only from what you have verified and taught. Nothing else.</p></div>
+    <div class="mm-steps">
+      <section class="mm-step"><div class="mm-n">1</div><h3>Add</h3><p>${S.total} file${S.total === 1 ? '' : 's'} added${S.pictures ? ` (${S.pictures} picture${S.pictures === 1 ? '' : 's'})` : ''}.${S.unmapped ? ` <span class="w">${S.unmapped} need a place.</span>` : ''}</p>
+        <div class="up"><div class="drop" id="dd" tabindex="0" role="button"><b>Documents</b><span>PDF or text. Drop or click.</span><input type="file" id="df" multiple hidden></div>
+        <div class="drop pics" id="pd" tabindex="0" role="button"><b>Pictures</b><span>JPG, PNG. Drop or click.</span><input type="file" id="pf" accept="image/*" multiple hidden></div></div>
+        <ul class="files" id="files">${[...docs, ...pics].map((f) => `<li>${esc(f.name)}</li>`).join('')}</ul>
+        <div class="mapline"><div><label for="mapto">Where does it belong?</label><select id="mapto">${placeOptions(mapTo, true)}</select></div><button class="primary" id="go" ${docs.length + pics.length ? '' : 'disabled'}>Add</button></div></section>
+      <section class="mm-step"><div class="mm-n">2</div><h3>Check</h3><p>${toVerify ? `<b>${toVerify}</b> waiting for a person to check them.` : S.unmapped ? 'Give every file a place first.' : 'Nothing waiting.'} A file is <b>verified</b> when a doctor has looked at it and agrees it is correct.</p>
+        <button class="primary" data-a="verifyall" ${toVerify ? '' : 'disabled'}>Verify all ${toVerify || ''} waiting</button></section>
+      <section class="mm-step"><div class="mm-n">3</div><h3>Teach the tutor</h3><p>${toTeach ? `<b>${toTeach}</b> verified file${toTeach === 1 ? '' : 's'} not yet taught.` : S.trained ? 'The tutor has learned everything verified.' : 'Verify something first.'} Teaching makes the tutor read it, so it can answer students from it.</p>
+        <button class="primary" data-a="trainall" ${toTeach ? '' : 'disabled'}>Teach the tutor${toTeach ? ` (${toTeach})` : ''}</button></section>
+    </div>
+    ${jobs.map((j) => { const pct = j.finished ? 100 : j.total ? Math.max(4, Math.round((j.done / j.total) * 100)) : 4; return `<div class="job ${j.finished ? (j.error ? 'fail' : 'done') : ''}"><div class="top"><span>${esc(j.name)}</span><small>${j.total > 1 ? `${j.done} of ${j.total}` : ''}</small></div><div class="bar2"><i style="width:${pct}%"></i></div><small>${esc(j.error || j.stage || '')}</small></div>`; }).join('')}
+    <div class="mm-list"><div class="mm-head"><h3>Everything added</h3><div class="mm-tabs">${tab_('all', 'All', m.sources.length)}${tab_('unmapped', 'Needs a place', count('unmapped'))}${tab_('mapped', 'To verify', toVerify)}${tab_('verified', 'Verified', count('verified'))}${tab_('trained', 'Taught', count('trained'))}</div><input id="mq" type="search" placeholder="Search" value="${esc(mq)}"></div>
+      ${rows.length ? `<table class="mt"><thead><tr><th>File</th><th>Belongs to</th><th>Status</th><th></th></tr></thead><tbody>${rows.map(row).join('')}</tbody></table>` : `<div class="empty">${m.sources.length ? 'Nothing in this list.' : 'Nothing added yet. Drop a document or picture in step 1.'}</div>`}</div>
+    ${learned ? `<h3 class="mm-h">What the tutor knows now</h3>${learned}` : ''}
+    <details class="mm-adv"><summary>Test what the tutor knows</summary><div class="row"><input id="qq" placeholder="For example: which drugs reduce mortality in heart failure?"><button id="ask">Search</button></div><div id="found"></div></details>
+    <details class="mm-adv"><summary>Advanced: data file for training another AI model</summary>
+      <p>You do not need this for the tutor to learn; step 3 does that. This downloads your <b>verified</b> material as a file (one example per line) that a developer can use to <b>fine-tune a separate language model</b>. ${rev ? `Right now it would contain <b>${rev.finetune_examples}</b> usable example${rev.finetune_examples === 1 ? '' : 's'} (explanations, questions with answers, labelled pictures, flowcharts)${rev.finetune_examples < 300 ? ', which is too few to be worth training on yet' : ''}.` : ''}</p>
+      <a class="btn" href="/api/admin/memory/export"><button class="small">Download the data file</button></a></details>`;
+  wireMemory();
+}
+function wireMemory() {
+  const zone = (id, input, list) => { const z = $(id); z.addEventListener('click', () => $(input).click()); z.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); $(input).click(); } });
+    const set = (f) => { const all = [...f]; (list === 'docs' ? (docs = all.filter((x) => !/^image\//.test(x.type))) : (pics = all.filter((x) => /^image\//.test(x.type)))); renderMemory(); };
+    $(input).addEventListener('change', (e) => set(e.target.files));
+    for (const ev of ['dragenter', 'dragover']) z.addEventListener(ev, (e) => { e.preventDefault(); z.classList.add('over'); });
+    for (const ev of ['dragleave', 'drop']) z.addEventListener(ev, (e) => { e.preventDefault(); z.classList.remove('over'); });
+    z.addEventListener('drop', (e) => set(e.dataTransfer.files)); };
+  zone('#dd', '#df', 'docs'); zone('#pd', '#pf', 'pics');
+  $('#mapto').addEventListener('change', (e) => (mapTo = e.target.value));
+  $('#go').addEventListener('click', upload);
+  $('#ask').addEventListener('click', search); $('#qq').addEventListener('keydown', (e) => { if (e.key === 'Enter') search(); });
+}
+async function upload() {
+  const [subject = '', topic = ''] = mapTo.split('|'), fd = new FormData();
+  for (const f of [...docs, ...pics]) fd.append('files', f);
+  fd.append('course', course); fd.append('subject', subject); fd.append('topic', topic);
+  $('#go').disabled = true;
+  try {
+    const res = await api('/api/admin/memory', { method: 'POST', body: fd }), bad = res.filter((r) => r.error);
+    toast(bad.length ? bad.map((b) => `${b.name}: ${b.error}`).join(' · ') : `${res.length} file(s) received. Processing and mapping…`, bad.length > 0);
+    docs = []; pics = []; await reload(); tick(true);
+  } catch (err) { toast(err.message, true); $('#go').disabled = false; }
+}
+async function search() {
+  const text = $('#qq').value.trim(); if (!text) return;
+  const subj = mapTo.split('|')[0] || [...new Set(mem.sources.map((r) => r.subject).filter(Boolean))][0] || '';
+  const picked = mapTo.split('|')[0];
+  const subjects = picked ? [picked] : [...new Set(mem.sources.map((r) => r.subject).filter(Boolean))];
+  $('#ask').disabled = true;
+  try {
+    let rows = []; for (const s of subjects) rows.push(...(await api(`/api/admin/sources/search?subject=${encodeURIComponent(s)}&q=${encodeURIComponent(text)}`)).map((h) => ({ ...h, subject: s })));
+    rows = rows.filter((h) => h.score >= 0.5).sort((a, b) => b.score - a.score).slice(0, 6);
+    $('#found').innerHTML = rows.length ? rows.map((h) => `<div class="pass"><small>${esc(h.subject)} · ${esc(h.source)} · match ${Math.min(100, Math.round(h.score * 100))}%</small>${esc(h.text.slice(0, 420))}${h.text.length > 420 ? '…' : ''}</div>`).join('') : '<p class="muted">Nothing relevant found in memory.</p>';
+  } catch (err) { toast(err.message, true); }
+  $('#ask').disabled = false;
+}
+
+// ---- picture annotation
+function annDraw() {
+  const a = ann, box = $('#ann-box');
+  box.innerHTML = `<img src="/media/${esc(a.file)}" alt="" draggable="false">${a.pins.map((p, k) => `<span class="pin" data-k="${k}" style="left:${p.x}%;top:${p.y}%">${k + 1}</span>`).join('')}`;
+  $('#ann-pins').innerHTML = a.pins.map((p, k) => `<div class="pinrow"><span class="k">${k + 1}</span><input data-f="label" data-k="${k}" value="${esc(p.label)}" placeholder="Name of the structure"><input data-f="note" data-k="${k}" value="${esc(p.note)}" placeholder="Why it matters"><button class="small danger" data-pdel="${k}">✕</button></div>`).join('') || '<p class="muted">No pins yet.</p>';
+}
+$('#ann-box').addEventListener('click', (e) => {
+  if (e.target.classList.contains('pin') || moved) return;
+  const r = $('#ann-box img').getBoundingClientRect(), qs = $('#ann-q').value.split('\n').map((x) => x.trim()).filter(Boolean), [lab, ...note] = (qs.shift() || '').split('|');
+  $('#ann-q').value = qs.join('\n');
+  ann.pins.push({ x: +(((e.clientX - r.left) / r.width) * 100).toFixed(1), y: +(((e.clientY - r.top) / r.height) * 100).toFixed(1), label: (lab || '').trim(), note: note.join('|').trim() });
+  annDraw(); if (!ann.pins.at(-1).label) $('#ann-pins .pinrow:last-child [data-f="label"]')?.focus();
+});
+$('#ann-pins').addEventListener('input', (e) => { const t = e.target; if (t.dataset.f) ann.pins[+t.dataset.k][t.dataset.f] = t.value; });
+$('#ann-pins').addEventListener('click', (e) => { if (e.target.dataset.pdel !== undefined) { ann.pins.splice(+e.target.dataset.pdel, 1); annDraw(); } });
+let drag = null, moved = false;
+$('#ann-box').addEventListener('pointerdown', (e) => { if (!e.target.classList.contains('pin')) return; drag = { el: e.target, k: +e.target.dataset.k, img: $('#ann-box img') }; moved = false; e.target.setPointerCapture(e.pointerId); e.preventDefault(); });
+$('#ann-box').addEventListener('pointermove', (e) => { if (!drag) return; moved = true; const r = drag.img.getBoundingClientRect(), x = Math.max(0, Math.min(100, ((e.clientX - r.left) / r.width) * 100)), y = Math.max(0, Math.min(100, ((e.clientY - r.top) / r.height) * 100)); drag.el.style.left = x + '%'; drag.el.style.top = y + '%'; ann.pins[drag.k].x = +x.toFixed(1); ann.pins[drag.k].y = +y.toFixed(1); });
+$('#ann-box').addEventListener('pointerup', () => { drag = null; setTimeout(() => (moved = false), 0); });
+$('#ann-x').addEventListener('click', () => $('#ann').close());
+$('#ann-save').addEventListener('click', async () => {
+  if (ann.pins.some((p) => !p.label.trim())) return toast('Name every pin, or remove the unnamed ones.', true);
+  try { await api('/api/admin/memory/' + ann.id, { method: 'PUT', json: { caption: $('#ann-cap').value, annotations: ann.pins } }); $('#ann').close(); await reload('Saved. The labelled parts are kept with the picture.'); } catch (err) { toast(err.message, true); }
+});
+
+const dsvgLarge = (dg) => { const [x, y, w, hh] = dg.viewBox; return `<svg viewBox="${x} ${y} ${w} ${hh}" class="dpv big">${(dg.details || []).map((p) => `<path d="${p}" class="dd"/>`).join('')}${dg.parts.filter((p) => p.d).map((p) => `<path d="${p.d}"/>`).join('')}${dg.parts.map((p, i) => `<g><circle cx="${p.ax}" cy="${p.ay}" r="${Math.max(w, hh) / 70}" class="dn"/><text x="${p.ax + Math.max(w, hh) / 60}" y="${p.ay}" font-size="${Math.max(w, hh) / 34}" class="dnt">${i + 1}</text></g>`).join('')}</svg>`; };
+$('#dg-x').addEventListener('click', () => $('#dgdlg').close());
+$('#dg-save').addEventListener('click', async () => {
+  const id = $('#dgdlg').dataset.id, dg = diagrams.find((x) => x.id === id), parts = dg.parts.map((_, i) => ({ name: $(`#dg-parts [data-f=name][data-i="${i}"]`).value, note: $(`#dg-parts [data-f=note][data-i="${i}"]`).value }));
+  try { await api('/api/admin/diagrams/' + id, { method: 'PUT', json: { title: $('#dg-t').value, system: $('#dg-s').value, keywords: $('#dg-k').value.split(','), parts } }); $('#dgdlg').close(); toast('Saved. The board uses it straight away.'); renderLibrary(); } catch (e) { toast(e.message, true); }
+});
+$('#main').addEventListener('change', async (e) => {
+  if (e.target.id === 'ru-file') { const topic = $('#ru-topic').value.trim(); if (!topic) { e.target.value = ''; return toast('Type what the picture shows first, for example Brain.', true); } const fd = new FormData(); fd.append('topic', topic); fd.append('description', $('#ru-desc').value); [...e.target.files].forEach((f) => fd.append('files', f)); try { const r = await api('/api/admin/library/upload', { method: 'POST', body: fd }); toast(`Added ${r.added} picture${r.added === 1 ? '' : 's'} for “${r.topic}”.`); renderLibrary(); } catch (err) { toast(err.message, true); } return; }
+  if (e.target.id !== 'dgup') return; const fd = new FormData(); fd.append('file', e.target.files[0]);
+  try { const r = await api('/api/admin/diagrams/upload', { method: 'POST', body: fd }); toast(`Added “${r.title}”.`); renderLibrary(); } catch (err) { toast(err.message, true); }
+});
+// ---- clicks
+$('#main').addEventListener('click', async (e) => {
+  const rd = e.target.closest('[data-ru-del]'); if (rd) { try { await api('/api/admin/library/uploads/' + rd.dataset.ruDel, { method: 'DELETE' }); renderLibrary(); } catch (err) { toast(err.message, true); } return; }
+  const a = e.target.closest('[data-a]'); if (a) return act(a, e);
+  const nr = e.target.closest('.nr[data-k]'); if (nr) { const k = nr.dataset.k; open.has(k) ? open.delete(k) : open.add(k); saveOpen(); return renderContent(); }
+  const lsb = e.target.closest('[data-ls]'); if (lsb) { ls = lsb.dataset.ls; keep.set('ls', ls); return drawLibrary(); }
+  const mfb = e.target.closest('[data-mf]'); if (mfb) { mf = mfb.dataset.mf; return renderMemory(); }
+  const mk = e.target.closest('.nr[data-mk]'); if (mk) { const k = mk.dataset.mk; openM.has(k) ? openM.delete(k) : openM.add(k); saveOpen(); renderMemory(); }
+});
+$('#main').addEventListener('input', (e) => { if (e.target.id === 'mq') { mq = e.target.value; renderMemory(); const f = $('#mq'); f.focus(); f.setSelectionRange(mq.length, mq.length); return; } if (e.target.id === 'q') { q = e.target.value; renderContent(); } });
+$('#main').addEventListener('change', async (e) => {
+  if (e.target.id === 'only') { draftsOnly = e.target.checked; return renderContent(); }
+  if (e.target.dataset.map !== undefined) { const [subject, topic = ''] = e.target.value.split('|'); try { await api('/api/admin/memory/' + e.target.dataset.map, { method: 'PUT', json: { subject, topic } }); await reload(subject ? `Mapped to ${subject}${topic ? ' › ' + topic : ''}.` : 'Map removed.'); } catch (err) { toast(err.message, true); } }
+});
+$$('.bar .tabs button').forEach((b) => b.addEventListener('click', () => { tab = b.dataset.tab; keep.set('tab', tab); render(); }));
+$('#course').addEventListener('change', async (e) => { course = e.target.value; keep.set('course', course); await reload(); });
+$('#newcourse').addEventListener('click', () => act({ dataset: { a: 'newcourse' } }));
+$('#rencourse').addEventListener('click', () => act({ dataset: { a: 'rencourse' } }));
+$('#delcourse').addEventListener('click', () => act({ dataset: { a: 'delcourse' } }));
+
+async function act(b, e) {
+  e?.preventDefault(); e?.stopPropagation();
+  const d = b.dataset;
+  try {
+    switch (d.a) {
+      case 'noop': return;
+      case 'editdg': { const dg = diagrams.find((x) => x.id === d.id); const dlg = $('#dgdlg'); dlg.dataset.id = dg.id;
+        $('#dg-t').value = dg.title; $('#dg-s').innerHTML = dgSystems.map((s) => `<option ${s === dg.system ? 'selected' : ''}>${esc(s)}</option>`).join(''); $('#dg-k').value = dg.keywords.join(', ');
+        $('#dg-parts').innerHTML = dg.parts.map((p, i) => `<div class="pinrow dgrow"><span class="k">${i + 1}</span><input data-f="name" data-i="${i}" value="${esc(p.name)}"><input data-f="note" data-i="${i}" value="${esc(p.note || '')}" placeholder="Teaching note shown when tapped"></div>`).join('');
+        $('#dg-prev').innerHTML = dsvgLarge(dg); dlg.showModal(); return; }
+      case 'dlann': { const out = assets.annotations.map((x) => ({ image: x.file, caption: x.caption, location: x.where, parts: x.annotations.map((p) => ({ label: p.label, note: p.note, x_percent: p.x, y_percent: p.y })) })); const url = URL.createObjectURL(new Blob([JSON.stringify(out, null, 2)], { type: 'application/json' })); const el = document.createElement('a'); el.href = url; el.download = 'annotations.json'; el.click(); URL.revokeObjectURL(url); return; }
+      case 'expand': map.phases.forEach((y) => { open.add('y:' + y.id); y.subjects.forEach((s) => { open.add(`s:${y.id}|${s.name}`); s.topics.forEach((t) => open.add(`t:${y.id}|${s.name}|${t.name}`)); }); }); saveOpen(); return renderContent();
+      case 'collapse': open = new Set(); saveOpen(); return renderContent();
+      case 'newcourse': { const name = ask('Name of the new course (for example FMGE, NEET SS, Nursing):'); if (!name) return; const level1 = ask('What do you call its first level? (Year, Phase, Group, Module…)', 'Year'); if (level1 == null) return; const r = await api('/api/admin/courses', { json: { name, level1 } }); course = r.slug; keep.set('course', course); tab = 'content'; return reload(`Course “${name}” created. Add its first ${level1.toLowerCase()}.`); }
+      case 'rencourse': { const name = ask('Course name:', info().name); if (!name) return; const blurb = ask('One line shown to students:', info().blurb || ''); await api('/api/admin/courses/' + course, { method: 'PUT', json: { name, blurb } }); return reload('Saved.'); }
+      case 'delcourse': { if (!confirm(`Delete the course “${info().name}” and its whole structure? A course that still has modules cannot be deleted.`)) return; await api('/api/admin/courses/' + course, { method: 'DELETE' }); course = ''; return reload('Course deleted.'); }
+      case 'newyear': { const name = ask(`Name of the new ${lvl()} (for example 1st year, Phase I, Cardiology):`); if (!name) return; const r = await api('/api/admin/nodes', { json: { course, kind: 'year', name } }); open.add('y:n' + r.id); saveOpen(); return reload(`${info().level1} added.`); }
+      case 'renyear': case 'rensubject': case 'rentopic': { const name = ask('New name:', d.name); if (!name || name === d.name) return; await api('/api/admin/nodes/' + d.id, { method: 'PUT', json: { name } }); open = new Set(); saveOpen(); return reload('Renamed. Its modules moved with it.'); }
+      case 'delyear': case 'delsubject': case 'deltopic': { if (!confirm('Delete this? It can only be deleted while it has no modules.')) return; await api('/api/admin/nodes/' + d.id, { method: 'DELETE' }); return reload('Deleted.'); }
+      case 'newsubject': { const name = ask('Name of the new subject:'); if (!name) return; await api('/api/admin/nodes', { json: { course, kind: 'subject', parent: +d.id, name } }); return reload('Subject added.'); }
+      case 'newtopic': { const name = ask('Name of the new topic:'); if (!name) return; await api('/api/admin/nodes', { json: { course, kind: 'topic', parent: +d.id, name } }); return reload('Topic added.'); }
+      case 'addmod': { const name = ask(`Name of the new module under ${d.topic}:`); if (!name) return; const s = await api('/api/admin/modules', { json: { subject: d.subject, topic: d.topic, name, course } }); location.href = '/admin/content?sub=' + s.id; return; }
+      case 'pub': { const reviewer = who(); if (!reviewer) return; await api('/api/admin/studio/publish', { json: { ids: [+d.id], status: 'published', reviewer } }); } toast('Verified and published. The tutor is learning it…'); await api('/api/admin/studio/train', { method: 'POST' }).catch(() => {}); return reload();
+      case 'unpub': await api('/api/admin/studio/publish', { json: { ids: [+d.id], status: 'draft' } }); return reload('Unpublished. Students no longer see it.');
+      case 'delmod': { if (!confirm(`Delete the module “${d.name}”? This cannot be undone.`)) return; await api('/api/admin/modules/' + d.id, { method: 'DELETE' }); return reload('Module deleted.'); }
+      case 'verify': case 'unverify': { await api('/api/admin/memory/verify', { json: { ids: [+d.id], verified: d.a === 'verify' } }); return reload(d.a === 'verify' ? 'Verified. It can now be trained.' : 'Withdrawn. The tutor has forgotten it.'); }
+      case 'verifyall': { const ids = mem.sources.filter((r) => r.state === 'mapped').map((r) => r.id); await api('/api/admin/memory/verify', { json: { ids, verified: true } }); return reload(`${ids.length} source(s) verified.`); }
+      case 'delsrc': { if (!confirm(`Remove “${d.name}” from memory?`)) return; await api('/api/admin/sources/' + d.id, { method: 'DELETE' }); return reload('Removed.'); }
+      case 'annotate': { const r = mem.sources.find((x) => x.id === +d.id); ann = { id: r.id, file: r.file, pins: r.annotations.map((p) => ({ ...p })) }; $('#ann-t').textContent = 'Label the parts: ' + (r.caption || r.name); $('#ann-cap').value = r.caption || ''; $('#ann-q').value = ''; annDraw(); return $('#ann').showModal(); }
+      case 'trainmods': { b.disabled = true; const r = await api('/api/admin/studio/train', { method: 'POST' }); await reload(r.trained ? `${r.trained} module(s) learned.` : 'Everything published is already learned.'); return; }
+      case 'trainall': { b.disabled = true; toast('Training the internal models. This can take a minute or two…'); await api('/api/admin/studio/train', { method: 'POST' }).catch(() => {}); const r = await api('/api/admin/memory/train', { method: 'POST' }); await reload(`Trained on ${r.sources} source(s), ${r.passages} passages, ${r.pairs} question-to-passage pairs. ${r.report?.reason ? r.report.reason : ''}`); return; }
+    }
+  } catch (err) { toast(err.message, true); await reload().catch(() => {}); }
+}
+
+
+// ---- cases: faculty write scenarios for the student "Solve case" simulator
+const SUBJECTS = ['Anatomy', 'Physiology', 'Biochemistry', 'Pathology', 'Pharmacology', 'Microbiology', 'Forensic Medicine', 'Community Medicine', 'Medicine', 'Surgery', 'Obstetrics & Gynaecology', 'Paediatrics', 'Ophthalmology', 'ENT', 'Orthopaedics', 'Dermatology', 'Psychiatry', 'Anaesthesia', 'Radiology'];
+const ORGANS = [['heart', 'Heart'], ['lungs', 'Lungs'], ['brain', 'Brain and nerves'], ['kidney', 'Kidney'], ['liver', 'Liver'], ['stomach', 'Stomach'], ['intestine', 'Intestine'], ['pancreas', 'Pancreas'], ['thyroid', 'Thyroid'], ['bone', 'Bone and joints'], ['eye', 'Eye'], ['ear', 'Ear'], ['skin', 'Skin'], ['blood', 'Blood'], ['uterus', 'Uterus and pregnancy'], ['whole', 'Whole body or general']];
+const RHYTHMS = [['sinus', 'Normal rhythm (sinus)'], ['sinus_tach', 'Fast regular rhythm (sinus tachycardia)'], ['st_elev', 'Sinus rhythm with ST elevation'], ['af', 'Atrial fibrillation'], ['vt', 'Ventricular tachycardia'], ['vf', 'Ventricular fibrillation (cardiac arrest)'], ['brady', 'Slow rhythm (bradycardia)'], ['asystole', 'No heartbeat (asystole)']];
+const CATS = [['assess', 'Assess'], ['investigate', 'Investigate'], ['treat', 'Treat'], ['procedure', 'Procedure'], ['consult', 'Consult'], ['support', 'Support'], ['dispose', 'Dispose']];
+const KINDS = [['critical', 'Essential (the patient needs this)'], ['helpful', 'Helpful'], ['neutral', 'Neutral (does no harm, no benefit)'], ['unnecessary', 'Not needed (wastes time or money)'], ['harmful', 'Harmful']];
+const KIND_HELP = { critical: 'A student who misses this has made a serious mistake.', helpful: 'Good practice, but the patient would survive without it.', neutral: 'Neither good nor bad.', unnecessary: 'Marked in the debrief as not needed here.', harmful: 'Marked in the debrief as dangerous in this patient.' };
+const SEV = [[-3, 'Improves a great deal'], [-2, 'Improves clearly'], [-1, 'Improves a little'], [0, 'No change'], [1, 'Worsens a little'], [2, 'Worsens clearly'], [3, 'Worsens a great deal']];
+const VITALS = [['hr', 'Heart rate (per min)'], ['sbp', 'Systolic BP'], ['dbp', 'Diastolic BP'], ['spo2', 'SpO2 (%)'], ['rr', 'Resp. rate (per min)'], ['temp', 'Temperature (C)'], ['gcs', 'GCS (3 to 15)']];
+const STEPS = [['Basics', 'Subject, disease, title'], ['Patient', 'Who, vitals, first scene'], ['Content', 'History, exam, key points'], ['Images', 'ECG, X-ray, photos'], ['Actions', 'What the student can do'], ['Logic', 'If the student is slow'], ['Outcomes', 'Endings and ideal approach'], ['Review', 'Check and publish']];
+const TEMPLATES = {
+  assess: ['Primary survey (airway, breathing, circulation)||2', 'Check pulse and blood pressure||1', 'Check oxygen saturation (SpO2)||1', 'Check blood sugar at the bedside||1', 'Take a focused history||3', 'Examine the chest||3', 'Examine the abdomen||3', 'Neurological examination (GCS, pupils)||3', 'Check temperature||1'],
+  investigate: ['12-lead ECG||5', 'Complete blood count (CBC)||30', 'Arterial blood gas (ABG)||10', 'Troponin||30', 'Chest X-ray||20', 'Serum electrolytes, urea and creatinine||30', 'Liver function tests||45', 'Urine routine||20', 'Bedside ultrasound||10', 'CT scan||45', 'Coagulation profile (PT/INR)||30', 'Blood culture||5'],
+  treat: ['Oxygen by mask||2', 'IV access with two large cannulae||3', 'IV fluid bolus||10', 'Pain relief||2', 'Anti-vomiting medicine||2', 'Antibiotic||5'],
+  procedure: ['Chest compressions (CPR)||2', 'Defibrillation||2', 'Intubation||10', 'Urinary catheter||10', 'Chest tube||20', 'Central line||20'],
+  consult: ['Call the senior doctor||5', 'Call the physician||10', 'Call the surgeon||10', 'Call the anaesthetist or ICU||10', 'Call the radiologist||10'],
+  support: ['Attach the cardiac monitor||2', 'Reassure the patient and relatives||2', 'Keep the patient nil by mouth||1', 'Position the patient comfortably||1', 'Explain and take consent||3'],
+  dispose: ['Shift to ICU||10', 'Shift to the ward||10', 'Send to the operation theatre||15', 'Refer to a higher centre||15', 'Discharge with advice||10'],
+};
+const LEADS = ['I', 'II', 'III', 'aVR', 'aVL', 'aVF', 'V1', 'V2', 'V3', 'V4', 'V5', 'V6'];
+const MODS = [['lab', 'Blood or lab test'], ['imaging', 'Imaging (X-ray, CT, ultrasound, echo)'], ['ecg', 'ECG'], ['other', 'Other']];
+const MOD_DELAY = { ecg: 5, lab: 25, imaging: 30, other: 15 };
+const FLAGS = [['N', 'Normal'], ['H', 'High'], ['L', 'Low'], ['C', 'Critical']];
+const ECG_RHYTHMS = [['sinus', 'Normal sinus rhythm'], ['sinus_tach', 'Sinus tachycardia (fast)'], ['brady', 'Slow rhythm (bradycardia)'], ['af', 'Atrial fibrillation (irregular)'], ['vt', 'Ventricular tachycardia'], ['vf', 'Ventricular fibrillation'], ['asystole', 'No rhythm (flat line)'], ['st_elev', 'Sinus rhythm with ST elevation']];
+const ECG_GROUPS = [['st_elevation', 'ST elevation'], ['st_depression', 'ST depression'], ['t_inversion', 'T-wave inversion'], ['q_waves', 'Q waves']];
+const PANELS = { 'Complete blood count': ['Haemoglobin|13.5|g/dL|13 - 17', 'Total leucocyte count|8.0|x10^3/uL|4 - 11', 'Platelets|250|x10^3/uL|150 - 400'], 'Cardiac markers': ['Troponin I|0.02|ng/mL|< 0.04', 'CK-MB|12|U/L|< 25'], 'Kidney and electrolytes': ['Sodium|140|mmol/L|135 - 145', 'Potassium|4.2|mmol/L|3.5 - 5.0', 'Urea|30|mg/dL|15 - 40', 'Creatinine|1.0|mg/dL|0.7 - 1.3'], 'Liver function': ['Bilirubin (total)|0.8|mg/dL|0.2 - 1.2', 'SGOT (AST)|30|U/L|< 40', 'SGPT (ALT)|32|U/L|< 40', 'Alkaline phosphatase|90|U/L|40 - 130'], 'Blood gas (ABG)': ['pH|7.40||7.35 - 7.45', 'pCO2|40|mmHg|35 - 45', 'pO2|90|mmHg|80 - 100', 'HCO3|24|mmol/L|22 - 26'] };
+let cs = { view: 'list', list: null, subj: '', q: '', c: null, step: 1, dirty: false, saving: false, savedAt: 0, banner: '', cat: 'all', openAct: new Set(), openAdv: new Set(), fresh: false, autoMod: new Set() };
+let csTimer = null;
+const gp = (o, p) => p.split('.').reduce((a, k) => (a == null ? a : a[k]), o);
+const sp = (o, p, v) => { const ks = p.split('.'), last = ks.pop(); const t = ks.reduce((a, k) => a[k], o); t[last] = v; };
+const rid = (p) => p + Math.random().toString(36).slice(2, 7);
+const optHtml = (opts, val, blank) => (blank != null ? `<option value="">${esc(blank)}</option>` : '') + opts.map(([v, l]) => `<option value="${esc(v)}" ${String(v) === String(val ?? '') ? 'selected' : ''}>${esc(l)}</option>`).join('');
+const fld = (label, path, o = {}) => { const v = gp(cs.c, path); return `<div class="cs-f ${o.cls || ''}"><label>${label}</label>${o.area ? `<textarea data-p="${path}" rows="${o.rows || 4}" placeholder="${esc(o.ph || '')}">${esc(v)}</textarea>` : `<input ${o.num ? 'type="number" data-n="1" step="any"' : 'type="text"'} data-p="${path}" value="${esc(v)}" placeholder="${esc(o.ph || '')}">`}${o.help ? `<small>${o.help}</small>` : ''}</div>`; };
+const sel = (label, path, opts, o = {}) => `<div class="cs-f ${o.cls || ''}"><label>${label}</label><select data-p="${path}" ${o.num ? 'data-n="1"' : ''} ${o.redraw ? 'data-r="1"' : ''}>${optHtml(opts, gp(cs.c, path), o.blank)}</select>${o.help ? `<small>${o.help}</small>` : ''}</div>`;
+const actName = (id) => cs.c.actions.find((a) => a.id === id)?.label || '(removed)';
+const picker = (path, label, help, exclude) => { const cur = gp(cs.c, path) || []; const rest = cs.c.actions.filter((a) => !cur.includes(a.id) && a.id !== exclude);
+  return `<div class="cs-f"><label>${label}</label><div class="cs-pick">${cur.map((id) => `<span class="cs-chip">${esc(actName(id))}<button data-c="chipdel" data-p="${path}" data-v="${id}" title="Remove">✕</button></span>`).join('')}<select data-chip="${path}"><option value="">+ add an action…</option>${rest.map((a) => `<option value="${a.id}">${esc(a.label)}</option>`).join('')}</select></div>${help ? `<small>${help}</small>` : ''}</div>`; };
+const effectCtl = (path, label) => { const k = 'adv:' + path, ef = gp(cs.c, path + '.effect') || {};
+  return `<div class="cs-f"><label>${label}</label><select data-p="${path}.severity" data-n="1" style="max-width:320px">${optHtml(SEV, gp(cs.c, path + '.severity') || 0)}</select>
+    <details class="adv" data-k="${k}" ${cs.openAdv.has(k) ? 'open' : ''} style="margin-top:8px"><summary>Advanced: change the numbers on the monitor</summary><div class="cs-grid g7">${['hr', 'sbp', 'dbp', 'spo2', 'rr', 'temp'].map((v) => `<div class="cs-f"><label>${esc(VITALS.find((x) => x[0] === v)[1])}</label><input type="number" step="any" data-n="1" data-p="${path}.effect.${v}" value="${esc(ef[v] ?? 0)}"></div>`).join('')}
+    <div class="cs-f wide"><label>Heart rhythm becomes</label><select data-p="${path}.effect.rhythm"><option value="">No change</option>${optHtml(RHYTHMS, ef.rhythm)}</select></div></div><small class="muted">Type how much each number goes up (+) or down (-) when this happens, for example -10 for heart rate.</small></details></div>`; };
+
+// ---- loading and the list
+// ---- mnemonics: pick a subject and topic, the tutor builds them from that topic's own text, you check and publish
+const mn = { list: [], subj: '', busy: false, edit: 0 };
+async function renderMnemonics() {
+  try { mn.list = (await api('/api/admin/mnemonics')).items; } catch (e) { return toast(e.message, true); }
+  drawMnemonics();
+}
+const mnChip = (m) => m.status === 'published' ? (m.origin === 'standard' && !m.reviewed_by ? '<span class="cs-chip pub">Standard, shown to students</span>' : `<span class="cs-chip ok">Published${m.reviewed_by ? ' · checked by ' + esc(m.reviewed_by) : ''}</span>`) : '<span class="cs-chip dr">Draft: not shown to students</span>';
+function mnCard(m) {
+  if (mn.edit === m.id) return `<div class="cs-case" style="display:block"><label>Title</label><input data-f="title" value="${esc(m.title)}"><label style="margin-top:8px">Phrase</label><input data-f="phrase" value="${esc(m.phrase)}">
+    <label style="margin-top:8px">Items (one per line: word | meaning)</label><textarea data-f="items" rows="${Math.min(12, m.items.length + 1)}">${esc(m.items.map((i) => i.join(' | ')).join('\n'))}</textarea>
+    <label style="margin-top:8px">Note</label><input data-f="note" value="${esc(m.note || '')}"><div class="row" style="margin-top:10px;justify-content:flex-end"><button class="small" data-mn="cancel">Cancel</button><button class="small primary" data-mn="save" data-id="${m.id}">Save</button></div></div>`;
+  return `<div class="cs-case" style="display:block"><div class="row" style="align-items:center"><div class="t" style="flex:1"><b>${esc(m.title)}</b><small>${esc(m.subject)}${m.topic ? ' · ' + esc(m.topic) : ''}${m.origin === 'generated' ? ' · built by the tutor' : ''}</small></div>${mnChip(m)}</div>
+    <p style="margin:8px 0 4px;font-weight:800;font-size:17px;color:#14182b">${esc(m.phrase)}</p><div style="font-size:13px;color:#4a5160;line-height:1.55">${m.items.map(([k, t]) => `<b style="color:#1e5bd8">${esc(k)}</b> ${esc(t)}`).join('<br>')}</div>
+    ${m.basis ? `<div class="muted" style="font-size:12px;margin-top:6px">Built from: ${JSON.parse(m.basis).map((b) => esc(b.title) + (b.licence ? ' (' + esc(b.licence) + ')' : '')).join(', ')}</div>` : ''}
+    <div class="row" style="margin-top:10px;justify-content:flex-end"><button class="small" data-mn="edit" data-id="${m.id}">Edit</button>${m.status === 'published' ? `<button class="small" data-mn="unpub" data-id="${m.id}">Unpublish</button>` : `<button class="small primary" data-mn="pub" data-id="${m.id}">Check and publish</button>`}<button class="small" data-mn="del" data-id="${m.id}">Delete</button></div></div>`;
+}
+function drawMnemonics() {
+  const subs = [...new Set([...SUBJECTS, ...mn.list.map((m) => m.subject)])], rows = mn.list.filter((m) => !mn.subj || m.subject === mn.subj);
+  const by = {}; rows.forEach((m) => (by[m.subject] ||= []).push(m));
+  $('#main').innerHTML = `<div class="cs"><h2>Mnemonics</h2><p class="lead">Memory aids for students, subject by subject. Choose a subject and a topic and the tutor builds mnemonics from that topic's own text; nothing it makes reaches students until you check it and publish.</p>
+    <div class="cs-hint"><b>How accuracy is protected:</b> the tutor may only use items that appear in the topic's course content, your uploaded sources, or the matching open-licensed article. The program rejects any mnemonic whose items are not in that text or whose letters do not spell the phrase. Please still read every one.</div>
+    <div class="row" style="margin:14px 0;align-items:end;gap:10px"><div><label>Subject</label><select id="mn-s">${subs.map((s) => `<option ${s === (mn.gs || mn.subj) ? 'selected' : ''}>${esc(s)}</option>`).join('')}</select></div>
+      <div style="flex:1"><label>Topic</label><input id="mn-t" placeholder="for example Acute rheumatic fever" value="${esc(mn.gt || '')}"></div>
+      <button id="mn-gen" class="primary" ${mn.busy ? 'disabled' : ''}>${mn.busy ? 'Writing…' : 'Generate mnemonics'}</button></div>
+    <div class="cs-wrap"><nav class="cs-subs" aria-label="Subjects"><button data-mn="subj" data-s="" class="${mn.subj ? '' : 'on'}">All subjects <small>${mn.list.length}</small></button>${subs.map((s) => { const n = mn.list.filter((m) => m.subject === s).length; return `<button data-mn="subj" data-s="${esc(s)}" class="${mn.subj === s ? 'on' : n ? '' : 'zero'}">${esc(s)} <small>${n}</small></button>`; }).join('')}</nav>
+    <div class="cs-main">${Object.entries(by).sort().map(([s, ms]) => `${mn.subj ? '' : `<h3 class="cs-sub-h">${esc(s)}</h3>`}${ms.map(mnCard).join('')}`).join('') || '<div class="empty">No mnemonics here yet. Generate some above.</div>'}</div></div></div>`;
+}
+document.addEventListener('click', async (e) => {
+  if (tab !== 'mnemonics') return;
+  const g = e.target.closest('#mn-gen'), b = e.target.closest('[data-mn]');
+  try {
+    if (g) {
+      mn.gs = $('#mn-s').value; mn.gt = $('#mn-t').value.trim();
+      if (!mn.gt) return toast('Type the topic first.', true);
+      mn.busy = true; drawMnemonics(); toast('Building mnemonics from the topic text. This can take a minute.');
+      try {
+        const r = await api('/api/admin/mnemonics/generate', { json: { subject: mn.gs, topic: mn.gt, count: 2 } });
+        toast(r.saved.length ? `${r.saved.length} draft${r.saved.length === 1 ? '' : 's'} ready to check` + (r.rejected.length ? `; ${r.rejected.length} rejected by the accuracy check` : '') : 'No mnemonic could be built reliably from this topic' + (r.rejected.length ? ` (${r.rejected.length} rejected by the accuracy check)` : ''), !r.saved.length);
+      } finally { mn.busy = false; }
+      return renderMnemonics();
+    }
+    if (!b) return;
+    const id = +b.dataset.id, a = b.dataset.mn;
+    if (a === 'subj') { mn.subj = b.dataset.s; return drawMnemonics(); }
+    if (a === 'edit') { mn.edit = id; return drawMnemonics(); }
+    if (a === 'cancel') { mn.edit = 0; return drawMnemonics(); }
+    const m = mn.list.find((x) => x.id === id), body = (x) => ({ subject: m.subject, topic: m.topic, title: m.title, phrase: m.phrase, items: m.items, note: m.note, status: m.status, ...x });
+    if (a === 'save') {
+      const card = b.closest('.cs-case'), f = (k) => $(`[data-f=${k}]`, card).value;
+      const items = f('items').split('\n').map((l) => l.split('|').map((x) => x.trim())).filter((p) => p.length >= 2 && p[0] && p[1]).map((p) => [p[0], p.slice(1).join(' | ')]);
+      await api('/api/admin/mnemonics/' + id, { method: 'PUT', json: body({ title: f('title'), phrase: f('phrase'), items, note: f('note'), status: m.status === 'published' ? 'draft' : m.status }) });
+      mn.edit = 0; toast('Saved. An edited mnemonic needs checking again before students see it.');
+    } else if (a === 'pub') { const who_ = who(); if (!who_) return; await api('/api/admin/mnemonics/' + id, { method: 'PUT', json: body({ status: 'published', reviewer: who_ }) }); toast('Published for students.'); }
+    else if (a === 'unpub') { await api('/api/admin/mnemonics/' + id, { method: 'PUT', json: body({ status: 'draft' }) }); toast('Hidden from students.'); }
+    else if (a === 'del') { if (!confirm('Delete this mnemonic?')) return; await api('/api/admin/mnemonics/' + id, { method: 'DELETE' }); toast('Deleted.'); }
+    renderMnemonics();
+  } catch (err) { toast(err.message, true); }
+});
+async function renderCases() {
+  if (cs.c) return drawEditor();
+  $('#main').innerHTML = '<div class="empty">Loading the cases…</div>';
+  try { cs.list = (await api('/api/admin/simcases')).cases; } catch (e) { return toast(e.message, true); }
+  drawCasesList();
+}
+const chipFor = (c) => c.status === 'published' ? (c.reviewed_by ? `<span class="cs-chip ok">Reviewed by ${esc(c.reviewed_by)}</span>` : '<span class="cs-chip pub">Published, not reviewed</span>') : '<span class="cs-chip dr">Draft</span>';
+function drawCasesList() {
+  const all = cs.list || [], want = cs.q.trim().toLowerCase();
+  const used = [...new Set(all.map((c) => c.subject || 'No subject yet'))], subs = [...SUBJECTS, ...used.filter((s) => !SUBJECTS.includes(s))];
+  const cnt = (s) => all.filter((c) => (c.subject || 'No subject yet') === s).length;
+  const rows = all.filter((c) => (!cs.subj || (c.subject || 'No subject yet') === cs.subj) && (!want || [c.title, c.disease, c.subject, c.speciality].join(' ').toLowerCase().includes(want)));
+  const bySub = {}; rows.forEach((c) => ((bySub[c.subject || 'No subject yet'] ||= {})[c.disease || 'No disease named'] ||= []).push(c));
+  const caseRow = (c) => `<div class="cs-case"><div class="t"><b>${esc(c.title)}</b><small>${esc(c.speciality || '')}${c.speciality ? ' · ' : ''}updated ${ago(c.updated)}</small></div>${chipFor(c)}
+    <div class="go"><button class="small primary" data-c="edit" data-id="${c.id}">Edit</button><button class="small" data-c="${c.status === 'published' ? 'unpub' : 'pub'}" data-id="${c.id}">${c.status === 'published' ? 'Unpublish' : 'Publish'}</button><button class="small" data-c="dup" data-id="${c.id}">Duplicate</button><a class="btn" href="/api/admin/simcases/${c.id}/export" download><button class="small">Export</button></a><button class="small danger" data-c="del" data-id="${c.id}" data-n="${esc(c.title)}">Delete</button></div></div>`;
+  const body = Object.entries(bySub).sort().map(([s, ds]) => `${cs.subj ? '' : `<h3 class="cs-sub-h">${esc(s)}</h3>`}${Object.entries(ds).sort().map(([d, cl]) => `<h4 class="cs-dis">${esc(d)}<small>${cl.length} case${cl.length === 1 ? '' : 's'}</small></h4>${cl.map(caseRow).join('')}`).join('<div style="height:10px"></div>')}`).join('');
+  $('#main').innerHTML = `<div class="cs"><h2>Cases</h2><p class="lead">Write clinical scenarios for students to practise. Pick a subject, then a disease, then add cases.</p>
+    <div class="cs-hint">Cases made here appear in the student <b>Solve case</b> simulator, subject by subject, once you publish them. Documents sent in earlier under faculty cases keep working as before.</div>
+    <div class="cs-wrap"><nav class="cs-subs" aria-label="Subjects"><button data-c="subj" data-s="" class="${cs.subj ? '' : 'on'}">All subjects <small>${all.length}</small></button>${subs.map((s) => `<button data-c="subj" data-s="${esc(s)}" class="${cs.subj === s ? 'on' : cnt(s) ? '' : 'zero'}">${esc(s)} <small>${cnt(s) || ''}</small></button>`).join('')}</nav>
+      <div><div class="cs-tools"><input type="search" id="cs-q" placeholder="Search by disease or case title…" value="${esc(cs.q)}" aria-label="Search cases"><button class="primary" data-c="new">New case</button><button data-c="import">Import a case (JSON)</button><input type="file" id="cs-imp" accept=".json,application/json" hidden></div>
+      ${body || `<div class="empty">${all.length ? 'No case matches.' : 'No cases yet. Press <b>New case</b> to write the first one.'}</div>`}</div></div></div>`;
+  const qi = $('#cs-q'); if (cs.q && document.activeElement === document.body) { qi.focus(); qi.setSelectionRange(cs.q.length, cs.q.length); }
+}
+
+// ---- the editor
+const csDirty = () => { cs.dirty = true; csStatus(); };
+function csStatus() { const el = $('#cs-saved'); if (!el) return; el.className = 'cs-saved ' + (cs.saving ? '' : cs.dirty ? 'dirty' : cs.c?.id ? 'ok' : ''); el.textContent = cs.saving ? 'Saving…' : cs.dirty ? (cs.c.id ? 'Saving soon…' : 'Not saved yet') : cs.c?.id ? 'Saved' : 'Not saved yet'; }
+async function csSave(quiet) {
+  clearTimeout(csTimer); while (cs.saving) await new Promise((r) => setTimeout(r, 100)); cs.saving = true; csStatus();
+  try {
+    const c = cs.c;
+    if (!c.id) { const r = await api('/api/admin/simcases', { json: { subject: c.subject, disease: c.disease, speciality: c.speciality } }); c.id = r.case.id; }
+    const r = await api('/api/admin/simcases/' + c.id, { method: 'PUT', json: c });
+    cs.dirty = false; cs.savedAt = Date.now(); cs.c.status = r.case.status; cs.c.reviewed_by = r.case.reviewed_by; cs.fresh = false;
+    if (r.warnings.length) { cs.c = r.case; toast('Saved. Note: ' + r.warnings.slice(0, 3).join(' '), false); cs.saving = false; drawEditor(); return true; }
+    if (!quiet) toast('Saved.');
+  } catch (e) { toast(e.message, true); cs.saving = false; csStatus(); return false; }
+  cs.saving = false; csStatus(); return true;
+}
+const csSoon = () => { clearTimeout(csTimer); if (cs.c.id) csTimer = setTimeout(() => cs.dirty && csSave(true), 500); };
+async function openCase(id) {
+  try { const r = await api('/api/admin/simcases/' + id); cs.c = r.case; } catch (e) { return toast(e.message, true); }
+  cs.step = 1; cs.dirty = false; cs.banner = ''; cs.cat = 'all'; cs.openAct = new Set(); drawEditor();
+}
+function drawEditor() {
+  const c = cs.c, y = window.scrollY, nA = c.actions.length;
+  const counts = [0, 0, 0, c.images.length, nA, c.events.length, 0, 0];
+  const steps = `<nav class="cs-steps" aria-label="Steps">${STEPS.map(([n, s], i) => `<button data-c="step" data-i="${i + 1}" class="${cs.step === i + 1 ? 'on' : ''}"><i>${i + 1}</i><span>${n}${counts[i] ? ` (${counts[i]})` : ''}<small>${s}</small></span></button>`).join('')}</nav>`;
+  $('#main').innerHTML = `<div class="cs"><div class="cs-top"><button class="small" data-c="back">‹ All cases</button><div class="ttl"><b>${esc(c.title || c.disease || 'New case')}</b><small>${esc([c.subject, c.disease].filter(Boolean).join(' › '))} · ${c.status === 'published' ? (c.reviewed_by ? 'Published, reviewed by ' + esc(c.reviewed_by) : 'Published, not reviewed') : 'Draft'}</small></div>
+    <span class="cs-saved" id="cs-saved"></span>${c.id ? `<a class="btn" href="/?sim=${encodeURIComponent(c.id)}" target="_blank" rel="noopener"><button class="small">Preview as a student</button></a>` : ''}<button class="primary" data-c="save">Save</button></div>
+    ${cs.banner ? `<div class="cs-banner">${esc(cs.banner)}</div>` : ''}
+    <div class="cs-ed">${steps}<div class="cs-body">${[stepBasics, stepPatient, stepContent, stepImages, stepActions, stepLogic, stepOutcomes, stepReview][cs.step - 1]()}
+    <div class="cs-nav"><span>${cs.step > 1 ? '<button data-c="step" data-i="' + (cs.step - 1) + '">‹ Back</button>' : ''}</span><span>${cs.step < 8 ? '<button class="primary" data-c="step" data-i="' + (cs.step + 1) + '">Next: ' + STEPS[cs.step][0] + ' ›</button>' : ''}</span></div></div></div></div>`;
+  csStatus(); window.scrollTo(0, y);
+}
+const stepBasics = () => `<h2>Basics</h2><p class="lead">What is this case about? Students find it by subject and disease.</p><div class="cs-grid">
+  ${sel('Subject', 'subject', [...new Set([...SUBJECTS, cs.c.subject].filter(Boolean))].map((s) => [s, s]), { blank: 'Choose a subject' })}${fld('Speciality', 'speciality', { ph: 'for example Cardiology' })}
+  ${fld('Disease', 'disease', { ph: 'for example Acute myocardial infarction', help: 'Cases are grouped under this name, so spell it the same way each time.' })}${fld('Case title', 'title', { ph: 'for example Crushing chest pain in the market', help: 'A short, interesting line. It does not give the diagnosis away.' })}
+  ${sel('Main organ', 'organ', ORGANS, { help: 'Decides the picture shown to the student.' })}${fld('Time limit (minutes of case time)', 'time_limit', { num: 1, help: 'The case ends when this much simulated time has passed.' })}</div>`;
+const stepPatient = () => `<h2>The patient</h2><p class="lead">Who walks in, and how sick are they at the start?</p><div class="cs-grid g3">
+  ${fld('Name', 'patient.name')}${fld('Age (years)', 'patient.age', { num: 1 })}${sel('Sex', 'patient.sex', [['M', 'Male'], ['F', 'Female']], { blank: 'Choose' })}
+  ${fld('Occupation', 'patient.occupation')}${fld('Setting', 'patient.setting', { ph: 'for example Emergency department, district hospital', cls: 'wide' })}</div>
+  <div class="cs-grid">${fld('Background (past illnesses, habits, medicines)', 'patient.background', { area: 1, rows: 3, cls: 'wide' })}${fld('Main complaint', 'patient.complaint', { cls: 'wide', ph: 'for example Chest pain for 40 minutes' })}</div>
+  <h3 class="cs-sec">Starting vitals</h3><div class="cs-grid g7">${VITALS.map(([k, l]) => fld(l, 'baseline.' + k, { num: 1 })).join('')}</div>
+  <div class="cs-grid">${sel('Heart rhythm on the monitor', 'baseline.rhythm', RHYTHMS)}</div>
+  <div class="cs-grid">${fld('Triage note: all the student is told at the start (no diagnosis, no hints)', 'triage', { area: 1, rows: 3, cls: 'wide', ph: "for example Brought in by relatives from the bus stand. Triage nurse: 'He collapsed and was sweating.'", help: 'This is the only thing the student knows at first. They must ask for the history, examine and order tests to find the rest. Do not name the disease and do not hint at it.' })}
+  ${fld('Opening situation (longer scene, used by older versions and as a backup)', 'intro', { area: 1, rows: 4, cls: 'wide', help: 'Set the scene in two or three lines: time, who brings the patient, what the nurse says. Unlike the triage note, this may be fuller; if the triage note is filled in, the student sees the triage note first.' })}</div>`;
+const stepContent = () => { const S = [['history', 'History', 'What the patient and relatives say: onset, symptoms, risk factors, past illnesses.'], ['examination', 'Examination', 'What you find: general look, vitals, system-wise findings.'], ['investigations', 'Investigations', 'Which tests are needed, when, and what they show. The student sees these in the debrief.'], ['management', 'Management', 'The correct treatment step by step, with drug, dose and route.'], ['pearls', 'Key points (pearls)', 'The things a student must remember, in short lines. Exam favourites go here.']];
+  return `<h2>Content, section by section</h2><p class="lead">Write each part in plain text. Students read these in the debrief after the case.</p>${S.map(([k, l, h]) => fld(l, 'sections.' + k, { area: 1, rows: 6, help: h, cls: 'wide' }) + '<div style="height:18px"></div>').join('')}`; };
+const stepImages = () => `<h2>Images</h2><p class="lead">Add the ECG, X-ray, clinical photo or slide. In the Actions step, attach a picture to a test so the student sees it when they order it.</p>
+  <label class="cs-drop" id="cs-drop"><b>Choose pictures or drop them here</b><span>JPG, PNG or WebP, up to 15 MB each</span><input type="file" id="cs-img" accept="image/jpeg,image/png,image/webp" multiple hidden></label>
+  ${cs.c.images.map((im, i) => `<div class="cs-img"><img src="${esc(im.file)}" alt=""><div class="cs-f"><label>Caption</label><input type="text" data-p="images.${i}.caption" value="${esc(im.caption)}" placeholder="for example 12-lead ECG at presentation"><small>Used by ${cs.c.actions.filter((a) => a.image === im.id).map((a) => esc(a.label)).join(', ') || 'no action yet'}</small></div><button class="small danger" data-c="delimg" data-i="${i}">Delete</button></div>`).join('') || '<div class="empty">No pictures yet.</div>'}`;
+
+const ecgPreview = (e) => `<svg viewBox="0 0 240 64" width="240" height="64" role="img" aria-label="Leads preview">${LEADS.map((l, k) => { const x = (k % 6) * 40, y = Math.floor(k / 6) * 32, col = e.st_elevation.includes(l) ? '#c0392b' : e.st_depression.includes(l) ? '#2b6cb0' : e.t_inversion.includes(l) || e.q_waves.includes(l) ? '#b7791f' : '#8a9a9a'; return `<g><rect x="${x + 2}" y="${y + 2}" width="36" height="28" rx="4" fill="${col}" fill-opacity="${col === '#8a9a9a' ? 0.12 : 0.3}" stroke="${col}"/><text x="${x + 20}" y="${y + 21}" font-size="11" text-anchor="middle" fill="currentColor">${l}</text></g>`; }).join('')}</svg>`;
+const guessMod = (l) => /ecg|ekg/i.test(l) ? 'ecg' : /x-?ray|\bct\b|mri|ultrasound|echo|usg|scan|doppler/i.test(l) ? 'imaging' : /count|blood|serum|troponin|gas|test|profile|culture|urine|function|panel|marker|glucose|sugar|lft|rft|cbc/i.test(l) ? 'lab' : 'other';
+function resultKind(a, p) {
+  if (!a.modality) { a.modality = guessMod(a.label); cs.autoMod.add(a.id); if (a.minutes === 5) a.minutes = 1; }
+  const m = a.modality; a.labs = a.labs || []; a.minutes = a.minutes === '' || a.minutes == null ? 1 : a.minutes;
+  if (m === 'ecg' && !a.ecg) a.ecg = { rate: 80, rhythm: 'sinus', st_elevation: [], st_depression: [], t_inversion: [], q_waves: [], note: '' };
+  let body = '';
+  if (m === 'lab') body = `<div class="cs-f"><label>Result lines</label><table class="cs-lab"><thead><tr><th>Test</th><th>Value</th><th>Unit</th><th>Normal range</th><th>Flag</th><th></th></tr></thead><tbody>${a.labs.map((r, j) => `<tr><td><input type="text" data-p="${p}.labs.${j}.test" value="${esc(r.test)}" placeholder="Troponin I"></td><td><input type="text" data-p="${p}.labs.${j}.value" value="${esc(r.value)}" placeholder="2.4"></td><td><input type="text" data-p="${p}.labs.${j}.unit" value="${esc(r.unit)}" placeholder="ng/mL"></td><td><input type="text" data-p="${p}.labs.${j}.ref" value="${esc(r.ref)}" placeholder="< 0.04"></td><td><select data-p="${p}.labs.${j}.flag">${optHtml(FLAGS, r.flag || 'N')}</select></td><td><button class="ic" data-c="dellab" data-i="${gi(a)}" data-j="${j}" title="Remove line">✕</button></td></tr>`).join('') || '<tr><td colspan="6" class="muted">No lines yet. Add the first one below.</td></tr>'}</tbody></table>
+      <div class="row" style="margin-top:8px"><button class="small" data-c="addlab" data-i="${gi(a)}">Add a line</button><select class="small" data-panel="${gi(a)}"><option value="">Add common lines…</option>${Object.keys(PANELS).map((k) => `<option>${k}</option>`).join('')}</select></div><small>Mark High, Low or Critical so the student sees it flagged on the report.</small></div>`;
+  else if (m === 'ecg') { const e = a.ecg; body = `<div class="cs-f"><label>What the ECG shows</label><div class="cs-grid g3" style="margin-bottom:12px">${fld('Heart rate (per min)', p + '.ecg.rate', { num: 1 })}${sel('Rhythm', p + '.ecg.rhythm', ECG_RHYTHMS)}<div class="cs-f"><label>Preview</label>${ecgPreview(e)}</div></div>
+      ${ECG_GROUPS.map(([k, l]) => `<div class="cs-leads"><b>${l}</b>${LEADS.map((ld) => `<label><input type="checkbox" data-lead="${p}.ecg.${k}" data-v="${ld}" ${(e[k] || []).includes(ld) ? 'checked' : ''}>${ld}</label>`).join('')}</div>`).join('')}
+      <small>Tick the leads where it is seen. Red in the preview is ST elevation, blue is ST depression, amber is T-wave inversion or Q waves.</small></div>${fld('Interpretation (one line)', p + '.ecg.note', { ph: 'for example Inferior wall ST elevation with reciprocal changes in I and aVL' })}`; }
+  else body = fld('Formal report', p + '.report', { area: 1, rows: 5, ph: 'Findings: ...\nImpression: ...', help: 'Write it as a radiologist or cardiologist would: Findings first, then the Impression.' });
+  const img = cs.c.images.find((x) => x.id === a.image);
+  return `<div class="cs-kind"><div class="cs-grid g3">${sel('What kind of result?', p + '.modality', MODS, { redraw: 1 })}${fld('Result is ready after (minutes)', p + '.delay', { num: 1, ph: String(MOD_DELAY[m]), help: 'Until then the student sees it as pending. Usual: ECG 5, blood test 25, imaging 30.' })}${fld('Time this order takes the doctor (minutes)', p + '.minutes', { num: 1, ph: '1', help: 'Usually 1 minute to order a test.' })}</div>${body}
+    ${m !== 'lab' && m !== 'ecg' || a.image ? `<div class="cs-thumb">${img ? `<img src="${esc(img.file)}" alt=""><span>${esc(img.caption || 'Attached picture')}</span>` : '<span class="muted">No picture attached. Choose one in "Picture shown with the result" above.</span>'}</div>` : ''}</div>`; }
+const gi = (a) => cs.c.actions.indexOf(a);
+const actCard = (a, i) => { const open = cs.openAct.has(a.id), cat = CATS.find((x) => x[0] === a.category)?.[1];
+  const head = `<div class="cs-ah" data-c="toggleact" data-id="${a.id}"><span class="lb"><span data-hl="actions.${i}.label">${esc(a.label || 'New action')}</span>${a.detail ? `<small>${esc(a.detail)}</small>` : ''}</span><span class="cs-chip">${cat}</span><span class="cs-k ${a.kind}">${esc(KINDS.find((k) => k[0] === a.kind)?.[1].split(' (')[0])}</span><span class="tools2"><button class="ic" data-c="moveact" data-i="${i}" data-d="-1" title="Move up">↑</button><button class="ic" data-c="moveact" data-i="${i}" data-d="1" title="Move down">↓</button><button class="ic" data-c="dupact" data-i="${i}" title="Duplicate">⧉</button><button class="ic" data-c="delact" data-i="${i}" title="Delete">✕</button></span></div>`;
+  if (!open) return `<div class="cs-act">${head}</div>`; const p = 'actions.' + i;
+  return `<div class="cs-act open">${head}<div class="cs-ab">
+    <div class="cs-grid g3">${fld('Action name', p + '.label', { cls: 'wide' })}${sel('Group', p + '.category', CATS, { redraw: 1 })}${fld('Minutes it takes', p + '.minutes', { num: 1 })}${fld('Detail shown on the button', p + '.detail', { ph: 'for example within 10 minutes of arrival' })}${a.category === 'treat' ? fld('Drug, dose and route', p + '.dose', { ph: 'for example Aspirin 300 mg chewed' }) : ''}</div>
+    <div class="cs-grid">${sel('How good is this action?', p + '.kind', KINDS, { redraw: 1, help: KIND_HELP[a.kind] })}${sel('Picture shown with the result', p + '.image', cs.c.images.map((im) => [im.id, im.caption || im.file.split('/').pop()]), { blank: 'No picture', help: cs.c.images.length ? '' : 'Add pictures in the Images step first.' })}</div>
+    ${a.category === 'investigate' ? resultKind(a, p) : ''}
+    ${fld(a.category === 'investigate' ? 'Plain result (short summary, used if nothing else is filled in)' : 'What happens, or what the student finds', p + '.result', { area: 1, rows: 3, help: 'For a test, write the report in a line or two. For a treatment, write how the patient responds.' })}
+    ${effectCtl(p, 'Effect on the patient')}
+    <div class="cs-grid">${fld('Why', p + '.why', { area: 1, rows: 3, help: 'The reason, shown in the debrief.' })}${fld('Better way (ideal dose, route, timing)', p + '.better', { area: 1, rows: 3 })}</div>
+    <div class="cs-grid">${picker(p + '.requires', 'Needs these done first', 'Leave empty if it can be done any time.', a.id)}${picker(p + '.blocked_if', 'Not allowed after these', 'For example, thrombolysis is not allowed after a bleed.', a.id)}</div></div></div>`; };
+const stepActions = () => { const A = cs.c.actions, n = (k) => A.filter((a) => a.category === k).length, cat = cs.cat;
+  const shown = CATS.filter(([k]) => cat === 'all' || cat === k), tpl = cat === 'all' ? null : cat;
+  return `<h2>Actions</h2><p class="lead">Everything a student can do during the case. Aim for 25 or more across all groups, including some wrong choices, because students learn from those too. Click an action to open it.</p>
+  <div class="cs-cats"><button data-c="cat" data-k="all" class="${cat === 'all' ? 'on' : ''}">All<small>${A.length}</small></button>${CATS.map(([k, l]) => `<button data-c="cat" data-k="${k}" class="${cat === k ? 'on' : ''}">${l}<small>${n(k)}</small></button>`).join('')}</div>
+  <div class="cs-tools"><button class="primary" data-c="addact">Add an action${tpl ? ' to ' + CATS.find((x) => x[0] === tpl)[1] : ''}</button>${tpl ? `<button data-c="tpl" data-k="${tpl}">Start from a template: common ${CATS.find((x) => x[0] === tpl)[1].toLowerCase()} actions</button>` : '<span class="muted">Choose a group above to use a ready-made list of common actions.</span>'}</div>
+  ${shown.map(([k, l]) => { const rows = A.map((a, i) => [a, i]).filter(([a]) => a.category === k); return rows.length || cat !== 'all' ? `<h3 class="cs-sec">${l} <small class="muted">${rows.length}</small></h3>${rows.map(([a, i]) => actCard(a, i)).join('') || '<div class="empty">Nothing here yet.</div>'}` : ''; }).join('')}`; };
+const stepLogic = () => `<h2>Logic: if the student is slow or misses something</h2><p class="lead">An event happens at a chosen minute of case time, unless the student has already done the actions you list. For example: at minute 20, unless the ECG and aspirin were done, the patient goes into cardiac arrest. You can also say that a rescue action must follow within a few minutes, or the patient gets worse.</p>
+  ${cs.c.events.map((e, i) => { const p = 'events.' + i; return `<div class="cs-ev"><div class="row" style="justify-content:space-between"><b style="color:var(--navy)">Event ${i + 1}</b><button class="small danger" data-c="delev" data-i="${i}">Delete</button></div>
+    <div class="cs-grid">${fld('At minute', p + '.at_minute', { num: 1, help: 'Case time, counted from the start.' })}<div></div></div>
+    ${picker(p + '.unless', 'Unless these were done', 'It does not happen if the student has done any of these. Leave empty to make it always happen.')}
+    ${fld('What happens (the story)', p + '.narrative', { area: 1, rows: 3, ph: 'for example He becomes unresponsive. The monitor shows VF.' })}${effectCtl(p, 'Effect on the patient')}
+    <div class="cs-grid">${sel('Rescue action needed', p + '.needs_action.0', cs.c.actions.map((a) => [a.id, a.label]), { blank: 'None', help: 'If this is not done in time, the patient gets worse.' })}${fld('Within how many minutes', p + '.needs_within', { num: 1 })}</div></div>`; }).join('') || '<div class="empty">No events yet.</div>'}
+  <p><button class="primary" data-c="addev">Add an event</button></p>`;
+const stepOutcomes = () => { const E = cs.c.endings, ad = 'adv:endings';
+  return `<h2>Outcomes and ideal approach</h2><p class="lead">The case ends in one of four ways, depending on how well the student did. Write what happens to the patient in each.</p>
+  ${E.map((e, i) => `<div class="cs-f" style="margin-bottom:18px"><label>${esc(['Best ending', 'Middle ending', 'Poor ending', 'Worst ending'][i])}</label><input type="text" data-p="endings.${i}.title" value="${esc(e.title)}" style="margin-bottom:8px"><textarea data-p="endings.${i}.narrative" rows="3" placeholder="What happens to the patient in this ending…">${esc(e.narrative)}</textarea></div>`).join('')}
+  <details class="adv" data-k="${ad}" ${cs.openAdv.has(ad) ? 'open' : ''}><summary>Advanced: how bad must it get for each ending</summary><div class="cs-grid g4">${E.map((e, i) => fld(e.title, `endings.${i}.max_severity`, { num: 1 })).join('')}</div><p class="cs-note">A score from 0 (fine) to 10 (death). An ending is used when the final score is at or below its number. The usual values are 2, 5, 8 and 10.</p></details>
+  <h3 class="cs-sec">Ideal approach</h3><p class="cs-note">The textbook order of the essential actions, with the time by which each should be done. Students see this beside their own actions. For each step, also write what would have happened if it had been done: the debrief shows this sentence for steps the student missed or did late.</p>
+  ${cs.c.ideal_path.map((s, i) => `<div class="cs-ideal"><span class="n">${i + 1}</span><div class="cs-f"><select data-p="ideal_path.${i}.action">${optHtml(cs.c.actions.map((a) => [a.id, a.label]), s.action)}</select></div><div class="cs-f"><input type="number" data-n="1" data-p="ideal_path.${i}.by_minute" value="${esc(s.by_minute)}" title="By minute" placeholder="by minute"></div><div class="cs-f"><input type="text" data-p="ideal_path.${i}.why" value="${esc(s.why)}" placeholder="Why this step, at this time"></div><span><button class="ic" data-c="moveideal" data-i="${i}" data-d="-1">↑</button><button class="ic" data-c="moveideal" data-i="${i}" data-d="1">↓</button><button class="ic" data-c="delideal" data-i="${i}">✕</button></span><div class="cs-f cs-outc"><label>If the student had done this, what would have happened? (shown after the case)</label><textarea data-p="ideal_path.${i}.outcome_if_done" rows="2" placeholder="for example The heart attack is recognised at minute 8 and the cath lab is ready before he arrests.">${esc(s.outcome_if_done || '')}</textarea></div></div>`).join('') || '<div class="empty">No steps yet.</div>'}
+  <p class="row"><button class="primary" data-c="addideal">Add a step</button><button data-c="fillideal">Fill from my Essential actions</button></p>`; };
+function checks() { const c = cs.c, A = c.actions, S = c.sections, inv = A.filter((a) => a.category === 'investigate'), kinds = [...new Set(inv.map((a) => a.modality).filter(Boolean))];
+  const hasRes = (a) => a.modality === 'lab' ? (a.labs || []).length > 0 : a.modality === 'ecg' ? !!(a.ecg && (a.ecg.st_elevation.length || a.ecg.st_depression.length || a.ecg.t_inversion.length || a.ecg.q_waves.length || (a.ecg.note || '').trim() || a.ecg.rhythm)) : !!((a.report || '').trim() || a.image);
+  return [[1, 'Disease and subject are filled in', !!(c.disease && c.subject), true, 1], [2, 'The patient and the opening scene are described', !!(c.patient.complaint && c.intro), false, 2], [3, 'All five content sections are written', Object.values(S).every((x) => x.trim()), false, 3],
+    [4, 'At least one action is marked Essential', A.some((a) => a.kind === 'critical'), true, 5], [5, 'At least 15 actions (you have ' + A.length + ')', A.length >= 15, false, 5], [6, 'Some actions are wrong choices (not needed or harmful)', A.some((a) => ['unnecessary', 'harmful'].includes(a.kind)), false, 5],
+    [7, 'Every test that needs a result has one', A.filter((a) => a.category === 'investigate').every((a) => a.result.trim()), false, 5], [8, 'At least one picture', c.images.length > 0, false, 4], [9, 'At least one event for slow students', c.events.length > 0, false, 6],
+    [10, 'Every ending has a story', c.endings.every((e) => e.narrative.trim()), false, 7], [11, 'The ideal approach has steps', c.ideal_path.length > 0, false, 7],
+    [12, 'The triage note is written (no diagnosis, no hints)', !!(c.triage || '').trim(), false, 2],
+    [13, 'Each kind of test used has a proper result: ' + (kinds.length ? kinds.map((k) => MODS.find((m) => m[0] === k)[1].split(' (')[0]).join(', ') : 'add at least one test'), kinds.length > 0 && inv.every(hasRes), false, 5],
+    [14, 'Every ideal step says what would have happened if it had been done', c.ideal_path.length > 0 && c.ideal_path.every((s) => (s.outcome_if_done || '').trim()), false, 7],
+    [15, 'At least 3 events for slow students (you have ' + c.events.length + ')', c.events.length >= 3, false, 6]]; }
+function stepReview() { const c = cs.c, ch = checks(), must = ch.filter((x) => !x[2] && x[3]).length, pub = c.status === 'published';
+  return `<h2>Review and publish</h2><p class="lead">${must ? 'Fix the items marked with a cross before publishing.' : 'You can publish now. The items marked with a dot are suggestions that make the case better.'}</p>
+  <ul class="cs-chk">${ch.map(([, t, ok, req, st]) => `<li class="${ok ? 'ok' : req ? 'no' : 'tip'}"><b>${ok ? '✓' : req ? '✕' : '•'}</b><span>${esc(t)}</span>${ok ? '' : `<button class="small" data-c="step" data-i="${st}">Go to step ${st}</button>`}</li>`).join('')}</ul>
+  <div class="cs-grid"><div class="cs-f"><label>Reviewed by</label><input type="text" data-p="reviewed_by" value="${esc(c.reviewed_by)}" placeholder="Your name"><small>The name of the doctor who checked every dose and fact. Students see the case as verified only when this is filled in.</small></div></div>
+  <p class="row"><button class="primary" data-c="publish" ${must ? 'disabled' : ''}>${pub ? 'Save and keep published' : 'Publish to students'}</button>${pub ? '<button data-c="unpubed">Unpublish (keep as draft)</button>' : '<button data-c="save">Keep as draft</button>'}</p>
+  <p class="cs-note">Status now: ${pub ? 'Published' : 'Draft'}. Only published cases show to students.</p>`; }
+
+// ---- handlers
+const blankCase = (o = {}) => ({ id: '', status: 'draft', reviewed_by: '', subject: '', speciality: '', disease: '', title: '', organ: 'whole', patient: { name: '', age: 40, sex: 'M', occupation: '', setting: '', background: '', complaint: '' }, baseline: { hr: 90, sbp: 120, dbp: 80, spo2: 98, rr: 16, temp: 37, gcs: 15, rhythm: 'sinus' }, intro: '', sections: { history: '', examination: '', investigations: '', management: '', pearls: '' }, images: [], actions: [], events: [], endings: [['full', 'Full recovery', 2], ['comp', 'Recovers with complications', 5], ['bad', 'Deteriorates', 8], ['death', 'Dies', 10]].map(([id, title, m]) => ({ id, title, max_severity: m, narrative: '' })), ideal_path: [], time_limit: 120, ...o });
+const newAct = (cat, o = {}) => ({ id: rid('a'), category: cat, label: '', detail: '', minutes: 5, result: '', kind: 'neutral', effect: {}, severity: 0, why: '', better: '', requires: [], blocked_if: [], once: true, dose: '', ...o });
+function csInput(e) { const t = e.target; if (!t.dataset.p || !cs.c) return false; let v = t.value; if (t.dataset.n) v = v === '' ? '' : +v; sp(cs.c, t.dataset.p, v); if (/\.label$/.test(t.dataset.p)) { const h = $(`[data-hl="${t.dataset.p}"]`); if (h) h.textContent = v || 'New action'; } return true; }
+$('#main').addEventListener('input', (e) => { if (e.target.id === 'cs-q') { cs.q = e.target.value; return drawCasesList(); } if (csInput(e)) csDirty(); });
+$('#main').addEventListener('change', async (e) => {
+  const t = e.target;
+  if (t.id === 'cs-imp') return csImport(t.files[0]);
+  if (t.id === 'cs-img') return csUpload(t.files);
+  if (t.dataset.chip) { if (!t.value) return; (gp(cs.c, t.dataset.chip) || []).push(t.value); csDirty(); csSoon(); return drawEditor(); }
+  if (t.dataset.lead) { const l = gp(cs.c, t.dataset.lead) || sp(cs.c, t.dataset.lead, []) || gp(cs.c, t.dataset.lead); const k = l.indexOf(t.dataset.v); if (t.checked && k < 0) l.push(t.dataset.v); if (!t.checked && k >= 0) l.splice(k, 1); csDirty(); csSoon(); return drawEditor(); }
+  if (t.dataset.panel) { const a = cs.c.actions[+t.dataset.panel], rows = PANELS[t.value]; if (!rows) return; (a.labs = a.labs || []).push(...rows.map((r) => { const [test, value, unit, ref] = r.split('|'); return { test, value, unit, ref, flag: 'N' }; })); csDirty(); csSoon(); return drawEditor(); }
+  if (!csInput(e)) return;
+  if (t.dataset.p.endsWith('.modality')) { const a = gp(cs.c, t.dataset.p.replace(/\.modality$/, '')); a.delay = ''; cs.autoMod.delete(a.id); }
+  if (t.dataset.p.endsWith('.label')) { const a = gp(cs.c, t.dataset.p.replace(/\.label$/, '')); if (a.category === 'investigate' && cs.autoMod.has(a.id) && guessMod(a.label) !== a.modality) { a.modality = guessMod(a.label); a.delay = ''; csDirty(); csSoon(); return drawEditor(); } }
+  if (t.dataset.p.endsWith('needs_action.0')) { const ev = cs.c.events[+t.dataset.p.split('.')[1]]; ev.needs_action = t.value ? [t.value] : []; }
+  csDirty(); csSoon(); if (t.dataset.r) drawEditor();
+});
+$('#main').addEventListener('toggle', (e) => { const k = e.target.dataset?.k; if (k) e.target.open ? cs.openAdv.add(k) : cs.openAdv.delete(k); }, true);
+$('#main').addEventListener('dragover', (e) => { if (e.target.closest('#cs-drop')) { e.preventDefault(); $('#cs-drop').classList.add('over'); } });
+$('#main').addEventListener('dragleave', (e) => { if (e.target.closest('#cs-drop')) $('#cs-drop').classList.remove('over'); });
+$('#main').addEventListener('drop', (e) => { if (e.target.closest('#cs-drop')) { e.preventDefault(); csUpload(e.dataTransfer.files); } });
+async function csUpload(files) {
+  for (const f of files) { const fd = new FormData(); fd.append('file', f); try { const r = await api('/api/admin/simcases/image', { method: 'POST', body: fd }); cs.c.images.push({ id: r.id, file: r.file, caption: f.name.replace(/\.[^.]+$/, '').replace(/[-_]+/g, ' ') }); csDirty(); } catch (err) { toast(f.name + ': ' + err.message, true); } }
+  csSoon(); drawEditor();
+}
+async function csImport(file) {
+  if (!file) return;
+  try { const r = await api('/api/admin/simcases/import', { json: JSON.parse(await file.text()) }); toast('Imported as a draft.' + (r.warnings.length ? ' Some links were repaired.' : '')); await openCase(r.case.id); }
+  catch (err) { toast(err instanceof SyntaxError ? 'That file is not a valid case file.' : err.message, true); }
+}
+async function csLeave() { if (cs.dirty && cs.c.id) await csSave(true); cs.c = null; cs.view = 'list'; renderCases(); }
+async function csDraft(blank) {
+  const subject = $('#csn-s').value, disease = $('#csn-d').value.trim(), speciality = $('#csn-p').value.trim();
+  if (!disease) return toast('Type the disease first.', true);
+  if (blank) { const r = await api('/api/admin/simcases', { json: { subject, disease, speciality } }); $('#csnew').close(); return openCase(r.case.id); }
+  $('#csn-form').hidden = true; $('#csn-prog').hidden = false;
+  try { const r = await api('/api/admin/simcases/draft', { json: { subject, disease, speciality } }); $('#csnew').close(); cs.c = { ...blankCase(), ...r.case, id: '', status: 'draft', reviewed_by: '' }; cs.step = 1; cs.dirty = true; cs.openAct = new Set(); cs.cat = 'all'; cs.banner = 'Drafted for you. Please check every dose and fact before publishing. Nothing is saved until you press Save.'; drawEditor(); }
+  catch (err) { $('#csn-form').hidden = false; $('#csn-prog').hidden = true; toast(err.message, true); }
+}
+$('#csn-draft').addEventListener('click', () => csDraft(false)); $('#csn-blank').addEventListener('click', () => csDraft(true)); $('#csn-x').addEventListener('click', () => $('#csnew').close());
+$('#csnew').addEventListener('cancel', (e) => { if (!$('#csn-prog').hidden) e.preventDefault(); });
+$('#main').addEventListener('click', async (e) => {
+  const b = e.target.closest('[data-c]'); if (!b) return; const d = b.dataset, c = cs.c;
+  try {
+    switch (d.c) {
+      case 'subj': cs.subj = d.s; return drawCasesList();
+      case 'new': $('#csn-s').innerHTML = '<option value="">Choose a subject</option>' + SUBJECTS.map((s) => `<option ${s === cs.subj ? 'selected' : ''}>${esc(s)}</option>`).join(''); $('#csn-d').value = ''; $('#csn-p').value = ''; $('#csn-form').hidden = false; $('#csn-prog').hidden = true; return $('#csnew').showModal();
+      case 'import': return $('#cs-imp').click();
+      case 'edit': return openCase(d.id);
+      case 'pub': { const n = ask('Your name, as the doctor who reviewed this case (leave empty if it is not reviewed yet):', keep.get('reviewer') || ''); if (n == null) return; if (n) keep.set('reviewer', n); await api(`/api/admin/simcases/${d.id}/publish`, { json: { reviewed_by: n } }); toast('Published. Students can now see it.'); return renderCases(); }
+      case 'unpub': await api(`/api/admin/simcases/${d.id}/unpublish`, { method: 'POST' }); toast('Unpublished. Students no longer see it.'); return renderCases();
+      case 'dup': await api(`/api/admin/simcases/${d.id}/duplicate`, { method: 'POST' }); toast('Copied. The copy is a draft.'); return renderCases();
+      case 'del': if (!confirm(`Delete the case “${d.n}”? This cannot be undone.`)) return; await api('/api/admin/simcases/' + d.id, { method: 'DELETE' }); toast('Deleted.'); return renderCases();
+      case 'back': return csLeave();
+      case 'save': await csSave(); return drawEditor();
+      case 'step': cs.step = +d.i; window.scrollTo(0, 0); return drawEditor();
+      case 'cat': cs.cat = d.k; return drawEditor();
+      case 'toggleact': if (e.target.closest('.tools2')) return; cs.openAct.has(d.id) ? cs.openAct.delete(d.id) : cs.openAct.add(d.id); return drawEditor();
+      case 'addact': { const a = newAct(cs.cat === 'all' ? 'assess' : cs.cat); c.actions.push(a); cs.openAct.add(a.id); csDirty(); return drawEditor(); }
+      case 'tpl': { const have = new Set(c.actions.map((a) => a.label.toLowerCase())); let n = 0; TEMPLATES[d.k].forEach((s) => { const [label, detail, m] = s.split('|'); if (!have.has(label.toLowerCase())) { c.actions.push(newAct(d.k, { label, detail, minutes: +m })); n++; } }); toast(n ? `Added ${n} actions. Open each one to write the result and choose how good it is.` : 'All of these are already in the list.'); csDirty(); csSoon(); return drawEditor(); }
+      case 'dupact': { const a = JSON.parse(JSON.stringify(c.actions[+d.i])); a.id = rid('a'); a.label += ' (copy)'; c.actions.splice(+d.i + 1, 0, a); cs.openAct.add(a.id); csDirty(); csSoon(); return drawEditor(); }
+      case 'delact': { const a = c.actions[+d.i]; if (!confirm(`Delete “${a.label || 'this action'}”?`)) return; c.actions.splice(+d.i, 1); c.actions.forEach((x) => { x.requires = x.requires.filter((r) => r !== a.id); x.blocked_if = x.blocked_if.filter((r) => r !== a.id); }); c.events.forEach((v) => { v.unless = v.unless.filter((r) => r !== a.id); v.needs_action = v.needs_action.filter((r) => r !== a.id); }); c.ideal_path = c.ideal_path.filter((s) => s.action !== a.id); csDirty(); csSoon(); return drawEditor(); }
+      case 'moveact': { const i = +d.i, same = c.actions.map((a, k) => [a, k]).filter(([a]) => a.category === c.actions[i].category).map(([, k]) => k), p = same.indexOf(i) + +d.d; if (p < 0 || p >= same.length) return; [c.actions[i], c.actions[same[p]]] = [c.actions[same[p]], c.actions[i]]; csDirty(); csSoon(); return drawEditor(); }
+      case 'chipdel': { const l = gp(c, d.p); l.splice(l.indexOf(d.v), 1); csDirty(); csSoon(); return drawEditor(); }
+      case 'addlab': { const a = c.actions[+d.i]; (a.labs = a.labs || []).push({ test: '', value: '', unit: '', ref: '', flag: 'N' }); csDirty(); return drawEditor(); }
+      case 'dellab': c.actions[+d.i].labs.splice(+d.j, 1); csDirty(); csSoon(); return drawEditor();
+      case 'delimg': { const im = c.images[+d.i]; if (!confirm('Delete this picture?')) return; c.images.splice(+d.i, 1); c.actions.forEach((a) => { if (a.image === im.id) a.image = ''; }); csDirty(); csSoon(); return drawEditor(); }
+      case 'addev': c.events.push({ id: rid('ev'), at_minute: 15, unless: [], narrative: '', effect: {}, severity: 1, needs_action: [], needs_within: 5 }); csDirty(); return drawEditor();
+      case 'delev': if (!confirm('Delete this event?')) return; c.events.splice(+d.i, 1); csDirty(); csSoon(); return drawEditor();
+      case 'addideal': if (!c.actions.length) return toast('Add some actions first (step 5).', true); c.ideal_path.push({ action: (c.actions.find((a) => a.kind === 'critical') || c.actions[0]).id, by_minute: 10, why: '' }); csDirty(); return drawEditor();
+      case 'fillideal': { const have = new Set(c.ideal_path.map((s) => s.action)); c.actions.filter((a) => a.kind === 'critical' && !have.has(a.id)).forEach((a) => c.ideal_path.push({ action: a.id, by_minute: 10, why: a.why || '' })); csDirty(); csSoon(); return drawEditor(); }
+      case 'delideal': c.ideal_path.splice(+d.i, 1); csDirty(); csSoon(); return drawEditor();
+      case 'moveideal': { const i = +d.i, j = i + +d.d, L = c.ideal_path; if (j < 0 || j >= L.length) return; [L[i], L[j]] = [L[j], L[i]]; csDirty(); csSoon(); return drawEditor(); }
+      case 'publish': { if (!c.reviewed_by.trim() && !confirm('No reviewer name is filled in, so students will see this case as not verified. Publish anyway?')) return; c.status = 'published'; const ok = await csSave(true); if (!ok) { c.status = 'draft'; return drawEditor(); } toast('Published. Students can now see it.'); return drawEditor(); }
+      case 'unpubed': await csSave(true); await api(`/api/admin/simcases/${c.id}/unpublish`, { method: 'POST' }); c.status = 'draft'; toast('Unpublished. It is a draft again.'); return drawEditor();
+    }
+  } catch (err) { toast(err.message, true); }
+});
+
+// ---- keeps progress and finished work up to date
+async function tick(now) {
+  clearTimeout(timer);
+  try { await loadStudio(); } catch { return; }
+  const busy = studio.jobs.some((j) => !j.finished);
+  if ((wasBusy && !busy) || now) { await Promise.all([loadMap(), loadMem()]); if (tab !== 'cases' && !document.activeElement?.matches?.('input, select, textarea')) render(); if (wasBusy && !busy) toast('Finished.'); }
+  else if (tab === 'memory' && busy && !document.activeElement?.matches?.('input, select, textarea')) { await loadMem(); renderMemory(); }
+  wasBusy = busy;
+  timer = setTimeout(tick, busy ? 3000 : 20000);
+}
+reload().then(() => tick(false)).catch((e) => toast(e.message, true));
+</script>
+</body>
+</html>

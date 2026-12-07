@@ -1,0 +1,74 @@
+/* ===== app shell: a tidy grouped menu (expanded or icons only), chat identity, one microphone ===== */
+@media (min-width: 921px) {
+  #app:not(.rail-wide), #app:not(.rail-wide).open { --rail: 72px; }
+  #app.rail-wide, #app.rail-wide.open { --rail: 248px; }
+  #app.rail-wide.rail-off, #app.rail-off { --rail: 0px; }
+  #app #rail { background: #fff; border-right: 1px solid #e8edf3; padding: 14px 12px; gap: 2px; align-items: stretch; overflow: hidden auto; scrollbar-width: none; transition: padding .2s; }
+  #app #rail > * { flex: none; }
+  /* header */
+  #rail .rail-head { display: flex; align-items: center; justify-content: space-between; gap: 6px; margin: 2px 2px 14px; min-height: 40px; position: relative; }
+  #rail .rail-head .rail-logo { margin: 0; padding: 0; border: 0; box-shadow: none; background: none; border-radius: 0; display: block; }
+  #rail .rail-logo.full { width: 92px; } #rail .rail-logo.mark { width: 34px; display: none; margin: 0 auto; }
+  #rail #rail-collapse { all: unset; cursor: pointer; width: 30px; height: 30px; border-radius: 9px; display: grid; place-items: center; color: #7b8494; flex: none; }
+  #rail #rail-collapse:hover { background: #f1f5f7; color: #1f7a74; }
+  #rail #rail-collapse svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+  /* new chat */
+  #app #rail #rail-new { all: unset; box-sizing: border-box; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px; height: 42px; margin: 0 0 14px; border-radius: 12px; border: 1.5px solid #bcd9d5; color: #1f7a74; font-size: 14.5px; font-weight: 700; transition: background .15s, border-color .15s; }
+  #app #rail #rail-new:hover { background: #eef7f6; border-color: #1f7a74; }
+  #rail #rail-new svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.1; stroke-linecap: round; }
+  /* group headings */
+  #rail .rail-h { margin: 14px 12px 5px; font-size: 11px; font-weight: 800; letter-spacing: .09em; text-transform: uppercase; color: #9aa3b2; }
+  /* items */
+  #app #rail button[data-nav], #app #rail a[href="/admin"] { all: unset; box-sizing: border-box; cursor: pointer; position: relative; display: flex; flex-direction: row; align-items: center; justify-content: flex-start; gap: 13px; height: 42px; padding: 0 12px; border-radius: 11px; color: #4a5160; font-size: 14.5px; font-weight: 620; letter-spacing: -.005em; text-align: left; box-shadow: none; transition: background .15s, color .15s; }
+  #rail button[data-nav] svg, #rail a[href="/admin"] svg { width: 21px; height: 21px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+  #rail button[data-nav] span, #rail a[href="/admin"] span { font-size: 14.5px; font-weight: 620; line-height: 1; white-space: nowrap; }
+  #app #rail button[data-nav]:hover, #app #rail a[href="/admin"]:hover { background: #f3f6f8 !important; color: #1f2430; }
+  #app #rail button[data-nav].on:hover { background: #e3f1ee !important; color: #17625d; }
+  #app #rail button[data-nav].on { background: #e8f4f2 !important; color: #17625d !important; box-shadow: none !important; }
+  #app #rail button[data-nav].on::before { content: ""; position: absolute; left: -12px; top: 9px; bottom: 9px; width: 3.5px; border-radius: 0 4px 4px 0; background: #1f7a74; }
+  #app #rail button[data-nav]:focus-visible, #app #rail a[href="/admin"]:focus-visible, #app #rail #rail-new:focus-visible { outline: 2px solid #1f7a74; outline-offset: 1px; }
+  #app #rail a[href="/admin"] { margin-top: auto; border-top: 1px solid #eef1f5; border-radius: 0 0 11px 11px; padding-top: 2px; height: 48px; color: #6b7384; }
+  /* recent chats (expanded only) */
+  #rail-recent { display: none; margin: 4px 0 10px; min-height: 0; }
+  #app.rail-wide #rail-recent { display: block; }
+  #rail-recent .rr-head { display: flex; align-items: baseline; justify-content: space-between; }
+  #rail-recent .rr-head .rail-h { margin-bottom: 4px; }
+  #app #rail #rail-all { all: unset; cursor: pointer; margin: 14px 12px 0 0; font-size: 12px; font-weight: 700; color: #1f7a74; } #app #rail #rail-all:hover { text-decoration: underline; }
+  #rail-recent-list { display: grid; gap: 1px; }
+  #rail-recent-list p { margin: 4px 12px; font-size: 12.5px; line-height: 1.4; color: #9aa3b2; }
+  #app #rail #rail-recent-list button.rr { all: unset; box-sizing: border-box; cursor: pointer; display: block; width: 100%; padding: 8px 12px; font-size: 13.5px; font-weight: 520; color: #4a5160; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; border-radius: 9px; }
+  #app #rail #rail-recent-list button.rr:hover { background: #f3f6f8; color: #1f2430; }
+  #app #rail #rail-recent-list button.rr.now { background: #eef5f4; color: #17625d; font-weight: 650; }
+  /* icons only */
+  #app:not(.rail-wide) #rail { padding: 14px 10px; align-items: center; }
+  #app:not(.rail-wide) #rail .rail-head { flex-direction: column; gap: 8px; margin-bottom: 12px; }
+  #app:not(.rail-wide) #rail .rail-logo.full { display: none; } #app:not(.rail-wide) #rail .rail-logo.mark { display: block; }
+  #app:not(.rail-wide) #rail #rail-collapse svg { transform: rotate(180deg); }
+  #app:not(.rail-wide) #rail #rail-new, #app:not(.rail-wide) #rail button[data-nav], #app:not(.rail-wide) #rail a[href="/admin"] { width: 46px; height: 44px; padding: 0; justify-content: center; }
+  #app:not(.rail-wide) #rail #rail-new span, #app:not(.rail-wide) #rail button[data-nav] span, #app:not(.rail-wide) #rail a[href="/admin"] span { display: none; }
+  #app:not(.rail-wide) #rail .rail-h { width: 26px; height: 1px; padding: 0; margin: 10px auto 8px; background: #e8edf3; font-size: 0; }
+  #app:not(.rail-wide) #rail button[data-nav].on::before { left: -10px; }
+  #app:not(.rail-wide) #rail a[href="/admin"] { border-radius: 11px; border-top: 0; margin-top: auto; }
+  /* tooltips in icons-only mode */
+  #app:not(.rail-wide) #rail [data-tip]:hover::after { content: attr(data-tip); position: fixed; left: 78px; z-index: 60; padding: 6px 11px; border-radius: 8px; background: #26262b; color: #fff; font-size: 12.5px; font-weight: 600; white-space: nowrap; pointer-events: none; transform: translateY(-2px); }
+}
+@media (max-width: 920px) { .rail-head, #rail-recent, #rail-new, #rail .rail-h { display: none; } }
+#rail-toggle svg { transition: transform .2s; }
+
+/* the chat says which conversation it is */
+#chat-head .who strong { font-size: 16px; max-width: 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#chat-head .who span { display: block !important; font-size: 12px; color: #8a93a3; margin-top: 1px; }
+#chat-head #new-chat.nc-btn { display: inline-flex; align-items: center; gap: 6px; padding: 7px 13px 7px 10px; border-radius: 999px; border: 1.5px solid #bfdad6; background: #fff; color: #1f7a74; font-weight: 700; }
+#chat-head #new-chat.nc-btn svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; }
+#chat-head #new-chat.nc-btn:hover { background: #eef7f6; border-color: #1f7a74; }
+
+/* one microphone: the one in the message box. Off = plain, on = listening */
+#chat-foot .audio-ctl #mic2 { display: none !important; }
+#mic { transition: background .2s, color .2s, box-shadow .2s; }
+#mic[aria-pressed="true"] { color: #fff !important; background: #1f7a74 !important; border-color: #1f7a74 !important; animation: micpulse 1.7s ease-out infinite; }
+#mic[aria-pressed="true"] svg { stroke: #fff; }
+@keyframes micpulse { 0% { box-shadow: 0 0 0 0 rgba(31, 122, 116, .45); } 70%, 100% { box-shadow: 0 0 0 11px rgba(31, 122, 116, 0); } }
+@media (prefers-reduced-motion: reduce) { #mic[aria-pressed="true"] { animation: none; } }
+/* on Home, once a conversation has started, its name shows beside New chat */
+#app.is-home.has-chat #chat-head .who { display: flex !important; flex: 1; min-width: 0; text-align: left; margin-right: auto; }
+#app.is-home.has-chat #chat-head .who span { display: block !important; }

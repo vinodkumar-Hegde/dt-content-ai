@@ -1,0 +1,26 @@
+{
+ "name": "exam-set-20000",
+ "created": 1796488377.428295,
+ "train": 19000,
+ "valid": 999,
+ "from_course": 11,
+ "from_bank": 19988,
+ "tokens_est": 3987943,
+ "rule": "Real NEET PG exam questions are never used for training; they are the test set.",
+ "notes": [],
+ "path": "/Users/vinod/Desktop/VI/brain/finetune/datasets/exam-set-20000",
+ "samples": [
+  {
+   "user": "Which nerve needs to be carefully identified during parotid gland surgery?\nA. Trigeminal nerve\nB. Facial nerve\nC. Chorda tympani\nD. Greater petrosal nerve",
+   "assistant": "Answer: B. Facial nerve\nThe basic principle of facial nerve dissection is to avoid any unnecessary stimulation of the nerve. Specific tools used in dissection vary from surgeon to surgeon and include cold, bipolar electrocauterization, and ultrasonic dissection. Most surgeons caution against the use"
+  },
+  {
+   "user": "Diaphragmatic hernia can occur through all the following except\nA. Esophageal opening\nB. Costovertebral triangle\nC. Costal & sternal attachment of diaphragm\nD. Inferior vena cava opening",
+   "assistant": "Answer: D. Inferior vena cava opening\nSites of Congenital Hernia - Posterolateral costo vertebral hernia - (Foramen of Bochdalek) - Most common. More common on left side. - Retrosternal - (Foramen of Morgagni) - More common on right side - Posterior hernia - Failure of posterior part development of "
+  },
+  {
+   "user": "A new test for diabetes was carried out of the 80 people who were tested positive (+ve), it was found that actually 40 had diabetes and out of 9920 people who were tested negative (-ve) only 9840 did not have the disease actually. The sensitivity of this new test is:\nA. 33%\nB. 50%\nC. 65%\nD. 99%",
+   "assistant": "Answer: A. 33%\nThe sensitivity of this new test for diabetes is 33%. The question has a increased number of true negatives (9840 people) and a increased number of false positives (40 people). It has more value to rule out diabetes but with a less sensitivity the test has less diagnostic value. A 33%"
+  }
+ ]
+}

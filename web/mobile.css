@@ -1,0 +1,71 @@
+/* Phone and iPad: header, bottom tab bar, Quick Access circles and a question-of-the-day card. body.m-mode is set by mobile.js for touch screens and narrow windows only. */
+body.m-mode #rail { display: none !important; }
+body.m-mode #app { grid-template-columns: minmax(0, 1fr) !important; }
+body.m-mode #stage { padding-bottom: 84px; }
+body.m-mode .appbar, body.m-mode .brandbar, body.m-mode .appbar-right { display: none !important; }
+body.m-mode #path-page { padding: 0 16px; }
+#m-head { display: none; }
+body.m-mode #m-head { position: sticky; top: 0; z-index: 50; display: flex; align-items: center; gap: 10px; background: #fff; padding: calc(10px + env(safe-area-inset-top)) 16px 10px; border-bottom: 1px solid #eef1f6; }
+#m-head .m-logo { height: 30px; width: auto; }
+#m-head b { font-size: 18px; color: #14182b; flex: 1; }
+#m-head button { all: unset; cursor: pointer; width: 40px; height: 40px; border-radius: 50%; background: #e7f1ff; display: grid; place-items: center; }
+#m-head button svg { width: 22px; height: 22px; fill: none; stroke: #1d6fe0; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+#m-tabs { display: none; }
+body.m-mode #m-tabs { position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; display: grid; grid-template-columns: repeat(5, 1fr); background: #fff; border-top: 1px solid #e5e9f2; padding: 6px 4px calc(8px + env(safe-area-inset-bottom)); }
+#m-tabs button { all: unset; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 3px; min-height: 52px; color: #8a93a6; font-size: 11.5px; font-weight: 600; border-radius: 12px; }
+#m-tabs button svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+#m-tabs button.on { color: #1d6fe0; }
+#m-tabs button:focus-visible { outline: 2px solid #1d6fe0; }
+#m-home { display: flex; flex-direction: column; gap: 16px; margin: 14px 0 18px; }
+#m-home h2 { margin: 0; font-size: 20px; color: #14182b; }
+.m-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px 8px; }
+.m-grid button { all: unset; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; }
+.m-grid button svg { width: 62px; height: 62px; padding: 17px; box-sizing: border-box; border-radius: 50%; background: #e7f1ff; fill: none; stroke: #1d6fe0; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.m-grid button span { font-size: 13px; font-weight: 600; color: #14182b; line-height: 1.25; }
+.m-grid button:focus-visible { outline: 2px solid #1d6fe0; border-radius: 12px; }
+.m-qod { display: flex; flex-direction: column; gap: 8px; border: 1px solid #e5e9f2; border-radius: 16px; padding: 14px 16px; background: #fff; }
+.m-qod-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.m-qod small { font-size: 12px; color: #1d6fe0; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; }
+.m-qod-top a { font-size: 14px; color: #1d6fe0; font-weight: 600; cursor: pointer; }
+.m-qod b { display: block; font-size: 16px; color: #14182b; font-weight: 600; line-height: 1.4; }
+.m-start { align-self: flex-start; border: 0; border-radius: 12px; background: #1d6fe0; color: #fff; font: inherit; font-weight: 700; padding: 11px 18px; cursor: pointer; min-height: 44px; }
+
+/* One column on a phone or iPad: the card at the top is the one place to start; the stats and the long menu stay on the desktop.
+   The learning tabs become one row that scrolls sideways instead of wrapping. */
+body.m-mode #path-page .pt-tiles, body.m-mode #path-page .pt-h, body.m-mode #path-page .pt-quick { display: none !important; }
+body.m-mode #m-home .m-qod:empty { display: none; }
+body.m-mode #path-page .tu-tabs { display: flex; flex-wrap: nowrap; overflow-x: auto; gap: 6px; scrollbar-width: none; margin: 0 -16px; padding: 0 16px 6px; }
+body.m-mode #path-page .tu-tabs::-webkit-scrollbar { display: none; }
+body.m-mode #path-page .tu-tabs button { flex: none; white-space: nowrap; min-height: 40px; }
+body.m-mode #m-tabs button svg { width: 28px; height: 28px; }
+body.m-mode #m-tabs button span { font-size: 12px; }
+body.m-mode #m-home .m-grid { gap: 18px 6px; }
+
+/* Quick Access and the Today card belong to the Today tab only; the other tabs open straight onto their own content. */
+body.m-mode[data-pt-tab]:not([data-pt-tab="today"]) #m-home { display: none; }
+body.m-mode #path-page .tu-tabs { position: sticky; top: 56px; z-index: 5; background: #fff; }
+
+/* Phone and iPad: two-column pages stack into one column, and wide controls wrap instead of running off the edge. */
+body.m-mode .pq-two, body.m-mode .mq-two, body.m-mode .pq-side, body.m-mode .mqa-two { grid-template-columns: minmax(0, 1fr) !important; }
+body.m-mode .pq-figwrap img, body.m-mode .mq-stage img { max-width: 100% !important; height: auto !important; }
+body.m-mode .pq-figwrap, body.m-mode .tu-panel, body.m-mode .mq { min-width: 0; max-width: 100%; box-sizing: border-box; }
+body.m-mode .mq-kinds, body.m-mode .mq-switch, body.m-mode .mq-tabs, body.m-mode .mq-head { flex-wrap: wrap !important; }
+body.m-mode .tu-panel, body.m-mode #path-page .mq, body.m-mode #path-page .il { padding-left: 14px; padding-right: 14px; }
+body.m-mode .pic-switch { display: grid !important; grid-template-columns: minmax(0, 1fr) !important; width: 100%; }
+body.m-mode .pic-switch button { min-width: 0; width: 100%; box-sizing: border-box; }
+
+/* The content area was placed in the second column of the desktop grid; with one column it must take the first, or it has no width. */
+body.m-mode #stage, body.m-mode #app > * { grid-column: 1 / -1 !important; grid-row: auto !important; }
+body.m-mode #stage { width: 100% !important; min-width: 0 !important; }
+
+/* Ask the tutor: centre the question box and the suggestions in the screen, without the sidebar's leftover space. */
+body.m-mode #chat-empty, body.m-mode #chat-foot, body.m-mode #chat-empty > *, body.m-mode #chat-foot > * {
+  margin-left: auto !important; margin-right: auto !important; max-width: 720px !important; box-sizing: border-box;
+}
+body.m-mode #chat-empty, body.m-mode #chat-foot { width: calc(100% - 32px) !important; padding-left: 0 !important; padding-right: 0 !important; left: auto !important; }
+
+/* Phone and iPad: the page heading is one line, so the question starts higher on the screen. */
+body.m-mode .pg-head { margin: 0 0 6px; padding: 4px 0 0; }
+body.m-mode .pg-head h2 { font-size: 22px; margin: 0; }
+body.m-mode .pg-head p { display: none; }
+body.m-mode #path-page .tu-tabs + * { margin-top: 10px; }

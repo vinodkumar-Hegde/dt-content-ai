@@ -1,0 +1,37 @@
+/* 3-D Anatomy Atlas: used by the learner app and by the admin preview (loaded by atlas3d.js) */
+#a3d { width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; border: 0; padding: 0; overflow: hidden; background: #fff; color: #1c2444; font: 14px/1.45 Inter, system-ui, -apple-system, 'Segoe UI', sans-serif; }
+#a3d::backdrop { background: rgba(20, 24, 43, .6); }
+#a3d button, #a3d select, #a3d input { font: inherit; color: inherit; }
+.a3 { display: flex; height: 100%; }
+.a3-stage { position: relative; flex: 1; min-width: 0; background: radial-gradient(120% 90% at 50% 30%, #ffffff 0%, #eef2f8 55%, #d9e1ee 100%); overflow: hidden; }
+.a3-stage canvas { display: block; width: 100% !important; height: 100% !important; cursor: grab; touch-action: none; }
+.a3-side { width: 360px; flex: none; display: flex; flex-direction: column; gap: 10px; padding: 14px 14px 10px; border-left: 1px solid #e3e8f2; background: #fff; overflow-y: auto; -webkit-overflow-scrolling: touch; }
+.a3-head { display: flex; justify-content: space-between; align-items: center; } .a3-head b { font-size: 17px; }
+.a3-head button, .a3-acts button, .a3-cut button, .a3-quiz span button { padding: 6px 12px; border-radius: 10px; border: 1px solid #dfe5f1; background: #fff; cursor: pointer; }
+#a3-body, #a3-q, #a3-axis { width: 100%; padding: 8px 10px; border: 1px solid #dfe5f1; border-radius: 10px; background: #fff; } #a3-axis { width: auto; }
+.a3-note { color: #6a748c; font-size: 12px; margin-top: -4px; }
+.a3-mode { display: flex; border: 1px solid #dfe5f1; border-radius: 12px; padding: 3px; gap: 2px; } .a3-mode button { flex: 1; border: 0; background: none; padding: 7px 4px; border-radius: 9px; cursor: pointer; font-size: 12.5px; } .a3-mode button.on { background: #2f7df6; color: #fff; font-weight: 600; }
+.a3-acc > summary { cursor: pointer; font-weight: 650; font-size: 13px; padding: 4px 0; list-style: none; } .a3-acc > summary::before { content: '▸ '; color: #8791a8; } .a3-acc[open] > summary::before { content: '▾ '; }
+.a3-sys > small { display: block; font-size: 10.5px; letter-spacing: .07em; text-transform: uppercase; color: #8791a8; margin: 8px 0 3px; }
+.a3-layer { display: flex; align-items: center; gap: 8px; padding: 1px 0; } .a3-layer button { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-align: left; padding: 6px 10px; border-radius: 9px; border: 1px solid #e3e8f2; background: #fff; cursor: pointer; font-size: 13px; } .a3-layer.on button { background: #1d3f8f; border-color: #1d3f8f; color: #fff; }
+.a3-layer span { font-size: 11px; color: #9aa3b8; white-space: nowrap; } .a3-layer input[type=range] { width: 84px; accent-color: #2f7df6; }
+.a3-card { border: 1px solid #e3e8f2; border-radius: 12px; padding: 10px 12px; background: #fbfcff; } .a3-card > b { display: block; font-size: 16px; } .a3-card > small { color: #6a748c; font-size: 12px; }
+.a3-desc { margin: 6px 0 0; font-size: 13px; line-height: 1.5; color: #2b3554; } .a3-acts { display: flex; flex-wrap: wrap; gap: 5px; margin: 8px 0 2px; } .a3-acts button { font-size: 12px; padding: 5px 10px; } .a3-acts .pri { background: #2f7df6; border-color: #2f7df6; color: #fff; }
+.a3-sub { display: block; margin-top: 8px; font-size: 10.5px; letter-spacing: .07em; text-transform: uppercase; color: #8791a8; } .a3-facts { margin: 4px 0 0; padding-left: 18px; font-size: 12.5px; line-height: 1.5; color: #2b3554; } .a3-facts em { color: #8791a8; font-size: 11px; font-style: normal; }
+.a3-figs { display: flex; gap: 6px; margin-top: 8px; } .a3-figs img { height: 62px; border-radius: 6px; border: 1px solid #e3e8f2; background: #fff; }
+.a3-hint, .a3-empty { margin: 0; font-size: 12.5px; color: #6a748c; }
+.a3-list { max-height: 34vh; overflow: auto; margin-top: 6px; } .a3-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 6px 8px; border-radius: 8px; cursor: pointer; font-size: 13px; } .a3-row:hover { background: #f3f6fc; } .a3-row.on { background: #fff4dc; font-weight: 600; }
+.a3-row small { color: #9aa3b8; font-weight: 400; font-size: 11px; } .a3-row.off span { color: #a3abbd; text-decoration: line-through; } .a3-row button { border: 0; background: none; color: #2f62c8; cursor: pointer; font-size: 11.5px; }
+.a3-credit { margin: auto 0 0; padding-top: 8px; font-size: 10px; line-height: 1.4; color: #9aa3b8; }
+.a3-tools { position: absolute; left: 12px; bottom: 12px; display: flex; flex-wrap: wrap; gap: 6px; max-width: calc(100% - 24px); } .a3-tools button { padding: 8px 14px; border-radius: 999px; border: 1px solid #d5ddec; background: rgba(255, 255, 255, .94); cursor: pointer; font-size: 13px; } .a3-tools button.on { background: #1d3f8f; color: #fff; border-color: #1d3f8f; }
+.a3-cut { position: absolute; left: 12px; bottom: 62px; display: flex; align-items: center; gap: 8px; padding: 8px 12px; border-radius: 14px; background: rgba(255, 255, 255, .96); box-shadow: 0 8px 24px rgba(20, 30, 60, .14); flex-wrap: wrap; } .a3-cut span { font-weight: 650; font-size: 12.5px; } .a3-cut input[type=range] { width: 200px; accent-color: #2f7df6; }
+.a3-labels { position: absolute; inset: 0; pointer-events: none; overflow: hidden; } .a3-labels i { position: absolute; transform: translate(-50%, -50%); padding: 2px 8px; border-radius: 7px; background: rgba(255, 255, 255, .88); border: 1px solid #cfd8ea; font-style: normal; font-size: 11.5px; white-space: nowrap; color: #1c2444; }
+.a3-labels i.sel { transform: translate(-50%, -190%); background: #1c2444; border-color: #1c2444; color: #fff; font-weight: 600; font-size: 12.5px; }
+.a3-tip { position: absolute; padding: 3px 8px; border-radius: 6px; background: rgba(28, 36, 68, .88); color: #fff; font-size: 12px; pointer-events: none; white-space: nowrap; }
+.a3-msg { position: absolute; top: 12px; left: 50%; transform: translateX(-50%); margin: 0; padding: 6px 14px; border-radius: 999px; background: rgba(28, 36, 68, .86); color: #fff; font-size: 12.5px; white-space: nowrap; }
+.a3-quiz { position: absolute; top: 12px; left: 12px; max-width: min(430px, calc(100% - 24px)); display: flex; flex-direction: column; gap: 6px; padding: 12px 14px; border-radius: 14px; background: rgba(255, 255, 255, .97); box-shadow: 0 8px 24px rgba(20, 30, 60, .14); } .a3-quiz b { font-size: 15px; } .a3-quiz small { color: #55607a; font-size: 12.5px; } .a3-score { font-size: 11.5px; color: #2f62c8; font-weight: 600; }
+.a3-opts { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; } .a3-opts button { padding: 9px 10px; border-radius: 10px; border: 1px solid #dfe5f1; background: #fff; cursor: pointer; font-size: 13px; text-align: left; } .a3-opts button.ok { background: #e3f6ea; border-color: #16a34a; } .a3-opts button.no { background: #fde8e6; border-color: #dc2626; }
+.a3 [hidden] { display: none !important; }
+@media (max-width: 900px), (orientation: portrait) { .a3 { flex-direction: column; } .a3-side { width: auto; max-height: 46%; border-left: 0; border-top: 1px solid #e3e8f2; } .a3-list { max-height: none; } .a3-cut input[type=range] { width: 130px; } }
+
+.a3-feat { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; } .a3-feat button { padding: 9px 4px; border-radius: 10px; border: 1px solid #cfd9ee; background: #f4f8ff; color: #1d3f8f; font-weight: 650; font-size: 13px; cursor: pointer; } .a3-feat button.on { background: #1d3f8f; border-color: #1d3f8f; color: #fff; }

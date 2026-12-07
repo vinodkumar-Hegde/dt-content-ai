@@ -1,0 +1,114 @@
+{
+ "note": "Beyond the MBBS syllabus (PG / clinical-practice level). Removed from the student library; kept here so they can be restored for a NEET PG course.",
+ "formulas": [
+  {
+   "subject": "Medicine",
+   "name": "Winters' formula",
+   "formula": "Expected PaCO₂ = (1.5 × HCO₃⁻) + 8 ± 2",
+   "where": [
+    "Used in metabolic acidosis"
+   ],
+   "normal": "",
+   "example": "HCO₃⁻ 12: 1.5 × 12 + 8 = 26 ± 2 mmHg",
+   "say": "Winters' formula predicts the carbon dioxide tension expected from respiratory compensation in metabolic acidosis.",
+   "note": "A measured PaCO₂ above the expected range means an added respiratory acidosis; below it, an added respiratory alkalosis.",
+   "keywords": "winters formula compensation metabolic acidosis"
+  },
+  {
+   "subject": "Medicine",
+   "name": "Corrected sodium in hyperglycaemia",
+   "formula": "Corrected Na⁺ = measured Na⁺ + 1.6 × (glucose − 100) ÷ 100",
+   "where": [
+    "Glucose in mg/dL"
+   ],
+   "normal": "",
+   "example": "Na⁺ 130, glucose 600: 130 + 1.6 × 5 = 138 mmol/L",
+   "say": "For every hundred milligrams per decilitre that glucose is above a hundred, add one point six to the sodium.",
+   "note": "",
+   "keywords": "corrected sodium hyperglycaemia dka"
+  },
+  {
+   "subject": "Medicine",
+   "name": "Fractional excretion of sodium",
+   "formula": "FENa = (UNa × PCr) ÷ (PNa × UCr) × 100",
+   "where": [
+    "U: urine, P: plasma",
+    "Na: sodium, Cr: creatinine"
+   ],
+   "normal": "Below 1% prerenal; above 2% tubular necrosis",
+   "example": "(20 × 2) ÷ (140 × 40) × 100 ≈ 0.7%",
+   "say": "Fractional excretion of sodium separates prerenal failure from acute tubular necrosis.",
+   "note": "",
+   "keywords": "fena fractional excretion sodium acute kidney injury"
+  },
+  {
+   "subject": "Medicine",
+   "name": "Cockcroft–Gault creatinine clearance",
+   "formula": "CrCl = (140 − age) × weight ÷ (72 × serum creatinine)",
+   "where": [
+    "Age in years, weight in kg",
+    "Creatinine in mg/dL",
+    "Multiply by 0.85 in women"
+   ],
+   "normal": "",
+   "example": "Man, 60 y, 72 kg, creatinine 1.0: 80 × 72 ÷ 72 = 80 mL/min",
+   "say": "The Cockcroft–Gault formula estimates creatinine clearance from age, weight and serum creatinine.",
+   "note": "",
+   "keywords": "cockcroft gault creatinine clearance gfr"
+  },
+  {
+   "subject": "Medicine",
+   "name": "Serum–ascites albumin gradient",
+   "formula": "SAAG = serum albumin − ascitic fluid albumin",
+   "where": [
+    "Both in g/dL"
+   ],
+   "normal": "≥ 1.1: portal hypertension; < 1.1: other causes",
+   "example": "3.2 − 1.4 = 1.8 g/dL",
+   "say": "A serum to ascites albumin gradient of one point one or more indicates portal hypertension.",
+   "note": "",
+   "keywords": "saag ascites albumin portal hypertension"
+  },
+  {
+   "subject": "Medicine",
+   "name": "Shock index",
+   "formula": "Shock index = heart rate ÷ systolic BP",
+   "where": [],
+   "normal": "0.5–0.7",
+   "example": "120 ÷ 90 = 1.3",
+   "say": "A shock index above about zero point nine suggests significant haemodynamic compromise.",
+   "note": "",
+   "keywords": "shock index"
+  },
+  {
+   "subject": "Paediatrics",
+   "name": "Endotracheal tube size (uncuffed)",
+   "formula": "Internal diameter (mm) = (age in years ÷ 4) + 4",
+   "where": [
+    "For children over 1 year",
+    "Cuffed tube: (age ÷ 4) + 3.5"
+   ],
+   "normal": "",
+   "example": "4-year-old: 4 ÷ 4 + 4 = 5.0 mm",
+   "say": "The uncuffed tracheal tube size for a child is the age divided by four, plus four.",
+   "note": "",
+   "keywords": "endotracheal tube size child"
+  },
+  {
+   "subject": "Ophthalmology",
+   "name": "SRK formula (IOL power)",
+   "formula": "P = A − 2.5 L − 0.9 K",
+   "where": [
+    "P: intraocular lens power (D)",
+    "A: lens constant",
+    "L: axial length (mm)",
+    "K: average keratometry (D)"
+   ],
+   "normal": "",
+   "example": "A 118.4, L 23.5, K 44: 118.4 − 58.75 − 39.6 ≈ 20 D",
+   "say": "The SRK formula calculates intraocular lens power from axial length and keratometry.",
+   "note": "",
+   "keywords": "srk iol power biometry cataract"
+  }
+ ]
+}

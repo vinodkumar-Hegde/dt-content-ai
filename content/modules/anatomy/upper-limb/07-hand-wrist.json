@@ -1,0 +1,154 @@
+{
+ "name": "Hand and wrist",
+ "sources": [
+  {"title": "Carpal tunnel – Wikipedia", "url": "https://en.wikipedia.org/wiki/Carpal_tunnel", "licence": "CC BY-SA 4.0"},
+  {"title": "Flexor retinaculum of the hand – Wikipedia", "url": "https://en.wikipedia.org/wiki/Flexor_retinaculum_of_the_hand", "licence": "CC BY-SA 4.0"},
+  {"title": "Ulnar canal – Wikipedia", "url": "https://en.wikipedia.org/wiki/Ulnar_canal", "licence": "CC BY-SA 4.0"},
+  {"title": "Palmar aponeurosis – Wikipedia", "url": "https://en.wikipedia.org/wiki/Palmar_aponeurosis", "licence": "CC BY-SA 4.0"},
+  {"title": "Thenar eminence – Wikipedia", "url": "https://en.wikipedia.org/wiki/Thenar_eminence", "licence": "CC BY-SA 4.0"},
+  {"title": "Hypothenar eminence – Wikipedia", "url": "https://en.wikipedia.org/wiki/Hypothenar_eminence", "licence": "CC BY-SA 4.0"},
+  {"title": "Adductor pollicis muscle – Wikipedia", "url": "https://en.wikipedia.org/wiki/Adductor_pollicis_muscle", "licence": "CC BY-SA 4.0"},
+  {"title": "Lumbricals of the hand – Wikipedia", "url": "https://en.wikipedia.org/wiki/Lumbricals_of_the_hand", "licence": "CC BY-SA 4.0"},
+  {"title": "Palmar interossei muscles – Wikipedia", "url": "https://en.wikipedia.org/wiki/Palmar_interossei_muscles", "licence": "CC BY-SA 4.0"},
+  {"title": "Dorsal interossei of the hand – Wikipedia", "url": "https://en.wikipedia.org/wiki/Dorsal_interossei_of_the_hand", "licence": "CC BY-SA 4.0"},
+  {"title": "Superficial palmar arch – Wikipedia", "url": "https://en.wikipedia.org/wiki/Superficial_palmar_arch", "licence": "CC BY-SA 4.0"},
+  {"title": "Deep palmar arch – Wikipedia", "url": "https://en.wikipedia.org/wiki/Deep_palmar_arch", "licence": "CC BY-SA 4.0"},
+  {"title": "Wrist – Wikipedia", "url": "https://en.wikipedia.org/wiki/Wrist", "licence": "CC BY-SA 4.0"},
+  {"title": "Carpal tunnel syndrome – Wikipedia", "url": "https://en.wikipedia.org/wiki/Carpal_tunnel_syndrome", "licence": "CC BY-SA 4.0"},
+  {"title": "Dupuytren's contracture – Wikipedia", "url": "https://en.wikipedia.org/wiki/Dupuytren%27s_contracture", "licence": "CC BY-SA 4.0"},
+  {"title": "Scaphoid fracture – Wikipedia", "url": "https://en.wikipedia.org/wiki/Scaphoid_fracture", "licence": "CC BY-SA 4.0"}
+ ],
+ "blocks": [
+  {
+   "kind": "text",
+   "title": "In simple words",
+   "body": "The wrist is a bridge of eight small bones between the forearm and the hand. On its palm side a tight band turns the bones into a tunnel, and the tendons that bend the fingers, together with one important nerve, slide through it. Inside the palm, small muscles supplied mostly by the ulnar nerve give the fingers and thumb their fine, precise movements."
+  },
+  {
+   "kind": "text",
+   "title": "Flexor retinaculum and carpal tunnel",
+   "body": "The carpal bones form an arch that is concave towards the palm. The **flexor retinaculum** (transverse carpal ligament) bridges this arch and converts it into the **carpal tunnel**.\n\n- **Medial attachments:** pisiform and hook of hamate.\n- **Lateral attachments:** tubercle of scaphoid and trapezium.\n\n**Contents of the tunnel (10 structures):** the **median nerve**, four tendons of flexor digitorum superficialis, four of flexor digitorum profundus and the tendon of flexor pollicis longus.\n\n**Not inside the tunnel:** the ulnar nerve and ulnar artery pass superficial to the retinaculum in **Guyon's canal**; the palmar cutaneous branches of the median and ulnar nerves also cross superficial to it; the flexor carpi radialis tendon runs in its own compartment beside the trapezium."
+  },
+  {
+   "kind": "image",
+   "file": "img/carpal-tunnel-section.png",
+   "caption": "Transverse section through the wrist showing the carpal tunnel, its roof and its contents.",
+   "credit": "Henry Vandyke Carter, Gray's Anatomy (1918) · Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gray422.png",
+   "annotations": [
+    {"x": 45.4, "y": 39.8, "label": "Median nerve", "note": "The only nerve inside the tunnel; it is the structure squeezed in carpal tunnel syndrome."},
+    {"x": 50.8, "y": 38.9, "label": "Flexor retinaculum", "note": "Unyielding roof of the tunnel; it is divided surgically to decompress the nerve."},
+    {"x": 50.4, "y": 41.8, "label": "Flexor digitorum superficialis tendons", "note": "Four tendons lying just deep to the retinaculum."},
+    {"x": 52.7, "y": 50.5, "label": "Flexor digitorum profundus tendons", "note": "Four deeper tendons; the lumbricals arise from them in the palm."},
+    {"x": 42.5, "y": 41.1, "label": "Flexor pollicis longus tendon", "note": "The ninth tendon of the tunnel, with its own synovial sheath."},
+    {"x": 39.0, "y": 39.8, "label": "Flexor carpi radialis tendon", "note": "Lies in a separate compartment next to the trapezium, not in the tunnel proper."},
+    {"x": 59.1, "y": 37.4, "label": "Ulnar artery and nerve", "note": "Pass superficial to the retinaculum, so they are spared in carpal tunnel syndrome."},
+    {"x": 58.1, "y": 46.0, "label": "Hook of hamate", "note": "Medial bony attachment of the flexor retinaculum."}
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Palmar aponeurosis and fascial spaces",
+   "body": "The **palmar aponeurosis** is the thick, triangular central part of the deep fascia of the palm.\n\n- Its **apex** is continuous with the flexor retinaculum and receives the tendon of **palmaris longus**.\n- Its **base** splits into four slips, one for each finger, which blend with the fibrous flexor sheaths.\n- It is firmly tied to the palmar skin and protects the superficial palmar arch, tendons and nerves beneath it.\n\nDeep to the long flexor tendons lie two potential spaces: the **midpalmar space** medially and the **thenar space** laterally, separated by a septum that reaches the third metacarpal. The flexor tendons are wrapped in synovial sheaths: a common sheath for the finger flexors (ulnar bursa) and a separate one for flexor pollicis longus (radial bursa). Pus can collect in these spaces and sheaths."
+  },
+  {
+   "kind": "text",
+   "title": "Intrinsic muscles of the hand",
+   "body": "- **Thenar muscles:** abductor pollicis brevis, flexor pollicis brevis and opponens pollicis; supplied by the **recurrent branch of the median nerve**. Opposition of the thumb is their key action.\n- **Adductor pollicis:** two heads (oblique and transverse); supplied by the **deep branch of the ulnar nerve**.\n- **Hypothenar muscles:** abductor, flexor and opponens digiti minimi; all ulnar nerve.\n- **Lumbricals (4):** arise from the tendons of flexor digitorum profundus and insert into the extensor expansions. The lateral two are supplied by the **median** nerve, the medial two by the **ulnar** nerve.\n- **Interossei:** all supplied by the deep branch of the ulnar nerve. **P**almar interossei **AD**duct (PAD) and **D**orsal interossei **AB**duct (DAB), measured from the middle finger.\n\nLumbricals and interossei together **flex the metacarpophalangeal joints and extend the interphalangeal joints**."
+  },
+  {
+   "kind": "image",
+   "file": "img/hand-intrinsic-muscles.jpg",
+   "caption": "Intrinsic muscles of the left hand: thenar, hypothenar and lumbrical muscles (top) and the interossei (bottom).",
+   "credit": "OpenStax College, Anatomy & Physiology · CC BY 4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:1121_Intrinsic_Muscles_of_the_Hand.jpg",
+   "annotations": [
+    {"x": 34.9, "y": 19.0, "label": "Abductor pollicis brevis", "note": "Most superficial thenar muscle; it wastes in long-standing median nerve compression."},
+    {"x": 37.0, "y": 16.0, "label": "Opponens pollicis", "note": "Produces opposition of the thumb; supplied by the recurrent branch of the median nerve."},
+    {"x": 20.3, "y": 19.2, "label": "Abductor digiti minimi", "note": "Hypothenar muscle supplied by the ulnar nerve."},
+    {"x": 25.8, "y": 28.6, "label": "Lumbrical", "note": "Arises from a profundus tendon; flexes the MCP joint and extends the IP joints."},
+    {"x": 69.3, "y": 32.0, "label": "Adductor pollicis", "note": "Supplied by the ulnar nerve; its weakness gives Froment's sign."},
+    {"x": 25.0, "y": 68.3, "label": "Palmar interossei", "note": "Adduct the fingers towards the middle finger (PAD)."},
+    {"x": 71.9, "y": 68.3, "label": "Dorsal interossei", "note": "Abduct the fingers away from the middle finger (DAB)."}
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Palmar arterial arches",
+   "body": "The radial and ulnar arteries join in the palm through two arches.\n\n- **Superficial palmar arch:** formed mainly by the **ulnar artery** and completed by the superficial palmar branch of the radial artery. It lies just deep to the palmar aponeurosis and gives the **common palmar digital arteries**.\n- **Deep palmar arch:** formed mainly by the **radial artery** and completed by the deep branch of the ulnar artery. It lies on the bases of the metacarpals and the interossei, deep to the flexor tendons, about a finger's breadth proximal to the superficial arch. The **deep branch of the ulnar nerve** runs with it.\n\nThe radial artery reaches the palm from the dorsum by passing between the two heads of the first dorsal interosseous and then of adductor pollicis. The anastomosis between the arches is checked by **Allen's test**."
+  },
+  {
+   "kind": "image",
+   "file": "img/palmar-arches-surface.png",
+   "caption": "Surface projection of the superficial and deep palmar (volar) arches on the bones of the left hand.",
+   "credit": "Henry Vandyke Carter, Gray's Anatomy (1918) · Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gray1237.png",
+   "annotations": [
+    {"x": 55.8, "y": 53.0, "label": "Superficial palmar arch", "note": "Mainly from the ulnar artery; it is the more distal of the two arches."},
+    {"x": 55.8, "y": 58.8, "label": "Deep palmar arch", "note": "Mainly from the radial artery; lies on the metacarpal bases, proximal to the superficial arch."},
+    {"x": 46.9, "y": 82.0, "label": "Radial artery", "note": "Site of the radial pulse; it ends by forming the deep palmar arch."},
+    {"x": 67.6, "y": 82.0, "label": "Ulnar artery", "note": "Enters the hand superficial to the flexor retinaculum and continues as the superficial arch."},
+    {"x": 59.9, "y": 47.0, "label": "Common palmar digital artery", "note": "Branch of the superficial arch that divides to supply adjacent sides of two fingers."}
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Wrist (radiocarpal) joint",
+   "body": "- **Type:** synovial joint of the **ellipsoid** variety.\n- **Proximal surface:** lower end of the **radius** and the **triangular articular disc** of the inferior radio-ulnar joint. The ulna itself does not take part.\n- **Distal surface:** **scaphoid, lunate and triquetral** bones.\n- **Ligaments:** capsule strengthened by palmar and dorsal radiocarpal ligaments and by radial and ulnar collateral ligaments.\n- **Movements:** flexion, extension, abduction (radial deviation) and adduction (ulnar deviation); combining them gives circumduction. Adduction has a greater range than abduction, and the midcarpal joint contributes to these movements.\n\nPronation and supination do not occur at the wrist joint; they take place at the radio-ulnar joints."
+  },
+  {
+   "kind": "text",
+   "title": "Clinical correlation",
+   "body": "- **Carpal tunnel syndrome:** compression of the median nerve in the tunnel. Tingling and numbness of the lateral three and a half digits, typically worse at night; later, wasting and weakness of the **thenar muscles**. Sensation over the thenar eminence is preserved because the palmar cutaneous branch passes superficial to the retinaculum. **Phalen's manoeuvre** and **Tinel's sign** reproduce the symptoms.\n- **Dupuytren's contracture:** progressive fibrosis and shortening of the **palmar aponeurosis**. It begins as nodules in the palm and pulls the fingers into fixed flexion, most often the **ring finger**, then the little finger.\n- **Scaphoid fracture:** the commonest carpal fracture, usually after a fall on the outstretched hand. Tenderness in the **anatomical snuffbox**; early X-rays may be normal. Blood enters the bone distally, so the **proximal fragment** may undergo avascular necrosis or fail to unite."
+  },
+  {
+   "kind": "text",
+   "title": "High-yield points",
+   "body": "- Carpal tunnel contents: **median nerve + 9 tendons** (4 FDS, 4 FDP, 1 FPL).\n- Ulnar nerve and artery pass **superficial** to the flexor retinaculum (Guyon's canal).\n- Median nerve supplies the thenar muscles and the lateral two lumbricals; the **ulnar nerve supplies all other intrinsic muscles** of the hand.\n- **PAD and DAB:** palmar interossei adduct, dorsal interossei abduct.\n- Lumbricals and interossei flex the MCP joints and extend the IP joints.\n- Superficial palmar arch: mainly **ulnar** artery; deep palmar arch: mainly **radial** artery.\n- Wrist joint: **ellipsoid**; radius and articular disc with scaphoid, lunate and triquetral.\n- Scaphoid fracture: snuffbox tenderness and risk of **avascular necrosis of the proximal fragment**."
+  },
+  {
+   "kind": "qa",
+   "type": "mcq",
+   "q": "Which of the following structures does NOT pass through the carpal tunnel?",
+   "options": ["Median nerve", "Tendon of flexor pollicis longus", "Ulnar nerve", "Tendons of flexor digitorum profundus"],
+   "answer": 2,
+   "explain": "The ulnar nerve, with the ulnar artery, crosses superficial to the flexor retinaculum in Guyon's canal. The tunnel holds the median nerve and nine long flexor tendons."
+  },
+  {
+   "kind": "qa",
+   "type": "mcq",
+   "q": "A patient cannot hold a sheet of paper between the extended index and middle fingers. Which muscles are being tested, and which nerve supplies them?",
+   "options": ["Palmar interossei – deep branch of ulnar nerve", "Dorsal interossei – median nerve", "Lumbricals – radial nerve", "Thenar muscles – recurrent branch of median nerve"],
+   "answer": 0,
+   "explain": "Gripping paper between the fingers needs adduction, which is the action of the palmar interossei (PAD). All interossei are supplied by the deep branch of the ulnar nerve."
+  },
+  {
+   "kind": "qa",
+   "type": "mcq",
+   "q": "The deep palmar arch is formed mainly by the:",
+   "options": ["Ulnar artery", "Anterior interosseous artery", "Superficial palmar branch of the radial artery", "Terminal part of the radial artery"],
+   "answer": 3,
+   "explain": "The radial artery ends as the deep palmar arch, which is completed medially by the deep branch of the ulnar artery. The superficial arch is mainly ulnar."
+  },
+  {
+   "kind": "qa",
+   "type": "mcq",
+   "q": "A young man falls on his outstretched hand and has tenderness in the anatomical snuffbox, but the first X-ray looks normal. Which bone is most likely fractured?",
+   "options": ["Lunate", "Scaphoid", "Hamate", "Pisiform"],
+   "answer": 1,
+   "explain": "Snuffbox tenderness after such a fall suggests a scaphoid fracture, which may not show on early films. The proximal fragment is at risk of avascular necrosis."
+  },
+  {
+   "kind": "qa",
+   "type": "short",
+   "q": "Give the attachments of the flexor retinaculum and list the structures passing deep to it.",
+   "a": "It is attached medially to the pisiform and hook of hamate and laterally to the tubercle of scaphoid and the trapezium. Deep to it, in the carpal tunnel, pass the median nerve, four tendons each of flexor digitorum superficialis and profundus, and the tendon of flexor pollicis longus."
+  },
+  {
+   "kind": "qa",
+   "type": "short",
+   "q": "State the nerve supply and the actions of the lumbricals of the hand.",
+   "a": "The lateral two lumbricals are supplied by the median nerve and the medial two by the deep branch of the ulnar nerve. They flex the metacarpophalangeal joints and extend the interphalangeal joints, as in the upstroke of writing."
+  }
+ ]
+}

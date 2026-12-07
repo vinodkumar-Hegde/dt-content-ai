@@ -1,0 +1,155 @@
+{
+ "name": "Bones of the upper limb",
+ "sources": [
+  {"title": "Clavicle – Wikipedia", "url": "https://en.wikipedia.org/wiki/Clavicle", "licence": "CC BY-SA 4.0"},
+  {"title": "Scapula – Wikipedia", "url": "https://en.wikipedia.org/wiki/Scapula", "licence": "CC BY-SA 4.0"},
+  {"title": "Humerus – Wikipedia", "url": "https://en.wikipedia.org/wiki/Humerus", "licence": "CC BY-SA 4.0"},
+  {"title": "Radius (bone) – Wikipedia", "url": "https://en.wikipedia.org/wiki/Radius_(bone)", "licence": "CC BY-SA 4.0"},
+  {"title": "Ulna – Wikipedia", "url": "https://en.wikipedia.org/wiki/Ulna", "licence": "CC BY-SA 4.0"},
+  {"title": "Carpal bones – Wikipedia", "url": "https://en.wikipedia.org/wiki/Carpal_bones", "licence": "CC BY-SA 4.0"},
+  {"title": "Scaphoid bone – Wikipedia", "url": "https://en.wikipedia.org/wiki/Scaphoid_bone", "licence": "CC BY-SA 4.0"},
+  {"title": "Metacarpal bones – Wikipedia", "url": "https://en.wikipedia.org/wiki/Metacarpal_bones", "licence": "CC BY-SA 4.0"},
+  {"title": "Clavicle fracture – Wikipedia", "url": "https://en.wikipedia.org/wiki/Clavicle_fracture", "licence": "CC BY-SA 4.0"},
+  {"title": "Supracondylar humerus fracture – Wikipedia", "url": "https://en.wikipedia.org/wiki/Supracondylar_humerus_fracture", "licence": "CC BY-SA 4.0"},
+  {"title": "Colles' fracture – Wikipedia", "url": "https://en.wikipedia.org/wiki/Colles%27_fracture", "licence": "CC BY-SA 4.0"},
+  {"title": "Scaphoid fracture – Wikipedia", "url": "https://en.wikipedia.org/wiki/Scaphoid_fracture", "licence": "CC BY-SA 4.0"},
+  {"title": "Monteggia fracture – Wikipedia", "url": "https://en.wikipedia.org/wiki/Monteggia_fracture", "licence": "CC BY-SA 4.0"},
+  {"title": "Galeazzi fracture – Wikipedia", "url": "https://en.wikipedia.org/wiki/Galeazzi_fracture", "licence": "CC BY-SA 4.0"},
+  {"title": "Gray's Anatomy (1918) plates 203, 207, 219 – Wikimedia Commons", "url": "https://commons.wikimedia.org/wiki/Category:Gray%27s_Anatomy_plates", "licence": "Public domain"}
+ ],
+ "blocks": [
+  {
+   "kind": "text",
+   "title": "In simple words",
+   "body": "The upper limb hangs from the trunk by two girdle bones, the collar bone (clavicle) and the shoulder blade (scapula). Below them come one bone in the arm (humerus), two in the forearm (radius on the thumb side, ulna on the little-finger side), eight small wrist bones, five metacarpals and fourteen phalanges. Each bone has a few landmarks where muscles attach and a few weak spots where it breaks and a nearby nerve can be hurt."
+  },
+  {
+   "kind": "text",
+   "title": "Clavicle",
+   "body": "The clavicle is a long bone lying **horizontally** and acting as a strut that holds the scapula away from the chest.\n\n**Side determination**\n- The **lateral (acromial) end is flat**; the **medial (sternal) end is thick and quadrangular**.\n- The shaft is **convex forwards in its medial two-thirds** and **concave forwards in its lateral third**.\n- The inferior surface carries the **subclavian groove**, the **conoid tubercle** and the **trapezoid line**.\n\n**Attachments**\n- Medial part: pectoralis major (front), sternocleidomastoid (above), subclavius (groove below).\n- Lateral third: deltoid in front, trapezius behind.\n- Conoid and trapezoid parts of the **coracoclavicular ligament** bind it to the coracoid process.\n\n**Ossification:** it is the **first bone to begin ossifying** (5th–6th week of intra-uterine life), has two primary centres, and forms mostly in membrane."
+  },
+  {
+   "kind": "text",
+   "title": "Scapula",
+   "body": "A flat triangular bone on the back of the chest wall with **two surfaces, three borders, three angles and three processes** (spine, acromion, coracoid).\n\n**Side determination**\n- The **glenoid cavity faces laterally** (and a little forwards and upwards).\n- The **spine is on the dorsal surface**; the hollow costal surface (subscapular fossa) faces the ribs.\n- The thick **lateral border** runs down from the glenoid to the inferior angle.\n\n**Key attachments**\n- Subscapular fossa: subscapularis. Supraspinous and infraspinous fossae: supraspinatus and infraspinatus.\n- Medial border: serratus anterior (costal aspect), levator scapulae and rhomboids.\n- **Supraglenoid tubercle**: long head of biceps. **Infraglenoid tubercle**: long head of triceps.\n- Coracoid process: pectoralis minor, short head of biceps and coracobrachialis.\n- The **suprascapular notch** is bridged by a ligament; the suprascapular nerve passes beneath it."
+  },
+  {
+   "kind": "image",
+   "file": "img/scapula-dorsal-gray.png",
+   "caption": "Left scapula seen from behind, with muscle attachments outlined (Gray's Anatomy, fig. 203).",
+   "credit": "Henry Vandyke Carter / Gray's Anatomy 1918 · Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gray203.png",
+   "annotations": [
+    {"x": 12.0, "y": 13.0, "label": "Acromion", "note": "Forms the tip of the shoulder and meets the lateral end of the clavicle."},
+    {"x": 35.5, "y": 13.0, "label": "Coracoid process", "note": "Gives attachment to pectoralis minor, short head of biceps and coracobrachialis."},
+    {"x": 44.0, "y": 25.0, "label": "Spine of scapula", "note": "Lies on the dorsal surface, so it tells you which side is the back."},
+    {"x": 75.0, "y": 27.0, "label": "Supraspinous fossa", "note": "Origin of supraspinatus."},
+    {"x": 73.0, "y": 59.0, "label": "Infraspinous fossa", "note": "Origin of infraspinatus."},
+    {"x": 89.0, "y": 19.0, "label": "Superior angle", "note": "Where the superior and medial borders meet; levator scapulae attaches here."},
+    {"x": 60.0, "y": 93.0, "label": "Inferior angle", "note": "Teres major arises from its dorsal aspect; it swings forwards when the arm is raised."}
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Humerus",
+   "body": "**Upper end:** a hemispherical **head** facing medially, the **anatomical neck** (capsule attaches), **greater tubercle** (supraspinatus, infraspinatus, teres minor) and **lesser tubercle** (subscapularis). Between them is the **intertubercular (bicipital) groove** for the long tendon of biceps: pectoralis major inserts on its lateral lip, latissimus dorsi in its floor and teres major on its medial lip.\n\n**Shaft:** the **deltoid tuberosity** on the lateral side, and behind it the **radial (spiral) groove** carrying the radial nerve and profunda brachii vessels.\n\n**Lower end:** **capitulum** (lateral, for the head of radius) and **trochlea** (medial, for the ulna); radial, coronoid and olecranon fossae; the medial epicondyle is the more prominent.\n\n**Side determination:** head faces medially, the olecranon fossa is posterior, the capitulum is lateral."
+  },
+  {
+   "kind": "image",
+   "file": "img/humerus-anterior-gray.png",
+   "caption": "Left humerus, anterior view, with muscle attachments outlined (Gray's Anatomy, fig. 207).",
+   "credit": "Henry Vandyke Carter / Gray's Anatomy 1918 · Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gray207.png",
+   "annotations": [
+    {"x": 37.5, "y": 10.5, "label": "Head", "note": "Faces medially to meet the glenoid cavity; this tells you the side of the bone."},
+    {"x": 60.0, "y": 9.0, "label": "Greater tubercle", "note": "Insertion of supraspinatus, infraspinatus and teres minor."},
+    {"x": 47.0, "y": 12.0, "label": "Lesser tubercle", "note": "Insertion of subscapularis."},
+    {"x": 49.0, "y": 21.0, "label": "Surgical neck", "note": "Common fracture site; the axillary nerve winds round it."},
+    {"x": 55.0, "y": 46.0, "label": "Deltoid tuberosity", "note": "Insertion of deltoid; the radial groove lies just behind and below it."},
+    {"x": 29.0, "y": 90.0, "label": "Medial epicondyle", "note": "Common flexor origin; the ulnar nerve lies behind it."},
+    {"x": 41.0, "y": 94.0, "label": "Trochlea", "note": "Pulley-shaped surface for the trochlear notch of the ulna."},
+    {"x": 54.0, "y": 94.0, "label": "Capitulum", "note": "Rounded lateral surface for the head of the radius."}
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Radius and ulna",
+   "body": "**Radius (lateral):** small above, broad below. A disc-shaped **head** articulates with the capitulum and the radial notch of the ulna and is held by the annular ligament. The **radial tuberosity** receives biceps; **pronator teres** inserts on the middle of the lateral surface; the **styloid process** (brachioradialis at its base) is lateral, the **dorsal (Lister's) tubercle** is posterior, and the lower end articulates with the **scaphoid and lunate**.\n\n**Ulna (medial):** large above, small below. The **olecranon** (triceps) and **coronoid process** (brachialis) enclose the **trochlear notch**, which faces forwards; the **radial notch** is lateral. The **head of the ulna is its lower end**, with a styloid process.\n\nBoth have sharp **interosseous borders** facing each other.\n\n**Ossification:** each has three centres; nutrient canals run **towards the elbow**, and the **lower ends fuse last** (about 20 years), so they are the growing ends."
+  },
+  {
+   "kind": "text",
+   "title": "Carpal bones and hand",
+   "body": "Eight carpal bones lie in two rows (lateral to medial):\n\n- **Proximal:** scaphoid, lunate, triquetral, pisiform\n- **Distal:** trapezium, trapezoid, capitate, hamate\n\nOnly the **scaphoid and lunate** articulate with the radius. The **pisiform** is a sesamoid bone in the tendon of flexor carpi ulnaris. The **capitate** is the central bone, in line with the third metacarpal. The front of the carpus is hollow and, roofed by the flexor retinaculum, forms the **carpal tunnel** for the median nerve and long flexor tendons.\n\n**Ossification:** all carpal centres appear **after birth**: **capitate first** (early months), then hamate, triquetral, lunate, then scaphoid, trapezium and trapezoid; **pisiform last** (around 12 years).\n\nThere are **5 metacarpals** (each with base, shaft, head) and **14 phalanges** (two in the thumb, three in each finger)."
+  },
+  {
+   "kind": "image",
+   "file": "img/hand-bones-gray.png",
+   "caption": "Bones of the left hand, palmar (volar) surface; the thumb is on the right of the picture (Gray's Anatomy, fig. 219).",
+   "credit": "Henry Vandyke Carter / Gray's Anatomy 1918 · Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gray219.png",
+   "annotations": [
+    {"x": 56.0, "y": 5.5, "label": "Scaphoid", "note": "Labelled 'Navicular' in this old plate; the most commonly fractured carpal bone."},
+    {"x": 44.0, "y": 4.0, "label": "Lunate", "note": "Articulates with the radius alongside the scaphoid."},
+    {"x": 33.0, "y": 15.0, "label": "Pisiform", "note": "Sesamoid bone in flexor carpi ulnaris; the last carpal to ossify."},
+    {"x": 41.0, "y": 14.0, "label": "Hamate", "note": "Most medial bone of the distal row; carries the fourth and fifth metacarpals."},
+    {"x": 49.0, "y": 15.5, "label": "Capitate", "note": "Central carpal bone and the first to ossify."},
+    {"x": 63.0, "y": 14.0, "label": "Trapezium", "note": "Carries the first metacarpal, giving the thumb its independent movement."},
+    {"x": 75.0, "y": 29.0, "label": "First metacarpal", "note": "Its base is the site of Bennett's fracture."}
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Clinical correlation",
+   "body": "Fracture sites and the structure at risk:\n\n- **Clavicle:** breaks at the **junction of its two curves** (medial two-thirds and lateral third), usually after a fall on the shoulder or outstretched hand; sternocleidomastoid pulls the medial fragment upwards.\n- **Surgical neck of humerus:** **axillary nerve**.\n- **Shaft of humerus (radial groove):** **radial nerve**.\n- **Supracondylar fracture** (children): **median nerve, especially its anterior interosseous branch**, and the **brachial artery**; ischaemia may end in **Volkmann's contracture**.\n- **Medial epicondyle:** **ulnar nerve**.\n- **Colles' fracture:** distal radius with dorsal displacement, the **dinner-fork deformity**; median nerve may suffer.\n- **Monteggia:** proximal ulna fracture with dislocated radial head. **Galeazzi:** distal radius fracture with dislocated distal radio-ulnar joint.\n- **Scaphoid waist:** tenderness in the anatomical snuffbox; **avascular necrosis of the proximal fragment**."
+  },
+  {
+   "kind": "text",
+   "title": "High-yield points",
+   "body": "- Clavicle: **first bone to start ossifying**, lies horizontally, commonest fracture at the junction of medial two-thirds and lateral third.\n- Scapula: glenoid faces laterally, spine is posterior; supraglenoid tubercle = long head of biceps, infraglenoid tubercle = long head of triceps.\n- Bicipital groove: pectoralis major on the lateral lip, latissimus dorsi in the floor, teres major on the medial lip.\n- Humerus nerve relations: **surgical neck – axillary; radial groove – radial; medial epicondyle – ulnar; supracondylar – median (anterior interosseous) with brachial artery**.\n- Head of radius is its upper end; head of ulna is its lower end.\n- Radius articulates with scaphoid and lunate; the ulna is separated from the carpus by an articular disc.\n- Carpal ossification: **capitate first, pisiform last**; none is ossified at birth.\n- Scaphoid blood supply enters distally, so the **proximal fragment** undergoes avascular necrosis."
+  },
+  {
+   "kind": "qa",
+   "type": "mcq",
+   "q": "A 30-year-old man has a transverse fracture through the middle of the shaft of the humerus and cannot extend his wrist. Which nerve is most likely injured?",
+   "options": ["Axillary nerve", "Radial nerve", "Ulnar nerve", "Musculocutaneous nerve"],
+   "answer": 1,
+   "explain": "The radial nerve lies in the radial (spiral) groove on the back of the humeral shaft, so mid-shaft fractures endanger it and produce wrist drop."
+  },
+  {
+   "kind": "qa",
+   "type": "mcq",
+   "q": "Which carpal bone is the last to begin ossifying?",
+   "options": ["Capitate", "Scaphoid", "Lunate", "Pisiform"],
+   "answer": 3,
+   "explain": "Carpal centres appear after birth, starting with the capitate; the pisiform, a sesamoid bone in flexor carpi ulnaris, appears last at about 12 years."
+  },
+  {
+   "kind": "qa",
+   "type": "mcq",
+   "q": "A clavicle is being examined for side determination. Which statement is correct?",
+   "options": ["The lateral end is thick and quadrangular", "The medial two-thirds of the shaft are convex forwards", "The conoid tubercle lies on the superior surface", "The subclavian groove lies on the anterior border"],
+   "answer": 1,
+   "explain": "The medial two-thirds are convex forwards and the lateral third concave forwards; the lateral end is flat, and the conoid tubercle and subclavian groove are on the inferior surface."
+  },
+  {
+   "kind": "qa",
+   "type": "mcq",
+   "q": "A child with a displaced supracondylar fracture of the humerus cannot flex the tip of the thumb and index finger, and the radial pulse is weak. Which pair of structures is most likely affected?",
+   "options": ["Radial nerve and profunda brachii artery", "Ulnar nerve and ulnar artery", "Anterior interosseous nerve and brachial artery", "Axillary nerve and posterior circumflex humeral artery"],
+   "answer": 2,
+   "explain": "The median nerve, particularly its anterior interosseous branch, and the brachial artery lie in front of the lower humerus and are the structures most often injured in supracondylar fractures."
+  },
+  {
+   "kind": "qa",
+   "type": "short",
+   "q": "Why does a fracture through the waist of the scaphoid often lead to avascular necrosis of the proximal fragment?",
+   "a": "The scaphoid receives its blood from branches of the radial artery that enter its distal part and run proximally. A fracture across the waist cuts off this retrograde flow, so the proximal fragment loses its supply and may die or fail to unite."
+  },
+  {
+   "kind": "qa",
+   "type": "short",
+   "q": "Name the muscles inserted into the lips and floor of the intertubercular (bicipital) groove of the humerus.",
+   "a": "Pectoralis major is inserted into the lateral lip, latissimus dorsi into the floor and teres major into the medial lip. The groove itself lodges the tendon of the long head of biceps."
+  }
+ ]
+}

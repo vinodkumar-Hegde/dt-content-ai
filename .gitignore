@@ -1,0 +1,46 @@
+.venv/
+__pycache__/
+memory/
+*.pyc
+.env.lan
+.lan/
+*.key
+
+# AI development artifacts
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+**/CLAUDE.md
+**/.claude/
+**/[Bb][Ll][Uu][Ee][Pp][Rr][Ii][Nn][Tt]*.md
+**/*[Bb][Ll][Uu][Ee][Pp][Rr][Ii][Nn][Tt]*.md
+**/*[Pp][Rr][Oo][Mm][Pp][Tt]*.md
+**/*[Ii][Mm][Pp][Ll][Ee][Mm][Ee][Nn][Tt][Aa][Tt][Ii][Oo][Nn]*[Pp][Ll][Aa][Nn]*.md
+plans/
+.clinerules/
+.cursor/
+AGENTS.md
+
+# Dependencies and build artifacts
+node_modules/
+.next/
+dist/
+build/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+.cache/
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.sqlite3
+*.db
+

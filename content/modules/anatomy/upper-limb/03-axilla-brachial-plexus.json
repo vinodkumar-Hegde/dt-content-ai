@@ -1,0 +1,139 @@
+{
+  "name": "Axilla and brachial plexus",
+  "sources": [
+    {"title": "Axilla – Wikipedia", "url": "https://en.wikipedia.org/wiki/Axilla", "licence": "CC BY-SA 4.0"},
+    {"title": "Axillary artery – Wikipedia", "url": "https://en.wikipedia.org/wiki/Axillary_artery", "licence": "CC BY-SA 4.0"},
+    {"title": "Axillary lymph nodes – Wikipedia", "url": "https://en.wikipedia.org/wiki/Axillary_lymph_nodes", "licence": "CC BY-SA 4.0"},
+    {"title": "Brachial plexus – Wikipedia", "url": "https://en.wikipedia.org/wiki/Brachial_plexus", "licence": "CC BY-SA 4.0"},
+    {"title": "Erb's palsy – Wikipedia", "url": "https://en.wikipedia.org/wiki/Erb%27s_palsy", "licence": "CC BY-SA 4.0"},
+    {"title": "Klumpke paralysis – Wikipedia", "url": "https://en.wikipedia.org/wiki/Klumpke_paralysis", "licence": "CC BY-SA 4.0"}
+  ],
+  "blocks": [
+    {
+      "kind": "text",
+      "title": "In simple words",
+      "body": "The axilla (armpit) is a pyramid-shaped gap between the upper arm and the side of the chest. It is the gateway through which the main artery, vein, nerves and lymph vessels pass between the neck and the upper limb. The nerves travel as a network called the brachial plexus, and knowing its plan lets you predict what is lost when any part of it is injured."
+    },
+    {
+      "kind": "text",
+      "title": "Boundaries and contents of the axilla",
+      "body": "The axilla is a pyramidal space with an apex, a base and four walls.\n\n- **Apex** (cervico-axillary canal): bounded by the **clavicle** in front, the **upper border of the scapula** behind and the **outer border of the first rib** medially.\n- **Base**: skin and fascia of the armpit.\n- **Anterior wall**: pectoralis major, pectoralis minor and subclavius.\n- **Posterior wall**: subscapularis above, teres major and latissimus dorsi below.\n- **Medial wall**: upper ribs covered by **serratus anterior**.\n- **Lateral wall**: humerus with coracobrachialis and biceps.\n\n**Contents**: axillary artery and its branches, axillary vein and its tributaries, the infraclavicular part of the brachial plexus, the long thoracic and intercostobrachial nerves, axillary lymph nodes, and fat."
+    },
+    {
+      "kind": "text",
+      "title": "Axillary artery",
+      "body": "The axillary artery is the continuation of the subclavian artery. It begins at the **outer border of the first rib** and ends at the **lower border of teres major**, where it becomes the brachial artery. The axillary vein lies on its medial side.\n\n**Pectoralis minor** crosses in front of the artery and divides it into three parts. The number of branches matches the number of the part:\n\n- **First part** (above the muscle) – 1 branch: superior thoracic artery.\n- **Second part** (behind the muscle) – 2 branches: thoraco-acromial and lateral thoracic arteries.\n- **Third part** (below the muscle) – 3 branches: subscapular, anterior circumflex humeral and posterior circumflex humeral arteries.\n\nThe cords of the brachial plexus are named by their position around the second part."
+    },
+    {
+      "kind": "image",
+      "file": "img/axillary-artery.png",
+      "caption": "Right axillary artery and its branches seen from the front, with the pectoral muscles cut away.",
+      "credit": "Henry Vandyke Carter, Gray's Anatomy (1918), plate 523 · Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gray523.png",
+      "annotations": [
+        {"x": 56.4, "y": 34.2, "label": "Axillary artery", "note": "Runs from the outer border of the first rib to the lower border of teres major."},
+        {"x": 19.0, "y": 67.8, "label": "Brachial artery", "note": "The name the axillary artery takes once it passes the lower border of teres major."},
+        {"x": 68.8, "y": 24.8, "label": "Subclavius", "note": "Forms part of the anterior wall of the axilla, just below the clavicle."},
+        {"x": 33.7, "y": 28.3, "label": "Deltoid", "note": "Covers the shoulder laterally; it receives blood from the thoraco-acromial and circumflex humeral arteries."},
+        {"x": 33.7, "y": 49.2, "label": "Coracobrachialis", "note": "Lies in the lateral wall of the axilla alongside the vessels."},
+        {"x": 57.5, "y": 72.0, "label": "Serratus anterior", "note": "Covers the ribs to form the medial wall of the axilla."}
+      ]
+    },
+    {
+      "kind": "text",
+      "title": "Axillary lymph nodes",
+      "body": "The axillary nodes are arranged in groups named by their position:\n\n- **Anterior (pectoral)** – along the lower border of pectoralis minor; receive lymph from the lateral part of the **breast** and the anterolateral trunk wall above the umbilicus.\n- **Posterior (subscapular)** – in front of subscapularis; drain the back down to the iliac crest.\n- **Lateral** – along the axillary vein; receive most of the lymph of the upper limb.\n- **Central** – in the axillary fat; receive lymph from the three groups above.\n- **Apical** – at the apex, near the first rib; receive lymph from all the other groups.\n\nThe apical nodes drain into the subclavian lymph trunk. About **75 %** of breast lymph reaches the axillary nodes, so they are examined in every case of breast cancer."
+    },
+    {
+      "kind": "image",
+      "file": "img/axillary-lymph-nodes.png",
+      "caption": "Lymph vessels of the breast draining to the groups of axillary lymph nodes.",
+      "credit": "Henry Vandyke Carter, Gray's Anatomy (1918), plate 607 · Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gray607.png",
+      "annotations": [
+        {"x": 33.9, "y": 35.0, "label": "Lateral group", "note": "Lies along the axillary vein and receives most of the lymph from the upper limb."},
+        {"x": 55.6, "y": 33.5, "label": "Apical (subclavicular) group", "note": "The final station; all other axillary groups drain into it."},
+        {"x": 41.4, "y": 40.7, "label": "Central group", "note": "Lies in the axillary fat and collects from the anterior, posterior and lateral groups."},
+        {"x": 38.6, "y": 44.6, "label": "Posterior (subscapular) group", "note": "Lies on the posterior wall and drains the back."},
+        {"x": 45.8, "y": 51.4, "label": "Anterior (pectoral) group", "note": "First nodes to receive lymph from the lateral part of the breast."},
+        {"x": 66.2, "y": 70.0, "label": "Nipple and subareolar plexus", "note": "Lymph from the breast collects here before passing mainly to the axilla."}
+      ]
+    },
+    {
+      "kind": "text",
+      "title": "Brachial plexus: plan and branches",
+      "body": "The plexus is formed by the **ventral rami of C5, C6, C7, C8 and T1**. Its stages are roots → trunks → divisions → cords → branches.\n\n- **Trunks**: upper (C5, C6), middle (C7), lower (C8, T1).\n- **Divisions**: each trunk gives an anterior and a posterior division.\n- **Cords**: **lateral** (anterior divisions of upper and middle trunks), **medial** (anterior division of lower trunk), **posterior** (all three posterior divisions).\n\n**Branches**\n\n- Roots: dorsal scapular nerve, **long thoracic nerve** (C5, C6, C7).\n- Upper trunk: suprascapular nerve, nerve to subclavius.\n- Lateral cord: lateral pectoral, **musculocutaneous**, lateral root of median.\n- Medial cord: medial pectoral, medial cutaneous nerves of arm and forearm, **ulnar**, medial root of median.\n- Posterior cord: upper subscapular, thoracodorsal, lower subscapular, **axillary**, **radial**."
+    },
+    {
+      "kind": "image",
+      "file": "img/brachial-plexus.png",
+      "caption": "Schematic of the brachial plexus: roots on the right, terminal nerves on the left, each root shown in its own colour.",
+      "credit": "Selket, derivative work by Marshall Strother (mcstrother) · CC BY-SA 3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Brachial_plexus_color.svg",
+      "annotations": [
+        {"x": 89.3, "y": 21.3, "label": "C5 root", "note": "The first of the five ventral rami (C5 to T1) that form the plexus."},
+        {"x": 72.9, "y": 21.8, "label": "Upper trunk (C5, C6)", "note": "The part torn in Erb's palsy; it gives off the suprascapular nerve."},
+        {"x": 77.1, "y": 46.2, "label": "Middle trunk (C7)", "note": "C7 continues alone as the middle trunk."},
+        {"x": 72.9, "y": 70.3, "label": "Lower trunk (C8, T1)", "note": "The part injured in Klumpke's palsy."},
+        {"x": 41.7, "y": 22.3, "label": "Lateral cord", "note": "Gives the musculocutaneous nerve and the lateral root of the median nerve."},
+        {"x": 44.8, "y": 46.2, "label": "Posterior cord", "note": "Formed by all three posterior divisions; ends as the axillary and radial nerves."},
+        {"x": 58.3, "y": 70.3, "label": "Medial cord", "note": "Continues as the ulnar nerve and gives the medial root of the median nerve."},
+        {"x": 18.8, "y": 45.7, "label": "Median nerve", "note": "Formed where a root from the lateral cord meets a root from the medial cord."}
+      ]
+    },
+    {
+      "kind": "text",
+      "title": "Clinical correlation",
+      "body": "**Erb's palsy (upper trunk, C5–C6)**\n\n- Cause: forceful widening of the angle between head and shoulder, as in a difficult delivery (shoulder dystocia) or a fall on the shoulder.\n- Deltoid, biceps and brachialis are paralysed.\n- Limb position: arm hangs by the side and is **medially rotated**, forearm **extended and pronated** – the **waiter's tip** position.\n- Abduction of the arm, flexion of the elbow and supination are lost.\n\n**Klumpke's palsy (lower trunk, C8–T1)**\n\n- Cause: sudden upward pull on an abducted arm, as in breech delivery or catching a branch while falling.\n- **Intrinsic muscles of the hand** are paralysed, giving a **claw hand**.\n- Sensory loss lies in the C8–T1 dermatomes.\n- **Horner's syndrome** (ptosis and miosis) may accompany it when T1 is involved."
+    },
+    {
+      "kind": "text",
+      "title": "High-yield points",
+      "body": "- Axillary artery: **outer border of first rib** to **lower border of teres major**; divided into three parts by **pectoralis minor**.\n- Branches by part: **1, 2, 3** – superior thoracic; thoraco-acromial and lateral thoracic; subscapular and the two circumflex humeral arteries.\n- Cords of the brachial plexus are named by their relation to the **second part** of the axillary artery.\n- Brachial plexus root value: **C5–T1**; the posterior cord gives the **axillary and radial** nerves.\n- **Long thoracic nerve** (C5, C6, C7) arises from the roots and supplies serratus anterior.\n- **Apical** nodes receive lymph from all other axillary groups; about 75 % of breast lymph drains to the axilla.\n- Erb's palsy = upper trunk = **waiter's tip**; Klumpke's palsy = lower trunk = **claw hand** ± Horner's syndrome."
+    },
+    {
+      "kind": "qa",
+      "type": "mcq",
+      "q": "Which artery is a branch of the second part of the axillary artery?",
+      "options": ["Superior thoracic artery", "Subscapular artery", "Lateral thoracic artery", "Posterior circumflex humeral artery"],
+      "answer": 2,
+      "explain": "The second part, behind pectoralis minor, gives the thoraco-acromial and lateral thoracic arteries. Superior thoracic comes from the first part and the other two from the third part."
+    },
+    {
+      "kind": "qa",
+      "type": "mcq",
+      "q": "The posterior cord of the brachial plexus is formed by the:",
+      "options": ["Posterior divisions of all three trunks", "Anterior divisions of the upper and middle trunks", "Anterior division of the lower trunk", "Posterior divisions of the upper and middle trunks only"],
+      "answer": 0,
+      "explain": "All three posterior divisions unite to form the posterior cord, which ends as the axillary and radial nerves."
+    },
+    {
+      "kind": "qa",
+      "type": "mcq",
+      "q": "A newborn delivered after shoulder dystocia holds the arm by the side, medially rotated, with the forearm extended and pronated. The lesion is most likely in the:",
+      "options": ["Lower trunk (C8, T1)", "Upper trunk (C5, C6)", "Medial cord", "Posterior cord"],
+      "answer": 1,
+      "explain": "This waiter's tip posture is Erb's palsy, caused by injury to the upper trunk of the brachial plexus."
+    },
+    {
+      "kind": "qa",
+      "type": "mcq",
+      "q": "Which group of axillary lymph nodes receives the lymph from all the other axillary groups?",
+      "options": ["Anterior (pectoral)", "Lateral", "Central", "Apical"],
+      "answer": 3,
+      "explain": "The apical nodes at the apex of the axilla are the final station and drain into the subclavian lymph trunk. The central group receives only from the anterior, posterior and lateral groups."
+    },
+    {
+      "kind": "qa",
+      "type": "short",
+      "q": "Name the three parts of the axillary artery and list the branches of each.",
+      "a": "The artery is divided by pectoralis minor into a first part above it (superior thoracic artery), a second part behind it (thoraco-acromial and lateral thoracic arteries) and a third part below it (subscapular, anterior circumflex humeral and posterior circumflex humeral arteries)."
+    },
+    {
+      "kind": "qa",
+      "type": "short",
+      "q": "What is Klumpke's palsy? State the roots involved and the main deformity.",
+      "a": "It is an injury of the lower trunk of the brachial plexus (C8 and T1), usually from a sudden upward pull on an abducted arm. The intrinsic muscles of the hand are paralysed, producing a claw hand, and Horner's syndrome may be present if T1 is involved."
+    }
+  ]
+}

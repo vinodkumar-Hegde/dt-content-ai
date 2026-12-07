@@ -1,0 +1,59 @@
+
+=== Training
+$ /Users/vinod/.venv-vllm-metal/bin/python -m mlx_lm lora --model mlx-community/Llama-3.2-3B-Instruct-4bit --train --data /Users/vinod/Desktop/VI/brain/finetune/datasets/tutor-set-1 --iters 300 --batch-size 2 --num-layers 8 --learning-rate 2e-05 --adapter-path /Users/vinod/Desktop/VI/brain/finetune/runs/2/adapter --save-every 75 --steps-per-eval 50 --val-batches 8 --max-seq-length 1024 --mask-prompt --grad-checkpoint
+Loading pretrained model
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Fetching 6 files: 100%|██████████| 6/6 [00:00<00:00, 2794.65it/s]
+Loading datasets
+Training
+╭─ mlx_lm.lora ────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│    model           mlx-community/Llama-3.2-3B-Instruct-4bit                                                          │
+│    type            lora · 8 layers · rank 8                                                                          │
+│    dataset         /Users/vinod/Desktop/VI/brain/finetune/datasets/tutor-set-1                                       │
+│    optimizer       adam · lr 2.0e-05                                                                                 │
+│    batch · iters   2 · 300                                                                                           │
+│    max seq         1,024                                                                                             │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+Trainable parameters: 0.108% (3.473M/3212.750M)
+  iter   train_loss     tok/s     tokens
+     1    val 2.758    9.71s
+    10    2.317 ▼      114      2.5k
+    20    1.912 ▼      101      4.9k
+    30    2.040 ▲       75      6.7k
+    40    2.095 ▲      110      8.9k
+    50    val 1.954    9.98s
+    50    2.206 ▲      109     11.2k
+    60    2.250 ▲      115     13.9k
+    70    1.988 ▼       97     15.9k
+  save  0000075_adapters.safetensors
+    80    2.241 ▲      118     18.4k
+    90    2.007 ▼      114     20.8k
+   100    val 1.914    8.90s
+   100    2.237 ▲      115     23.2k
+   110    1.906 ▼      103     25.3k
+   120    2.016 ▲      109     27.5k
+   130    2.457 ▲      111     30.0k
+   140    2.062 ▼      103     32.0k
+   150    val 2.046    9.65s
+   150    1.898 ▼      114     34.3k
+  save  0000150_adapters.safetensors
+   160    2.377 ▲      113     36.5k
+   170    1.922 ▼       89     38.2k
+   180    2.138 ▲      108     40.5k
+   190    1.991 ▼      117     43.1k
+   200    val 2.153    9.47s
+   200    1.832 ▼       99     45.0k
+   210    2.182 ▲      105     47.1k
+   220    2.207 ▲      102     49.2k
+  save  0000225_adapters.safetensors
+   230    1.922 ▼      104     51.3k
+   240    2.090 ▲      106     53.3k
+   250    val 2.264    9.57s
+   250    2.172 ▲      105     55.5k
+   260    2.226 ▲      111     57.9k
+   270    2.071 ▼      110     60.2k
+   280    2.044 ▼      104     62.3k
+   290    2.090 ▲      101     64.4k
+   300    val 1.951    9.53s
+   300    2.042 ▼       99     66.4k
+  save  0000300_adapters.safetensors
+train ██████████████████████████████ 100% ·   300/300

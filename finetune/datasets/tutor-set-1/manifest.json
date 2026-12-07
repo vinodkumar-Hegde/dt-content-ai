@@ -1,0 +1,26 @@
+{
+ "name": "tutor-set-1",
+ "created": 1796059050.869854,
+ "train": 2845,
+ "valid": 149,
+ "from_course": 11,
+ "from_bank": 2983,
+ "tokens_est": 594174,
+ "rule": "Real NEET PG exam questions are never used for training; they are the test set.",
+ "notes": [],
+ "path": "/Users/vinod/Desktop/VI/brain/finetune/datasets/tutor-set-1",
+ "samples": [
+  {
+   "user": "Initial screening test for the auditory function in neonates\nA. Auditory Brainstem Response (ABR)\nB. Otoacoustic Emissions (OAE)\nC. Free Field Audiometry\nD. Visual reinforcement audiometry",
+   "assistant": "Answer: B. Otoacoustic Emissions (OAE)\nAns. b. Otoacoustic Emissions The screening investigation of high-risk neonates in ICU for suspected hearing loss is otoacoustic emissions. Uses of OAE Screening test of hearing in neonatesQ Help to differentiate between cochlear and retrocochlear lesionsQ Used"
+  },
+  {
+   "user": "Adrenaline acts on which enzyme in glycogenolysis\nA. Glucokinase\nB. Hexokinase\nC. Phosphorylase\nD. Glucose diphosphatase",
+   "assistant": "Answer: C. Phosphorylase\nEpinephrine (adrenaline) stimulates glycogenolysis by activating glycogen phosphorylase."
+  },
+  {
+   "user": "Drugs indicated in drug induced vomiting are all except: March 2012\nA. Metoclopramide\nB. Hyoscine\nC. Ondansteron\nD. Chlorpromazine",
+   "assistant": "Answer: B. Hyoscine\nAns: B i.e. Hyoscine Anti-emetic drugs Metoclopramide is an effective and popular drug for many types of vomiting - postoperative, drug induced, disease associated (migraine), radiation sickness, etc. Hyoscine is the most effective antiemetic drug for motion sickness and is not e"
+  }
+ ]
+}

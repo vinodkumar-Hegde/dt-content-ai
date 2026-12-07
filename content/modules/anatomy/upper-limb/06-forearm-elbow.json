@@ -1,0 +1,152 @@
+{
+ "name": "Forearm and elbow",
+ "sources": [
+  {"title": "Anterior compartment of the forearm – Wikipedia", "url": "https://en.wikipedia.org/wiki/Anterior_compartment_of_the_forearm", "licence": "CC BY-SA 4.0"},
+  {"title": "Posterior compartment of the forearm – Wikipedia", "url": "https://en.wikipedia.org/wiki/Posterior_compartment_of_the_forearm", "licence": "CC BY-SA 4.0"},
+  {"title": "Anatomical snuffbox – Wikipedia", "url": "https://en.wikipedia.org/wiki/Anatomical_snuffbox", "licence": "CC BY-SA 4.0"},
+  {"title": "Radial artery – Wikipedia", "url": "https://en.wikipedia.org/wiki/Radial_artery", "licence": "CC BY-SA 4.0"},
+  {"title": "Ulnar artery – Wikipedia", "url": "https://en.wikipedia.org/wiki/Ulnar_artery", "licence": "CC BY-SA 4.0"},
+  {"title": "Median nerve – Wikipedia", "url": "https://en.wikipedia.org/wiki/Median_nerve", "licence": "CC BY-SA 4.0"},
+  {"title": "Anterior interosseous nerve – Wikipedia", "url": "https://en.wikipedia.org/wiki/Anterior_interosseous_nerve", "licence": "CC BY-SA 4.0"},
+  {"title": "Ulnar nerve – Wikipedia", "url": "https://en.wikipedia.org/wiki/Ulnar_nerve", "licence": "CC BY-SA 4.0"},
+  {"title": "Radial nerve – Wikipedia", "url": "https://en.wikipedia.org/wiki/Radial_nerve", "licence": "CC BY-SA 4.0"},
+  {"title": "Posterior interosseous nerve – Wikipedia", "url": "https://en.wikipedia.org/wiki/Posterior_interosseous_nerve", "licence": "CC BY-SA 4.0"},
+  {"title": "Elbow – Wikipedia", "url": "https://en.wikipedia.org/wiki/Elbow", "licence": "CC BY-SA 4.0"},
+  {"title": "Proximal radioulnar articulation – Wikipedia", "url": "https://en.wikipedia.org/wiki/Proximal_radioulnar_articulation", "licence": "CC BY-SA 4.0"},
+  {"title": "Pronator teres muscle – Wikipedia", "url": "https://en.wikipedia.org/wiki/Pronator_teres_muscle", "licence": "CC BY-SA 4.0"},
+  {"title": "Supinator muscle – Wikipedia", "url": "https://en.wikipedia.org/wiki/Supinator_muscle", "licence": "CC BY-SA 4.0"},
+  {"title": "Tennis elbow – Wikipedia", "url": "https://en.wikipedia.org/wiki/Tennis_elbow", "licence": "CC BY-SA 4.0"},
+  {"title": "Pulled elbow – Wikipedia", "url": "https://en.wikipedia.org/wiki/Pulled_elbow", "licence": "CC BY-SA 4.0"},
+  {"title": "Volkmann's contracture – Wikipedia", "url": "https://en.wikipedia.org/wiki/Volkmann%27s_contracture", "licence": "CC BY-SA 4.0"}
+ ],
+ "blocks": [
+  {
+   "kind": "text",
+   "title": "In simple words",
+   "body": "The forearm runs from the elbow to the wrist and has two bones, the radius and the ulna. Muscles on its front bend the wrist and fingers and turn the palm down; muscles on its back straighten the wrist and fingers. The elbow is a hinge for bending, while the joints between the radius and ulna let the palm turn up and down."
+  },
+  {
+   "kind": "text",
+   "title": "Flexor (anterior) compartment",
+   "body": "Eight muscles in three layers. The superficial group arises from the **medial epicondyle** by the common flexor origin.\n\n- **Superficial (4)** – pronator teres, flexor carpi radialis, palmaris longus, **flexor carpi ulnaris**.\n- **Intermediate (1)** – flexor digitorum superficialis.\n- **Deep (3)** – flexor digitorum profundus, flexor pollicis longus, pronator quadratus.\n\n**Nerve supply rule:** everything is supplied by the **median nerve** except **one and a half muscles** – flexor carpi ulnaris and the medial half of flexor digitorum profundus – which are supplied by the **ulnar nerve**.\n\nThe deep muscles receive the median supply through the **anterior interosseous nerve**: flexor pollicis longus, the lateral half of flexor digitorum profundus, and pronator quadratus."
+  },
+  {
+   "kind": "text",
+   "title": "Arteries and nerves of the front of the forearm",
+   "body": "- **Radial artery** – the smaller terminal branch of the brachial artery. It runs down the lateral side; at the wrist it lies on the radius, lateral to the flexor carpi radialis tendon (**radial pulse**). It then winds through the anatomical snuffbox to form the **deep palmar arch**.\n- **Ulnar artery** – the larger branch. It gives the **common interosseous artery** (anterior and posterior interosseous), runs with the ulnar nerve, crosses superficial to the flexor retinaculum and forms the **superficial palmar arch**.\n- **Median nerve** – enters between the **two heads of pronator teres**, runs between flexor digitorum superficialis and profundus, and passes through the carpal tunnel.\n- **Ulnar nerve** – passes behind the medial epicondyle, enters between the **two heads of flexor carpi ulnaris**, and reaches the hand superficial to the flexor retinaculum."
+  },
+  {
+   "kind": "image",
+   "file": "img/forearm-arteries.png",
+   "caption": "Deep dissection of the front of the right forearm showing the radial and ulnar arteries, the median and ulnar nerves and the deep flexor muscles.",
+   "credit": "Henry Vandyke Carter, Gray's Anatomy (1918) · Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gray528.png",
+   "annotations": [
+    {"x": 53.5, "y": 10.5, "label": "Brachial artery", "note": "Divides in the cubital fossa into the radial and ulnar arteries."},
+    {"x": 56.7, "y": 14.0, "label": "Median nerve", "note": "Lies medial to the brachial artery at the elbow and supplies most forearm flexors."},
+    {"x": 43.5, "y": 28.0, "label": "Radial artery", "note": "Lateral terminal branch; gives the radial pulse at the wrist."},
+    {"x": 52.0, "y": 27.5, "label": "Ulnar artery", "note": "Larger medial branch; gives off the common interosseous artery near its origin."},
+    {"x": 64.8, "y": 42.0, "label": "Ulnar nerve", "note": "Runs down the medial side under flexor carpi ulnaris and is joined by the ulnar artery."},
+    {"x": 46.8, "y": 50.0, "label": "Anterior interosseous artery", "note": "Descends on the interosseous membrane with the anterior interosseous nerve."},
+    {"x": 42.0, "y": 54.0, "label": "Flexor pollicis longus", "note": "Deep flexor of the thumb, supplied by the anterior interosseous nerve."},
+    {"x": 46.0, "y": 67.5, "label": "Pronator quadratus", "note": "Deepest muscle near the wrist; it pronates the forearm."}
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Extensor (posterior) compartment and anatomical snuffbox",
+   "body": "Twelve muscles, all supplied by the **radial nerve** or its deep branch. The superficial extensors share the common extensor origin on the **lateral epicondyle**.\n\n- **Superficial** – brachioradialis, extensor carpi radialis longus and brevis, extensor digitorum, extensor digiti minimi, extensor carpi ulnaris, anconeus.\n- **Deep** – supinator, abductor pollicis longus, extensor pollicis brevis, extensor pollicis longus, extensor indicis.\n\nThe radial nerve trunk supplies brachioradialis and extensor carpi radialis longus. Its deep branch passes through **supinator** and continues as the **posterior interosseous nerve** to the remaining extensors; the superficial branch is sensory.\n\n**Anatomical snuffbox** – hollow on the lateral side of the wrist when the thumb is extended.\n\n- Lateral border: tendons of **abductor pollicis longus and extensor pollicis brevis**.\n- Medial border: tendon of **extensor pollicis longus**.\n- Floor: **scaphoid** and trapezium; the **radial artery** crosses it."
+  },
+  {
+   "kind": "image",
+   "file": "img/forearm-extensors.png",
+   "caption": "Superficial muscles of the back of the right forearm, with the thumb tendons that outline the anatomical snuffbox.",
+   "credit": "Henry Vandyke Carter, Gray's Anatomy (1918) · Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gray418.png",
+   "annotations": [
+    {"x": 65.4, "y": 16.3, "label": "Lateral epicondyle", "note": "Common extensor origin; the site of pain in tennis elbow."},
+    {"x": 41.7, "y": 17.4, "label": "Brachioradialis", "note": "Supplied by the radial nerve but acts as a flexor of the elbow."},
+    {"x": 48.0, "y": 19.0, "label": "Extensor carpi radialis longus", "note": "Supplied by the radial nerve trunk, so it is spared in posterior interosseous nerve lesions."},
+    {"x": 42.5, "y": 39.0, "label": "Extensor carpi radialis brevis", "note": "Its tendinous origin is the one most often involved in tennis elbow."},
+    {"x": 56.5, "y": 34.0, "label": "Extensor digitorum", "note": "Main extensor of the medial four fingers."},
+    {"x": 70.5, "y": 33.0, "label": "Extensor carpi ulnaris", "note": "Extends and adducts the wrist."},
+    {"x": 42.0, "y": 54.8, "label": "Abductor pollicis longus", "note": "With extensor pollicis brevis it forms the lateral border of the anatomical snuffbox."},
+    {"x": 43.1, "y": 57.7, "label": "Extensor pollicis brevis", "note": "Emerges with abductor pollicis longus and crosses to the thumb."}
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Elbow and radioulnar joints",
+   "body": "**Elbow joint** – a synovial **hinge** joint with two parts inside one capsule: trochlea of the humerus with the trochlear notch of the ulna, and capitulum with the head of the radius. The capsule is thin in front and behind and is strengthened at the sides by the **ulnar and radial collateral ligaments**. Movements: flexion (brachialis, biceps, brachioradialis) and extension (triceps, anconeus).\n\n**Proximal radioulnar joint** – a synovial **pivot** joint. The head of the radius turns inside a ring formed by the radial notch of the ulna and the **annular ligament**. It shares the elbow capsule.\n\n**Pronation and supination** – the radius rotates around the fixed ulna.\n\n- **Pronation**: pronator teres and pronator quadratus (median nerve).\n- **Supination**: biceps brachii (musculocutaneous nerve) and supinator (deep branch of radial nerve)."
+  },
+  {
+   "kind": "image",
+   "file": "img/annular-ligament.png",
+   "caption": "Upper end of the ulna seen from above with the radial head removed, showing the ring formed by the annular ligament and radial notch.",
+   "credit": "Henry Vandyke Carter, Gray's Anatomy (1918) · Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gray333.png",
+   "annotations": [
+    {"x": 22.1, "y": 45.1, "label": "Annular ligament", "note": "Holds the head of the radius against the ulna; the radial head slips out of it in pulled elbow."},
+    {"x": 51.0, "y": 46.1, "label": "Radial notch of ulna", "note": "Completes the ring in which the radial head rotates during pronation and supination."},
+    {"x": 41.9, "y": 37.7, "label": "Quadrate ligament", "note": "Thin band from the ulna to the neck of the radius below the annular ligament."},
+    {"x": 13.0, "y": 30.0, "label": "Head of radius (cut)", "note": "Sawn off and displaced to show the empty ring."},
+    {"x": 72.9, "y": 29.8, "label": "Trochlear notch", "note": "Articulates with the trochlea of the humerus to form the hinge of the elbow."},
+    {"x": 73.3, "y": 67.5, "label": "Olecranon (cut)", "note": "Receives the triceps tendon and forms the point of the elbow."}
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Clinical correlation",
+   "body": "- **Tennis elbow (lateral epicondylitis)** – overuse disorder of the common extensor origin, chiefly **extensor carpi radialis brevis**. Pain and tenderness over the lateral epicondyle, worse on gripping and wrist extension.\n- **Pulled elbow (nursemaid's elbow)** – in a young child, a sudden pull on the extended, pronated forearm lets the **annular ligament** slip off the head of the radius. The child holds the limb still and pronated.\n- **Volkmann's ischaemic contracture** – ischaemia and necrosis of the forearm flexors (mainly flexor digitorum profundus and flexor pollicis longus), classically after a supracondylar fracture or a tight plaster. Fibrosis fixes the wrist and fingers in flexion. An early warning is **pain on passive extension of the fingers**.\n- **Snuffbox tenderness** after a fall on the outstretched hand suggests a **scaphoid fracture**."
+  },
+  {
+   "kind": "text",
+   "title": "High-yield points",
+   "body": "- Forearm flexors: all **median nerve** except flexor carpi ulnaris and the medial half of flexor digitorum profundus (**ulnar nerve**).\n- Anterior interosseous nerve: flexor pollicis longus, lateral half of flexor digitorum profundus, pronator quadratus.\n- Median nerve passes between the two heads of **pronator teres**; ulnar nerve between the two heads of **flexor carpi ulnaris**; deep branch of the radial nerve through **supinator**.\n- All extensors are supplied by the **radial nerve** or its posterior interosseous branch.\n- Snuffbox: abductor pollicis longus and extensor pollicis brevis laterally, extensor pollicis longus medially; **scaphoid** in the floor, **radial artery** crossing it.\n- Ulnar artery is the larger terminal branch and gives the common interosseous artery.\n- Elbow = hinge; proximal radioulnar = pivot held by the **annular ligament**.\n- Supinators: biceps and supinator. Pronators: pronator teres and pronator quadratus."
+  },
+  {
+   "kind": "qa",
+   "type": "mcq",
+   "q": "Which of these forearm flexor muscles is supplied by the ulnar nerve?",
+   "options": ["Flexor carpi radialis", "Flexor carpi ulnaris", "Palmaris longus", "Flexor pollicis longus"],
+   "answer": 1,
+   "explain": "The ulnar nerve supplies only flexor carpi ulnaris and the medial half of flexor digitorum profundus in the forearm; the others listed are supplied by the median nerve or its anterior interosseous branch."
+  },
+  {
+   "kind": "qa",
+   "type": "mcq",
+   "q": "The medial (ulnar) border of the anatomical snuffbox is formed by the tendon of:",
+   "options": ["Abductor pollicis longus", "Extensor pollicis brevis", "Extensor carpi radialis longus", "Extensor pollicis longus"],
+   "answer": 3,
+   "explain": "Extensor pollicis longus forms the medial border; abductor pollicis longus and extensor pollicis brevis together form the lateral border."
+  },
+  {
+   "kind": "qa",
+   "type": "mcq",
+   "q": "A three-year-old child refuses to use the arm after being lifted suddenly by the hand. The forearm is held pronated. Which structure has been displaced?",
+   "options": ["Annular ligament of the radius", "Ulnar collateral ligament", "Interosseous membrane", "Bicipital aponeurosis"],
+   "answer": 0,
+   "explain": "In pulled elbow, traction on the pronated forearm makes the annular ligament slip off the head of the radius and become trapped in the joint."
+  },
+  {
+   "kind": "qa",
+   "type": "mcq",
+   "q": "The deep branch of the radial nerve reaches the back of the forearm by passing through which muscle?",
+   "options": ["Pronator teres", "Flexor carpi ulnaris", "Supinator", "Brachioradialis"],
+   "answer": 2,
+   "explain": "The deep branch runs between the two layers of supinator and emerges as the posterior interosseous nerve. Pronator teres transmits the median nerve and flexor carpi ulnaris the ulnar nerve."
+  },
+  {
+   "kind": "qa",
+   "type": "short",
+   "q": "Name the muscles that produce pronation and supination of the forearm, with their nerve supply.",
+   "a": "Pronation is produced by pronator teres and pronator quadratus, both supplied by the median nerve (the quadratus through its anterior interosseous branch). Supination is produced by biceps brachii (musculocutaneous nerve) and supinator (deep branch of the radial nerve)."
+  },
+  {
+   "kind": "qa",
+   "type": "short",
+   "q": "What is Volkmann's ischaemic contracture?",
+   "a": "It is a permanent flexion deformity of the wrist and fingers caused by ischaemic necrosis and fibrosis of the forearm flexor muscles, typically after a supracondylar fracture of the humerus or a tight plaster. Pain on passive extension of the fingers is an early warning sign."
+  }
+ ]
+}

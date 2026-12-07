@@ -1,0 +1,147 @@
+{
+ "id": "brachial-plexus",
+ "title": "Brachial plexus: roots, trunks, divisions, cords, branches",
+ "keywords": [
+  "brachial plexus",
+  "erb palsy",
+  "erb's palsy",
+  "klumpke",
+  "plexus of the upper limb",
+  "nerves of the upper limb",
+  "axillary nerve",
+  "radial nerve",
+  "median nerve",
+  "ulnar nerve"
+ ],
+ "viewBox": [
+  0,
+  10,
+  700,
+  320
+ ],
+ "parts": [
+  {
+   "name": "Root C5",
+   "d": "M10.0 40.0 L80.0 40.0",
+   "ax": 10,
+   "ay": 38,
+   "note": ""
+  },
+  {
+   "name": "Root C6",
+   "d": "M10.0 100.0 L80.0 100.0",
+   "ax": 10,
+   "ay": 98,
+   "note": ""
+  },
+  {
+   "name": "Root C7",
+   "d": "M10.0 160.0 L80.0 160.0",
+   "ax": 10,
+   "ay": 158,
+   "note": ""
+  },
+  {
+   "name": "Root C8",
+   "d": "M10.0 220.0 L80.0 220.0",
+   "ax": 10,
+   "ay": 218,
+   "note": ""
+  },
+  {
+   "name": "Root T1",
+   "d": "M10.0 280.0 L80.0 280.0",
+   "ax": 10,
+   "ay": 278,
+   "note": ""
+  },
+  {
+   "name": "Upper trunk (C5, C6)",
+   "d": "M80.0 40.0 L150.0 70.0 L190.0 70.0 M80.0 100.0 L150.0 70.0",
+   "ax": 150,
+   "ay": 62,
+   "note": "Erb's point"
+  },
+  {
+   "name": "Middle trunk (C7)",
+   "d": "M80.0 160.0 L190.0 160.0",
+   "ax": 150,
+   "ay": 152,
+   "note": ""
+  },
+  {
+   "name": "Lower trunk (C8, T1)",
+   "d": "M80.0 220.0 L150.0 250.0 L190.0 250.0 M80.0 280.0 L150.0 250.0",
+   "ax": 150,
+   "ay": 262,
+   "note": ""
+  },
+  {
+   "name": "Divisions (3 anterior, 3 posterior)",
+   "d": "M190.0 70.0 L280.0 40.0 L330.0 40.0 M190.0 70.0 L280.0 100.0 L330.0 100.0 M190.0 160.0 L280.0 130.0 L330.0 130.0 M190.0 160.0 L280.0 190.0 L330.0 190.0 M190.0 250.0 L280.0 220.0 L330.0 220.0 M190.0 250.0 L280.0 280.0 L330.0 280.0",
+   "ax": 260,
+   "ay": 120,
+   "note": "behind the clavicle"
+  },
+  {
+   "name": "Lateral cord",
+   "d": "M330.0 40.0 L410.0 60.0 L470.0 60.0 M330.0 100.0 L410.0 60.0 M330.0 130.0 L410.0 60.0",
+   "ax": 400,
+   "ay": 54,
+   "note": "anterior divisions of upper and middle trunks"
+  },
+  {
+   "name": "Posterior cord",
+   "d": "M330.0 190.0 L430.0 170.0 L470.0 170.0 M330.0 100.0 L430.0 170.0 M330.0 220.0 L430.0 170.0",
+   "ax": 400,
+   "ay": 184,
+   "note": "all three posterior divisions"
+  },
+  {
+   "name": "Medial cord",
+   "d": "M330.0 280.0 L410.0 280.0 L470.0 280.0",
+   "ax": 400,
+   "ay": 296,
+   "note": "anterior division of the lower trunk"
+  },
+  {
+   "name": "Musculocutaneous nerve",
+   "d": "M470.0 60.0 L560.0 60.0 L640.0 60.0",
+   "ax": 636,
+   "ay": 58,
+   "note": "C5-C7, to biceps, brachialis, coracobrachialis"
+  },
+  {
+   "name": "Axillary nerve",
+   "d": "M470.0 170.0 L560.0 135.0 L640.0 135.0",
+   "ax": 636,
+   "ay": 133,
+   "note": "C5-C6, deltoid and teres minor"
+  },
+  {
+   "name": "Radial nerve",
+   "d": "M470.0 170.0 L560.0 190.0 L640.0 190.0",
+   "ax": 636,
+   "ay": 188,
+   "note": "C5-T1, triceps and all extensors"
+  },
+  {
+   "name": "Median nerve",
+   "d": "M470.0 280.0 L560.0 245.0 L640.0 245.0",
+   "ax": 636,
+   "ay": 243,
+   "note": "C6-T1, forearm flexors and LOAF muscles"
+  },
+  {
+   "name": "Ulnar nerve",
+   "d": "M470.0 280.0 L560.0 300.0 L640.0 300.0",
+   "ax": 636,
+   "ay": 298,
+   "note": "C8-T1, intrinsic muscles of the hand"
+  }
+ ],
+ "details": [
+  "M470.0 60.0 L560.0 245.0 L640.0 245.0"
+ ],
+ "system": "Nervous"
+}

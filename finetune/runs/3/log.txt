@@ -1,0 +1,25 @@
+
+=== Answering real exam questions
+$ /Users/vinod/.venv-vllm-metal/bin/python /Users/vinod/Desktop/VI/brain/tools/mlx_eval.py --model mlx-community/Llama-3.2-3B-Instruct-4bit --data /Users/vinod/Desktop/VI/brain/finetune/runs/3/questions.json --adapter /Users/vinod/Desktop/VI/brain/finetune/runs/2/adapter
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Fetching 6 files: 100%|██████████| 6/6 [00:00<00:00, 3056.70it/s]
+{"progress": 5}
+{"progress": 10}
+{"progress": 15}
+{"progress": 20}
+{"progress": 25}
+{"progress": 30}
+{"progress": 35}
+{"progress": 40}
+{"progress": 45}
+{"progress": 50}
+{"progress": 55}
+{"progress": 60}
+{"progress": 65}
+{"progress": 70}
+{"progress": 75}
+{"progress": 80}
+{"progress": 85}
+{"progress": 90}
+{"progress": 95}
+{"progress": 100}
+{"result":{"n": 100, "correct": 57, "accuracy": 57.0, "secs": 48.1, "by_subject": {"Medicine": [7, 3], "Paediatrics": [15, 8], "Surgery": [7, 7], "Obstetrics & Gynaecology": [12, 5], "Forensic Medicine": [5, 0], "Physiology": [5, 4], "Anatomy": [9, 4], "Pharmacology": [13, 9], "Community Medicine": [4, 3], "Biochemistry": [6, 3], "Pathology": [4, 4], "Anaesthesia": [2, 1], "Microbiology": [3, 3], "Radiology": [1, 0], "Ophthalmology": [2, 0], "Dermatology": [2, 2], "Orthopaedics": [1, 1], "ENT": [2, 0]}}}

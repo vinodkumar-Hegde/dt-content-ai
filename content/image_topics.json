@@ -1,0 +1,2854 @@
+{
+ "note": "Draft topic list written for this project. It is not the official NMC competency list: have faculty check it against the current NMC CBME curriculum and edit freely.",
+ "topics": [
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Cell injury and adaptation",
+   "topic": "Coagulative necrosis",
+   "query": "coagulative necrosis histology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Cell injury and adaptation",
+   "topic": "Caseous necrosis",
+   "query": "caseous necrosis histopathology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Cell injury and adaptation",
+   "topic": "Fatty change of liver",
+   "query": "hepatic steatosis histology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Cell injury and adaptation",
+   "topic": "Amyloidosis (Congo red)",
+   "query": "amyloidosis Congo red"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Cell injury and adaptation",
+   "topic": "Dystrophic calcification",
+   "query": "dystrophic calcification histology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Cell injury and adaptation",
+   "topic": "Squamous metaplasia",
+   "query": "squamous metaplasia histology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Inflammation and repair",
+   "topic": "Acute inflammation (neutrophils)",
+   "query": "acute inflammation neutrophils histology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Inflammation and repair",
+   "topic": "Granuloma",
+   "query": "granuloma histopathology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Inflammation and repair",
+   "topic": "Tuberculous granuloma with Langhans giant cell",
+   "query": "Langhans giant cell tuberculosis"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Inflammation and repair",
+   "topic": "Granulation tissue",
+   "query": "granulation tissue histology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Inflammation and repair",
+   "topic": "Foreign body giant cell",
+   "query": "foreign body giant cell histology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Inflammation and repair",
+   "topic": "Keloid",
+   "query": "keloid histology"
+  },
+  {
+   "kind": "gross",
+   "subject": "Pathology",
+   "section": "Haemodynamics",
+   "topic": "Nutmeg liver (chronic venous congestion)",
+   "query": "nutmeg liver"
+  },
+  {
+   "kind": "gross",
+   "subject": "Pathology",
+   "section": "Haemodynamics",
+   "topic": "Infarct of kidney",
+   "query": "renal infarct gross pathology"
+  },
+  {
+   "kind": "gross",
+   "subject": "Pathology",
+   "section": "Haemodynamics",
+   "topic": "Pulmonary embolism",
+   "query": "pulmonary embolism gross pathology"
+  },
+  {
+   "kind": "gross",
+   "subject": "Pathology",
+   "section": "Haemodynamics",
+   "topic": "Myocardial infarction",
+   "query": "myocardial infarction gross pathology heart"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Neoplasia",
+   "topic": "Squamous cell carcinoma (keratin pearls)",
+   "query": "squamous cell carcinoma keratin pearl histology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Neoplasia",
+   "topic": "Adenocarcinoma",
+   "query": "adenocarcinoma colon histology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Neoplasia",
+   "topic": "Lipoma",
+   "query": "lipoma histology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Neoplasia",
+   "topic": "Leiomyoma",
+   "query": "leiomyoma histology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Neoplasia",
+   "topic": "Malignant melanoma",
+   "query": "melanoma histopathology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Neoplasia",
+   "topic": "Basal cell carcinoma",
+   "query": "basal cell carcinoma histopathology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Neoplasia",
+   "topic": "Teratoma",
+   "query": "mature teratoma histology"
+  },
+  {
+   "kind": "blood",
+   "subject": "Pathology",
+   "section": "Haematology",
+   "topic": "Iron deficiency anaemia",
+   "query": "iron deficiency anemia blood smear"
+  },
+  {
+   "kind": "blood",
+   "subject": "Pathology",
+   "section": "Haematology",
+   "topic": "Megaloblastic anaemia",
+   "query": "megaloblastic anemia blood smear hypersegmented neutrophil"
+  },
+  {
+   "kind": "blood",
+   "subject": "Pathology",
+   "section": "Haematology",
+   "topic": "Sickle cell anaemia",
+   "query": "sickle cell blood smear"
+  },
+  {
+   "kind": "blood",
+   "subject": "Pathology",
+   "section": "Haematology",
+   "topic": "Thalassaemia (target cells)",
+   "query": "thalassemia blood smear target cells"
+  },
+  {
+   "kind": "blood",
+   "subject": "Pathology",
+   "section": "Haematology",
+   "topic": "Hereditary spherocytosis",
+   "query": "spherocytosis blood smear"
+  },
+  {
+   "kind": "blood",
+   "subject": "Pathology",
+   "section": "Haematology",
+   "topic": "Malaria (Plasmodium falciparum)",
+   "query": "Plasmodium falciparum blood smear"
+  },
+  {
+   "kind": "blood",
+   "subject": "Pathology",
+   "section": "Haematology",
+   "topic": "Acute myeloid leukaemia (Auer rods)",
+   "query": "Auer rod"
+  },
+  {
+   "kind": "blood",
+   "subject": "Pathology",
+   "section": "Haematology",
+   "topic": "Acute lymphoblastic leukaemia",
+   "query": "acute lymphoblastic leukemia blood smear"
+  },
+  {
+   "kind": "blood",
+   "subject": "Pathology",
+   "section": "Haematology",
+   "topic": "Chronic myeloid leukaemia",
+   "query": "chronic myeloid leukemia blood smear"
+  },
+  {
+   "kind": "blood",
+   "subject": "Pathology",
+   "section": "Haematology",
+   "topic": "Chronic lymphocytic leukaemia (smudge cells)",
+   "query": "chronic lymphocytic leukemia smudge cells"
+  },
+  {
+   "kind": "blood",
+   "subject": "Pathology",
+   "section": "Haematology",
+   "topic": "Multiple myeloma (plasma cells)",
+   "query": "multiple myeloma bone marrow plasma cells"
+  },
+  {
+   "kind": "blood",
+   "subject": "Pathology",
+   "section": "Haematology",
+   "topic": "Hodgkin lymphoma (Reed-Sternberg cell)",
+   "query": "Reed-Sternberg cell"
+  },
+  {
+   "kind": "blood",
+   "subject": "Pathology",
+   "section": "Haematology",
+   "topic": "Burkitt lymphoma (starry sky)",
+   "query": "Burkitt lymphoma starry sky"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Cardiovascular and respiratory",
+   "topic": "Atherosclerosis",
+   "query": "atherosclerosis histology coronary"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Cardiovascular and respiratory",
+   "topic": "Rheumatic heart disease (Aschoff body)",
+   "query": "Aschoff body"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Cardiovascular and respiratory",
+   "topic": "Lobar pneumonia",
+   "query": "lobar pneumonia histology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Cardiovascular and respiratory",
+   "topic": "Pulmonary tuberculosis",
+   "query": "pulmonary tuberculosis histopathology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Cardiovascular and respiratory",
+   "topic": "Emphysema",
+   "query": "emphysema histology lung"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Cardiovascular and respiratory",
+   "topic": "Squamous cell carcinoma of lung",
+   "query": "lung squamous cell carcinoma histology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Cardiovascular and respiratory",
+   "topic": "Small cell carcinoma of lung",
+   "query": "small cell lung carcinoma histology"
+  },
+  {
+   "kind": "gross",
+   "subject": "Pathology",
+   "section": "Cardiovascular and respiratory (gross)",
+   "topic": "Rheumatic mitral stenosis",
+   "query": "mitral stenosis rheumatic gross"
+  },
+  {
+   "kind": "gross",
+   "subject": "Pathology",
+   "section": "Cardiovascular and respiratory (gross)",
+   "topic": "Infective endocarditis vegetations",
+   "query": "endocarditis vegetations gross"
+  },
+  {
+   "kind": "gross",
+   "subject": "Pathology",
+   "section": "Cardiovascular and respiratory (gross)",
+   "topic": "Bronchiectasis",
+   "query": "bronchiectasis gross pathology"
+  },
+  {
+   "kind": "gross",
+   "subject": "Pathology",
+   "section": "Cardiovascular and respiratory (gross)",
+   "topic": "Lung carcinoma",
+   "query": "lung cancer gross pathology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Gastrointestinal and liver",
+   "topic": "Peptic ulcer",
+   "query": "peptic ulcer histology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Gastrointestinal and liver",
+   "topic": "Helicobacter pylori gastritis",
+   "query": "Helicobacter pylori histology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Gastrointestinal and liver",
+   "topic": "Coeliac disease (villous atrophy)",
+   "query": "celiac disease villous atrophy histology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Gastrointestinal and liver",
+   "topic": "Crohn disease",
+   "query": "Crohn disease histopathology granuloma"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Gastrointestinal and liver",
+   "topic": "Ulcerative colitis (crypt abscess)",
+   "query": "ulcerative colitis crypt abscess"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Gastrointestinal and liver",
+   "topic": "Adenomatous polyp",
+   "query": "tubular adenoma colon histology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Gastrointestinal and liver",
+   "topic": "Cirrhosis",
+   "query": "cirrhosis histology trichrome"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Gastrointestinal and liver",
+   "topic": "Alcoholic hepatitis (Mallory bodies)",
+   "query": "Mallory body"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Gastrointestinal and liver",
+   "topic": "Hepatocellular carcinoma",
+   "query": "hepatocellular carcinoma histology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Gastrointestinal and liver",
+   "topic": "Acute appendicitis",
+   "query": "acute appendicitis histology"
+  },
+  {
+   "kind": "gross",
+   "subject": "Pathology",
+   "section": "Gastrointestinal and liver (gross)",
+   "topic": "Cirrhosis of liver",
+   "query": "cirrhosis liver gross"
+  },
+  {
+   "kind": "gross",
+   "subject": "Pathology",
+   "section": "Gastrointestinal and liver (gross)",
+   "topic": "Carcinoma of colon",
+   "query": "colon carcinoma gross specimen"
+  },
+  {
+   "kind": "gross",
+   "subject": "Pathology",
+   "section": "Gastrointestinal and liver (gross)",
+   "topic": "Gallstones",
+   "query": "gallstones gross specimen"
+  },
+  {
+   "kind": "gross",
+   "subject": "Pathology",
+   "section": "Gastrointestinal and liver (gross)",
+   "topic": "Amoebic liver abscess",
+   "query": "liver abscess gross pathology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Renal and genital",
+   "topic": "Chronic glomerulonephritis",
+   "query": "glomerulonephritis histology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Renal and genital",
+   "topic": "Crescentic glomerulonephritis",
+   "query": "crescentic glomerulonephritis"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Renal and genital",
+   "topic": "Diabetic nephropathy (Kimmelstiel-Wilson)",
+   "query": "Kimmelstiel-Wilson nodule"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Renal and genital",
+   "topic": "Renal cell carcinoma (clear cell)",
+   "query": "clear cell renal cell carcinoma histology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Renal and genital",
+   "topic": "Wilms tumour",
+   "query": "Wilms tumor histology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Renal and genital",
+   "topic": "Benign prostatic hyperplasia",
+   "query": "benign prostatic hyperplasia histology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Renal and genital",
+   "topic": "Seminoma",
+   "query": "seminoma histology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Renal and genital",
+   "topic": "Carcinoma cervix",
+   "query": "cervical squamous cell carcinoma histology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Renal and genital",
+   "topic": "Hydatidiform mole",
+   "query": "hydatidiform mole histology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Renal and genital",
+   "topic": "Leiomyoma of uterus",
+   "query": "uterine leiomyoma gross"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Renal and genital",
+   "topic": "Fibroadenoma of breast",
+   "query": "fibroadenoma breast histology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Renal and genital",
+   "topic": "Invasive ductal carcinoma of breast",
+   "query": "invasive ductal carcinoma breast histology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Endocrine, bone, skin and CNS",
+   "topic": "Hashimoto thyroiditis",
+   "query": "Hashimoto thyroiditis histology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Endocrine, bone, skin and CNS",
+   "topic": "Colloid goitre",
+   "query": "colloid goiter histology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Endocrine, bone, skin and CNS",
+   "topic": "Papillary carcinoma of thyroid",
+   "query": "papillary thyroid carcinoma histology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Endocrine, bone, skin and CNS",
+   "topic": "Phaeochromocytoma",
+   "query": "pheochromocytoma histology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Endocrine, bone, skin and CNS",
+   "topic": "Osteosarcoma",
+   "query": "osteosarcoma histology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Endocrine, bone, skin and CNS",
+   "topic": "Giant cell tumour of bone",
+   "query": "giant cell tumor of bone histology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Endocrine, bone, skin and CNS",
+   "topic": "Chronic osteomyelitis",
+   "query": "osteomyelitis histology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Endocrine, bone, skin and CNS",
+   "topic": "Lepromatous leprosy",
+   "query": "lepromatous leprosy histopathology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Endocrine, bone, skin and CNS",
+   "topic": "Meningioma",
+   "query": "meningioma histology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Endocrine, bone, skin and CNS",
+   "topic": "Glioblastoma",
+   "query": "glioblastoma histology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Pathology",
+   "section": "Endocrine, bone, skin and CNS",
+   "topic": "Schwannoma",
+   "query": "schwannoma histology Antoni"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Medicine",
+   "section": "General examination signs",
+   "topic": "Clubbing",
+   "query": "digital clubbing"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Medicine",
+   "section": "General examination signs",
+   "topic": "Koilonychia",
+   "query": "koilonychia"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Medicine",
+   "section": "General examination signs",
+   "topic": "Central cyanosis",
+   "query": "cyanosis"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Medicine",
+   "section": "General examination signs",
+   "topic": "Jaundice (scleral icterus)",
+   "query": "scleral icterus jaundice"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Medicine",
+   "section": "General examination signs",
+   "topic": "Pitting oedema",
+   "query": "pitting edema"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Medicine",
+   "section": "General examination signs",
+   "topic": "Pallor",
+   "query": "conjunctival pallor anemia"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Medicine",
+   "section": "General examination signs",
+   "topic": "Lymphadenopathy",
+   "query": "cervical lymphadenopathy"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Medicine",
+   "section": "General examination signs",
+   "topic": "Xanthelasma",
+   "query": "xanthelasma"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Medicine",
+   "section": "Endocrine and metabolic",
+   "topic": "Acromegaly",
+   "query": "acromegaly hands"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Medicine",
+   "section": "Endocrine and metabolic",
+   "topic": "Cushing syndrome",
+   "query": "Cushing syndrome striae"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Medicine",
+   "section": "Endocrine and metabolic",
+   "topic": "Graves disease (exophthalmos)",
+   "query": "exophthalmos Graves disease"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Medicine",
+   "section": "Endocrine and metabolic",
+   "topic": "Goitre",
+   "query": "goitre neck"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Medicine",
+   "section": "Endocrine and metabolic",
+   "topic": "Myxoedema",
+   "query": "myxedema hypothyroidism face"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Medicine",
+   "section": "Endocrine and metabolic",
+   "topic": "Addison disease pigmentation",
+   "query": "Addison disease hyperpigmentation"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Medicine",
+   "section": "Endocrine and metabolic",
+   "topic": "Diabetic foot ulcer",
+   "query": "diabetic foot ulcer"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Medicine",
+   "section": "Endocrine and metabolic",
+   "topic": "Acanthosis nigricans",
+   "query": "acanthosis nigricans"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Medicine",
+   "section": "Endocrine and metabolic",
+   "topic": "Rickets",
+   "query": "rickets legs child"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Medicine",
+   "section": "Endocrine and metabolic",
+   "topic": "Tophaceous gout",
+   "query": "gout tophi"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Medicine",
+   "section": "Systemic disease signs",
+   "topic": "Kayser-Fleischer ring (Wilson disease)",
+   "query": "Kayser-Fleischer ring"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Medicine",
+   "section": "Systemic disease signs",
+   "topic": "Spider naevi",
+   "query": "spider angioma"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Medicine",
+   "section": "Systemic disease signs",
+   "topic": "Palmar erythema",
+   "query": "palmar erythema"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Medicine",
+   "section": "Systemic disease signs",
+   "topic": "Ascites",
+   "query": "ascites abdomen"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Medicine",
+   "section": "Systemic disease signs",
+   "topic": "Caput medusae",
+   "query": "caput medusae"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Medicine",
+   "section": "Systemic disease signs",
+   "topic": "Butterfly rash of SLE",
+   "query": "malar rash lupus"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Medicine",
+   "section": "Systemic disease signs",
+   "topic": "Rheumatoid arthritis hands",
+   "query": "rheumatoid arthritis hands ulnar deviation"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Medicine",
+   "section": "Systemic disease signs",
+   "topic": "Heberden nodes",
+   "query": "Heberden nodes"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Medicine",
+   "section": "Systemic disease signs",
+   "topic": "Splinter haemorrhages",
+   "query": "splinter hemorrhage nail"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Medicine",
+   "section": "Systemic disease signs",
+   "topic": "Osler nodes and Janeway lesions",
+   "query": "Janeway lesion"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Medicine",
+   "section": "Systemic disease signs",
+   "topic": "Erythema nodosum",
+   "query": "erythema nodosum"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Medicine",
+   "section": "Systemic disease signs",
+   "topic": "Raynaud phenomenon",
+   "query": "Raynaud phenomenon"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Medicine",
+   "section": "Systemic disease signs",
+   "topic": "Herpes zoster",
+   "query": "herpes zoster rash"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Medicine",
+   "section": "Systemic disease signs",
+   "topic": "Bell palsy",
+   "query": "Bell's palsy"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Medicine",
+   "section": "Systemic disease signs",
+   "topic": "Horner syndrome",
+   "query": "Horner syndrome ptosis"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Paediatrics",
+   "section": "Syndromes and nutrition",
+   "topic": "Down syndrome",
+   "query": "Down syndrome child features"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Paediatrics",
+   "section": "Syndromes and nutrition",
+   "topic": "Turner syndrome",
+   "query": "Turner syndrome webbed neck"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Paediatrics",
+   "section": "Syndromes and nutrition",
+   "topic": "Marfan syndrome (arachnodactyly)",
+   "query": "Marfan syndrome arachnodactyly"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Paediatrics",
+   "section": "Syndromes and nutrition",
+   "topic": "Neurofibromatosis (café-au-lait spots)",
+   "query": "neurofibromatosis cafe au lait"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Paediatrics",
+   "section": "Syndromes and nutrition",
+   "topic": "Kwashiorkor",
+   "query": "kwashiorkor"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Paediatrics",
+   "section": "Syndromes and nutrition",
+   "topic": "Marasmus",
+   "query": "marasmus child"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Paediatrics",
+   "section": "Syndromes and nutrition",
+   "topic": "Bitot spots (vitamin A deficiency)",
+   "query": "Bitot spots"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Paediatrics",
+   "section": "Syndromes and nutrition",
+   "topic": "Measles (Koplik spots)",
+   "query": "Koplik spots"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Paediatrics",
+   "section": "Syndromes and nutrition",
+   "topic": "Chickenpox",
+   "query": "chickenpox rash"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Paediatrics",
+   "section": "Syndromes and nutrition",
+   "topic": "Cleft lip and palate",
+   "query": "cleft lip"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Dermatology",
+   "section": "Common skin conditions",
+   "topic": "Psoriasis",
+   "query": "psoriasis plaque"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Dermatology",
+   "section": "Common skin conditions",
+   "topic": "Vitiligo",
+   "query": "vitiligo"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Dermatology",
+   "section": "Common skin conditions",
+   "topic": "Scabies",
+   "query": "scabies burrow"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Dermatology",
+   "section": "Common skin conditions",
+   "topic": "Tinea corporis",
+   "query": "tinea corporis"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Dermatology",
+   "section": "Common skin conditions",
+   "topic": "Leprosy",
+   "query": "leprosy skin lesion"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Dermatology",
+   "section": "Common skin conditions",
+   "topic": "Pemphigus vulgaris",
+   "query": "pemphigus vulgaris"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Dermatology",
+   "section": "Common skin conditions",
+   "topic": "Lichen planus",
+   "query": "lichen planus"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Dermatology",
+   "section": "Common skin conditions",
+   "topic": "Impetigo",
+   "query": "impetigo"
+  },
+  {
+   "kind": "radiology",
+   "subject": "Radiology",
+   "section": "Classic radiographs",
+   "topic": "Lobar pneumonia",
+   "query": "lobar pneumonia chest x-ray"
+  },
+  {
+   "kind": "radiology",
+   "subject": "Radiology",
+   "section": "Classic radiographs",
+   "topic": "Pneumothorax",
+   "query": "pneumothorax chest radiograph"
+  },
+  {
+   "kind": "radiology",
+   "subject": "Radiology",
+   "section": "Classic radiographs",
+   "topic": "Pleural effusion",
+   "query": "pleural effusion chest x-ray"
+  },
+  {
+   "kind": "radiology",
+   "subject": "Radiology",
+   "section": "Classic radiographs",
+   "topic": "Pulmonary tuberculosis",
+   "query": "pulmonary tuberculosis chest x-ray cavity"
+  },
+  {
+   "kind": "radiology",
+   "subject": "Radiology",
+   "section": "Classic radiographs",
+   "topic": "Cardiomegaly",
+   "query": "cardiomegaly chest x-ray"
+  },
+  {
+   "kind": "radiology",
+   "subject": "Radiology",
+   "section": "Classic radiographs",
+   "topic": "Intestinal obstruction",
+   "query": "small bowel obstruction x-ray"
+  },
+  {
+   "kind": "radiology",
+   "subject": "Radiology",
+   "section": "Classic radiographs",
+   "topic": "Pneumoperitoneum",
+   "query": "pneumoperitoneum x-ray"
+  },
+  {
+   "kind": "radiology",
+   "subject": "Radiology",
+   "section": "Classic radiographs",
+   "topic": "Colles fracture",
+   "query": "Colles fracture x-ray"
+  },
+  {
+   "kind": "radiology",
+   "subject": "Radiology",
+   "section": "Classic radiographs",
+   "topic": "Fracture neck of femur",
+   "query": "femoral neck fracture x-ray"
+  },
+  {
+   "kind": "radiology",
+   "subject": "Radiology",
+   "section": "Classic radiographs",
+   "topic": "Rickets",
+   "query": "rickets x-ray wrist"
+  },
+  {
+   "kind": "radiology",
+   "subject": "Radiology",
+   "section": "Classic radiographs",
+   "topic": "Osteosarcoma",
+   "query": "osteosarcoma x-ray"
+  },
+  {
+   "kind": "radiology",
+   "subject": "Radiology",
+   "section": "Classic radiographs",
+   "topic": "Extradural haematoma",
+   "query": "epidural hematoma CT"
+  },
+  {
+   "kind": "radiology",
+   "subject": "Radiology",
+   "section": "Classic radiographs",
+   "topic": "Subdural haematoma",
+   "query": "subdural hematoma CT"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Anatomy",
+   "section": "Upper limb",
+   "topic": "Brachial plexus",
+   "query": "brachial plexus diagram"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Anatomy",
+   "section": "Upper limb",
+   "topic": "Rotator cuff",
+   "query": "rotator cuff muscles anatomy"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Anatomy",
+   "section": "Upper limb",
+   "topic": "Axilla",
+   "query": "axilla anatomy Gray"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Anatomy",
+   "section": "Upper limb",
+   "topic": "Cubital fossa",
+   "query": "cubital fossa anatomy"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Anatomy",
+   "section": "Upper limb",
+   "topic": "Carpal bones",
+   "query": "carpal bones anatomy"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Anatomy",
+   "section": "Upper limb",
+   "topic": "Median nerve",
+   "query": "median nerve course anatomy"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Anatomy",
+   "section": "Upper limb",
+   "topic": "Anatomical snuffbox",
+   "query": "anatomical snuffbox"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Anatomy",
+   "section": "Lower limb",
+   "topic": "Femoral triangle",
+   "query": "femoral triangle anatomy"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Anatomy",
+   "section": "Lower limb",
+   "topic": "Popliteal fossa",
+   "query": "popliteal fossa anatomy"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Anatomy",
+   "section": "Lower limb",
+   "topic": "Knee joint",
+   "query": "knee joint anatomy ligaments"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Anatomy",
+   "section": "Lower limb",
+   "topic": "Hip joint",
+   "query": "hip joint anatomy"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Anatomy",
+   "section": "Lower limb",
+   "topic": "Sciatic nerve",
+   "query": "sciatic nerve anatomy"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Anatomy",
+   "section": "Lower limb",
+   "topic": "Arches of foot",
+   "query": "arches of the foot anatomy"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Anatomy",
+   "section": "Thorax",
+   "topic": "Heart (interior)",
+   "query": "heart anatomy interior chambers"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Anatomy",
+   "section": "Thorax",
+   "topic": "Coronary arteries",
+   "query": "coronary arteries anatomy"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Anatomy",
+   "section": "Thorax",
+   "topic": "Bronchopulmonary segments",
+   "query": "bronchopulmonary segments"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Anatomy",
+   "section": "Thorax",
+   "topic": "Mediastinum",
+   "query": "mediastinum anatomy"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Anatomy",
+   "section": "Thorax",
+   "topic": "Diaphragm openings",
+   "query": "diaphragm openings anatomy"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Anatomy",
+   "section": "Thorax",
+   "topic": "Conducting system of heart",
+   "query": "conduction system of the heart"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Anatomy",
+   "section": "Abdomen and pelvis",
+   "topic": "Inguinal canal",
+   "query": "inguinal canal anatomy"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Anatomy",
+   "section": "Abdomen and pelvis",
+   "topic": "Stomach",
+   "query": "stomach anatomy blood supply"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Anatomy",
+   "section": "Abdomen and pelvis",
+   "topic": "Liver segments",
+   "query": "Couinaud liver segments"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Anatomy",
+   "section": "Abdomen and pelvis",
+   "topic": "Portal venous system",
+   "query": "portal vein anatomy portosystemic"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Anatomy",
+   "section": "Abdomen and pelvis",
+   "topic": "Biliary tree",
+   "query": "biliary tree anatomy"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Anatomy",
+   "section": "Abdomen and pelvis",
+   "topic": "Kidney (coronal section)",
+   "query": "kidney anatomy section"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Anatomy",
+   "section": "Abdomen and pelvis",
+   "topic": "Nephron",
+   "query": "nephron anatomy"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Anatomy",
+   "section": "Abdomen and pelvis",
+   "topic": "Uterus and adnexa",
+   "query": "uterus anatomy ovary fallopian tube"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Anatomy",
+   "section": "Abdomen and pelvis",
+   "topic": "Male reproductive system",
+   "query": "male reproductive system anatomy"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Anatomy",
+   "section": "Abdomen and pelvis",
+   "topic": "Pancreas",
+   "query": "pancreas anatomy duodenum"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Anatomy",
+   "section": "Head, neck and neuroanatomy",
+   "topic": "Circle of Willis",
+   "query": "circle of Willis"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Anatomy",
+   "section": "Head, neck and neuroanatomy",
+   "topic": "Cranial nerves",
+   "query": "cranial nerves brain base"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Anatomy",
+   "section": "Head, neck and neuroanatomy",
+   "topic": "Foramina of skull base",
+   "query": "skull base foramina"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Anatomy",
+   "section": "Head, neck and neuroanatomy",
+   "topic": "Larynx",
+   "query": "larynx anatomy cartilages"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Anatomy",
+   "section": "Head, neck and neuroanatomy",
+   "topic": "Thyroid gland",
+   "query": "thyroid gland anatomy"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Anatomy",
+   "section": "Head, neck and neuroanatomy",
+   "topic": "Ear",
+   "query": "ear anatomy"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Anatomy",
+   "section": "Head, neck and neuroanatomy",
+   "topic": "Eye",
+   "query": "eye anatomy section"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Anatomy",
+   "section": "Head, neck and neuroanatomy",
+   "topic": "Brain (sagittal section)",
+   "query": "brain sagittal section anatomy"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Anatomy",
+   "section": "Head, neck and neuroanatomy",
+   "topic": "Basal ganglia",
+   "query": "basal ganglia anatomy"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Anatomy",
+   "section": "Head, neck and neuroanatomy",
+   "topic": "Ventricles of brain",
+   "query": "ventricular system brain"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Anatomy",
+   "section": "Head, neck and neuroanatomy",
+   "topic": "Spinal cord cross-section",
+   "query": "spinal cord cross section tracts"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Anatomy",
+   "section": "Head, neck and neuroanatomy",
+   "topic": "Dermatomes",
+   "query": "dermatomes map"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Anatomy",
+   "section": "Head, neck and neuroanatomy",
+   "topic": "Visual pathway",
+   "query": "visual pathway lesions"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Anatomy",
+   "section": "Head, neck and neuroanatomy",
+   "topic": "Skin layers",
+   "query": "skin layers anatomy"
+  },
+  {
+   "kind": "histology",
+   "subject": "Anatomy",
+   "section": "Histology",
+   "topic": "Stratified squamous epithelium",
+   "query": "stratified squamous epithelium histology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Anatomy",
+   "section": "Histology",
+   "topic": "Hyaline cartilage",
+   "query": "hyaline cartilage histology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Anatomy",
+   "section": "Histology",
+   "topic": "Compact bone (osteon)",
+   "query": "compact bone osteon histology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Anatomy",
+   "section": "Histology",
+   "topic": "Skeletal muscle",
+   "query": "skeletal muscle histology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Anatomy",
+   "section": "Histology",
+   "topic": "Cardiac muscle",
+   "query": "cardiac muscle histology intercalated"
+  },
+  {
+   "kind": "histology",
+   "subject": "Anatomy",
+   "section": "Histology",
+   "topic": "Liver lobule",
+   "query": "liver lobule histology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Anatomy",
+   "section": "Histology",
+   "topic": "Kidney cortex",
+   "query": "kidney cortex glomerulus histology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Anatomy",
+   "section": "Histology",
+   "topic": "Small intestine villi",
+   "query": "small intestine villi histology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Anatomy",
+   "section": "Histology",
+   "topic": "Thyroid follicles",
+   "query": "thyroid follicles histology"
+  },
+  {
+   "kind": "histology",
+   "subject": "Anatomy",
+   "section": "Histology",
+   "topic": "Lymph node",
+   "query": "lymph node histology"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Physiology",
+   "section": "Nerve, muscle and blood",
+   "topic": "Nerve action potential",
+   "query": "action potential diagram"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Physiology",
+   "section": "Nerve, muscle and blood",
+   "topic": "Neuromuscular junction",
+   "query": "neuromuscular junction"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Physiology",
+   "section": "Nerve, muscle and blood",
+   "topic": "Sarcomere",
+   "query": "sarcomere structure"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Physiology",
+   "section": "Nerve, muscle and blood",
+   "topic": "Reflex arc",
+   "query": "reflex arc"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Physiology",
+   "section": "Nerve, muscle and blood",
+   "topic": "Coagulation cascade",
+   "query": "coagulation cascade"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Physiology",
+   "section": "Nerve, muscle and blood",
+   "topic": "Haemoglobin and oxygen dissociation curve",
+   "query": "oxygen hemoglobin dissociation curve"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Physiology",
+   "section": "Cardiovascular and respiratory",
+   "topic": "Cardiac cycle (Wiggers diagram)",
+   "query": "Wiggers diagram"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Physiology",
+   "section": "Cardiovascular and respiratory",
+   "topic": "Cardiac action potential",
+   "query": "cardiac action potential phases"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Physiology",
+   "section": "Cardiovascular and respiratory",
+   "topic": "Normal ECG",
+   "query": "ECG normal sinus rhythm labelled"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Physiology",
+   "section": "Cardiovascular and respiratory",
+   "topic": "Pressure-volume loop",
+   "query": "pressure volume loop left ventricle"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Physiology",
+   "section": "Cardiovascular and respiratory",
+   "topic": "Frank-Starling curve",
+   "query": "Frank-Starling curve"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Physiology",
+   "section": "Cardiovascular and respiratory",
+   "topic": "Lung volumes and capacities",
+   "query": "lung volumes spirometry"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Physiology",
+   "section": "Cardiovascular and respiratory",
+   "topic": "Baroreceptor reflex",
+   "query": "baroreceptor reflex"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Physiology",
+   "section": "Renal, endocrine and special senses",
+   "topic": "Nephron transport",
+   "query": "nephron transport ion"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Physiology",
+   "section": "Renal, endocrine and special senses",
+   "topic": "Countercurrent mechanism",
+   "query": "countercurrent multiplier"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Physiology",
+   "section": "Renal, endocrine and special senses",
+   "topic": "Renin-angiotensin-aldosterone system",
+   "query": "renin angiotensin aldosterone system"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Physiology",
+   "section": "Renal, endocrine and special senses",
+   "topic": "Menstrual cycle",
+   "query": "menstrual cycle hormones"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Physiology",
+   "section": "Renal, endocrine and special senses",
+   "topic": "Hypothalamic-pituitary axis",
+   "query": "hypothalamic pituitary axis"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Physiology",
+   "section": "Renal, endocrine and special senses",
+   "topic": "Insulin and glucose regulation",
+   "query": "insulin glucose regulation"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Physiology",
+   "section": "Renal, endocrine and special senses",
+   "topic": "Auditory pathway",
+   "query": "auditory pathway"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Physiology",
+   "section": "Renal, endocrine and special senses",
+   "topic": "Sleep stages (hypnogram)",
+   "query": "hypnogram sleep stages"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Biochemistry",
+   "section": "Metabolism",
+   "topic": "Glycolysis",
+   "query": "glycolysis pathway"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Biochemistry",
+   "section": "Metabolism",
+   "topic": "Krebs cycle",
+   "query": "citric acid cycle"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Biochemistry",
+   "section": "Metabolism",
+   "topic": "Electron transport chain",
+   "query": "electron transport chain"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Biochemistry",
+   "section": "Metabolism",
+   "topic": "Gluconeogenesis",
+   "query": "gluconeogenesis pathway"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Biochemistry",
+   "section": "Metabolism",
+   "topic": "Glycogen metabolism",
+   "query": "glycogen metabolism"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Biochemistry",
+   "section": "Metabolism",
+   "topic": "HMP shunt",
+   "query": "pentose phosphate pathway"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Biochemistry",
+   "section": "Metabolism",
+   "topic": "Beta-oxidation of fatty acids",
+   "query": "beta oxidation"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Biochemistry",
+   "section": "Metabolism",
+   "topic": "Urea cycle",
+   "query": "urea cycle"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Biochemistry",
+   "section": "Metabolism",
+   "topic": "Cholesterol synthesis",
+   "query": "cholesterol synthesis pathway"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Biochemistry",
+   "section": "Metabolism",
+   "topic": "Haem synthesis",
+   "query": "heme synthesis pathway"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Biochemistry",
+   "section": "Metabolism",
+   "topic": "Purine metabolism",
+   "query": "purine metabolism"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Biochemistry",
+   "section": "Metabolism",
+   "topic": "Lipoprotein metabolism",
+   "query": "lipoprotein metabolism"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Biochemistry",
+   "section": "Molecular biology and enzymes",
+   "topic": "DNA replication",
+   "query": "DNA replication fork"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Biochemistry",
+   "section": "Molecular biology and enzymes",
+   "topic": "Transcription and translation",
+   "query": "transcription translation"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Biochemistry",
+   "section": "Molecular biology and enzymes",
+   "topic": "PCR",
+   "query": "polymerase chain reaction steps"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Biochemistry",
+   "section": "Molecular biology and enzymes",
+   "topic": "Michaelis-Menten kinetics",
+   "query": "Michaelis Menten curve"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Biochemistry",
+   "section": "Molecular biology and enzymes",
+   "topic": "Lineweaver-Burk plot",
+   "query": "Lineweaver-Burk plot"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Biochemistry",
+   "section": "Molecular biology and enzymes",
+   "topic": "Enzyme inhibition",
+   "query": "enzyme inhibition competitive"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Biochemistry",
+   "section": "Molecular biology and enzymes",
+   "topic": "Amino acids",
+   "query": "amino acids structures"
+  },
+  {
+   "kind": "micro",
+   "subject": "Microbiology",
+   "section": "Bacteria",
+   "topic": "Staphylococcus aureus (Gram stain)",
+   "query": "Staphylococcus aureus Gram stain"
+  },
+  {
+   "kind": "micro",
+   "subject": "Microbiology",
+   "section": "Bacteria",
+   "topic": "Streptococcus pneumoniae",
+   "query": "Streptococcus pneumoniae Gram stain"
+  },
+  {
+   "kind": "micro",
+   "subject": "Microbiology",
+   "section": "Bacteria",
+   "topic": "Neisseria gonorrhoeae",
+   "query": "Neisseria gonorrhoeae Gram stain"
+  },
+  {
+   "kind": "micro",
+   "subject": "Microbiology",
+   "section": "Bacteria",
+   "topic": "Mycobacterium tuberculosis (ZN stain)",
+   "query": "Ziehl-Neelsen Mycobacterium tuberculosis"
+  },
+  {
+   "kind": "micro",
+   "subject": "Microbiology",
+   "section": "Bacteria",
+   "topic": "Mycobacterium leprae",
+   "query": "Mycobacterium leprae stain"
+  },
+  {
+   "kind": "micro",
+   "subject": "Microbiology",
+   "section": "Bacteria",
+   "topic": "Vibrio cholerae",
+   "query": "Vibrio cholerae"
+  },
+  {
+   "kind": "micro",
+   "subject": "Microbiology",
+   "section": "Bacteria",
+   "topic": "Clostridium tetani",
+   "query": "Clostridium tetani"
+  },
+  {
+   "kind": "micro",
+   "subject": "Microbiology",
+   "section": "Bacteria",
+   "topic": "Corynebacterium diphtheriae",
+   "query": "Corynebacterium diphtheriae"
+  },
+  {
+   "kind": "micro",
+   "subject": "Microbiology",
+   "section": "Bacteria",
+   "topic": "Blood agar haemolysis",
+   "query": "blood agar hemolysis"
+  },
+  {
+   "kind": "micro",
+   "subject": "Microbiology",
+   "section": "Bacteria",
+   "topic": "MacConkey agar",
+   "query": "MacConkey agar"
+  },
+  {
+   "kind": "micro",
+   "subject": "Microbiology",
+   "section": "Bacteria",
+   "topic": "Treponema pallidum",
+   "query": "Treponema pallidum"
+  },
+  {
+   "kind": "micro",
+   "subject": "Microbiology",
+   "section": "Fungi, parasites and viruses",
+   "topic": "Candida albicans",
+   "query": "Candida albicans"
+  },
+  {
+   "kind": "micro",
+   "subject": "Microbiology",
+   "section": "Fungi, parasites and viruses",
+   "topic": "Aspergillus",
+   "query": "Aspergillus microscopy"
+  },
+  {
+   "kind": "micro",
+   "subject": "Microbiology",
+   "section": "Fungi, parasites and viruses",
+   "topic": "Cryptococcus (India ink)",
+   "query": "Cryptococcus India ink"
+  },
+  {
+   "kind": "micro",
+   "subject": "Microbiology",
+   "section": "Fungi, parasites and viruses",
+   "topic": "Plasmodium vivax",
+   "query": "Plasmodium vivax blood smear"
+  },
+  {
+   "kind": "micro",
+   "subject": "Microbiology",
+   "section": "Fungi, parasites and viruses",
+   "topic": "Entamoeba histolytica",
+   "query": "Entamoeba histolytica"
+  },
+  {
+   "kind": "micro",
+   "subject": "Microbiology",
+   "section": "Fungi, parasites and viruses",
+   "topic": "Giardia lamblia",
+   "query": "Giardia lamblia trophozoite"
+  },
+  {
+   "kind": "micro",
+   "subject": "Microbiology",
+   "section": "Fungi, parasites and viruses",
+   "topic": "Leishmania (LD bodies)",
+   "query": "Leishmania amastigotes"
+  },
+  {
+   "kind": "micro",
+   "subject": "Microbiology",
+   "section": "Fungi, parasites and viruses",
+   "topic": "Microfilaria",
+   "query": "microfilaria blood smear Wuchereria"
+  },
+  {
+   "kind": "micro",
+   "subject": "Microbiology",
+   "section": "Fungi, parasites and viruses",
+   "topic": "Ascaris egg",
+   "query": "Ascaris lumbricoides egg"
+  },
+  {
+   "kind": "micro",
+   "subject": "Microbiology",
+   "section": "Fungi, parasites and viruses",
+   "topic": "Hookworm egg",
+   "query": "hookworm egg"
+  },
+  {
+   "kind": "micro",
+   "subject": "Microbiology",
+   "section": "Fungi, parasites and viruses",
+   "topic": "Taenia",
+   "query": "Taenia solium"
+  },
+  {
+   "kind": "micro",
+   "subject": "Microbiology",
+   "section": "Fungi, parasites and viruses",
+   "topic": "HIV",
+   "query": "HIV virion structure"
+  },
+  {
+   "kind": "micro",
+   "subject": "Microbiology",
+   "section": "Fungi, parasites and viruses",
+   "topic": "Hepatitis B virus",
+   "query": "hepatitis B virus structure"
+  },
+  {
+   "kind": "micro",
+   "subject": "Microbiology",
+   "section": "Fungi, parasites and viruses",
+   "topic": "Rabies (Negri bodies)",
+   "query": "Negri bodies"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Pharmacology",
+   "section": "General and autonomic",
+   "topic": "Dose-response curve",
+   "query": "dose response curve"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Pharmacology",
+   "section": "General and autonomic",
+   "topic": "Drug half-life and steady state",
+   "query": "drug half-life elimination curve steady state"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Pharmacology",
+   "section": "General and autonomic",
+   "topic": "Cytochrome P450",
+   "query": "cytochrome P450 drug metabolism"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Pharmacology",
+   "section": "General and autonomic",
+   "topic": "Autonomic nervous system",
+   "query": "autonomic nervous system sympathetic parasympathetic"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Pharmacology",
+   "section": "General and autonomic",
+   "topic": "Cholinergic synapse",
+   "query": "cholinergic synapse acetylcholine"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Pharmacology",
+   "section": "General and autonomic",
+   "topic": "Adrenergic receptors",
+   "query": "adrenergic receptor"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Pharmacology",
+   "section": "Systemic pharmacology",
+   "topic": "Sites of action of diuretics",
+   "query": "diuretics site of action nephron"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Pharmacology",
+   "section": "Systemic pharmacology",
+   "topic": "Antiarrhythmic drugs",
+   "query": "antiarrhythmic Vaughan Williams"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Pharmacology",
+   "section": "Systemic pharmacology",
+   "topic": "Anticoagulants and the coagulation cascade",
+   "query": "anticoagulants coagulation cascade"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Pharmacology",
+   "section": "Systemic pharmacology",
+   "topic": "NSAIDs and cyclooxygenase",
+   "query": "cyclooxygenase NSAID arachidonic acid"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Pharmacology",
+   "section": "Systemic pharmacology",
+   "topic": "Beta-lactam mechanism",
+   "query": "beta-lactam antibiotic mechanism"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Pharmacology",
+   "section": "Systemic pharmacology",
+   "topic": "Antibiotic targets",
+   "query": "antibiotic targets mechanism"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Pharmacology",
+   "section": "Systemic pharmacology",
+   "topic": "Insulin preparations",
+   "query": "insulin action profile"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Pharmacology",
+   "section": "Systemic pharmacology",
+   "topic": "Opioid receptors",
+   "query": "opioid receptor"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Pharmacology",
+   "section": "Systemic pharmacology",
+   "topic": "Antiretroviral targets",
+   "query": "HIV life cycle drug targets"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Forensic Medicine",
+   "section": "Thanatology and injuries",
+   "topic": "Post-mortem lividity",
+   "query": "livor mortis"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Forensic Medicine",
+   "section": "Thanatology and injuries",
+   "topic": "Rigor mortis",
+   "query": "rigor mortis"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Forensic Medicine",
+   "section": "Thanatology and injuries",
+   "topic": "Ligature mark",
+   "query": "ligature mark"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Forensic Medicine",
+   "section": "Thanatology and injuries",
+   "topic": "Gunshot entry wound",
+   "query": "gunshot entry wound"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Forensic Medicine",
+   "section": "Thanatology and injuries",
+   "topic": "Abrasion",
+   "query": "abrasion wound skin"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Forensic Medicine",
+   "section": "Thanatology and injuries",
+   "topic": "Bruise",
+   "query": "bruise contusion"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Forensic Medicine",
+   "section": "Thanatology and injuries",
+   "topic": "Laceration",
+   "query": "laceration wound"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Forensic Medicine",
+   "section": "Thanatology and injuries",
+   "topic": "Burns",
+   "query": "burn degrees skin"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Forensic Medicine",
+   "section": "Thanatology and injuries",
+   "topic": "Fingerprint patterns",
+   "query": "fingerprint patterns loop whorl arch"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Forensic Medicine",
+   "section": "Thanatology and injuries",
+   "topic": "Datura",
+   "query": "Datura stramonium seeds"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Forensic Medicine",
+   "section": "Thanatology and injuries",
+   "topic": "Indian cobra",
+   "query": "Naja naja"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Forensic Medicine",
+   "section": "Thanatology and injuries",
+   "topic": "Common krait",
+   "query": "Bungarus caeruleus"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Forensic Medicine",
+   "section": "Thanatology and injuries",
+   "topic": "Russell's viper",
+   "query": "Daboia russelii"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Community Medicine",
+   "section": "Epidemiology and biostatistics",
+   "topic": "Epidemiological triad",
+   "query": "epidemiological triad"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Community Medicine",
+   "section": "Epidemiology and biostatistics",
+   "topic": "Demographic transition",
+   "query": "demographic transition model"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Community Medicine",
+   "section": "Epidemiology and biostatistics",
+   "topic": "Population pyramid",
+   "query": "population pyramid India"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Community Medicine",
+   "section": "Epidemiology and biostatistics",
+   "topic": "Normal distribution",
+   "query": "normal distribution curve standard deviation"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Community Medicine",
+   "section": "Epidemiology and biostatistics",
+   "topic": "ROC curve",
+   "query": "ROC curve"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Community Medicine",
+   "section": "Epidemiology and biostatistics",
+   "topic": "Study designs",
+   "query": "cohort case control study design"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Community Medicine",
+   "section": "Epidemiology and biostatistics",
+   "topic": "Levels of prevention",
+   "query": "levels of prevention"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Community Medicine",
+   "section": "Epidemiology and biostatistics",
+   "topic": "Growth chart",
+   "query": "WHO growth chart"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Community Medicine",
+   "section": "Epidemiology and biostatistics",
+   "topic": "Epidemic curve",
+   "query": "epidemic curve"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Community Medicine",
+   "section": "Vectors and public health",
+   "topic": "Anopheles mosquito",
+   "query": "Anopheles mosquito"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Community Medicine",
+   "section": "Vectors and public health",
+   "topic": "Aedes mosquito",
+   "query": "Aedes aegypti"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Community Medicine",
+   "section": "Vectors and public health",
+   "topic": "Culex mosquito",
+   "query": "Culex mosquito"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Community Medicine",
+   "section": "Vectors and public health",
+   "topic": "Sandfly",
+   "query": "Phlebotomus sandfly"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Community Medicine",
+   "section": "Vectors and public health",
+   "topic": "Vaccine vial monitor",
+   "query": "vaccine vial monitor"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Community Medicine",
+   "section": "Vectors and public health",
+   "topic": "Cold chain",
+   "query": "vaccine cold chain refrigerator"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Community Medicine",
+   "section": "Vectors and public health",
+   "topic": "ORS",
+   "query": "oral rehydration salts"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Community Medicine",
+   "section": "Vectors and public health",
+   "topic": "MUAC tape",
+   "query": "MUAC tape malnutrition"
+  },
+  {
+   "kind": "radiology",
+   "subject": "Medicine",
+   "section": "ECG and imaging",
+   "topic": "ECG: ST-elevation myocardial infarction",
+   "query": "ECG ST elevation myocardial infarction"
+  },
+  {
+   "kind": "radiology",
+   "subject": "Medicine",
+   "section": "ECG and imaging",
+   "topic": "ECG: atrial fibrillation",
+   "query": "ECG atrial fibrillation"
+  },
+  {
+   "kind": "radiology",
+   "subject": "Medicine",
+   "section": "ECG and imaging",
+   "topic": "ECG: complete heart block",
+   "query": "ECG third degree heart block"
+  },
+  {
+   "kind": "radiology",
+   "subject": "Medicine",
+   "section": "ECG and imaging",
+   "topic": "ECG: ventricular tachycardia",
+   "query": "ECG ventricular tachycardia"
+  },
+  {
+   "kind": "radiology",
+   "subject": "Medicine",
+   "section": "ECG and imaging",
+   "topic": "ECG: hyperkalaemia",
+   "query": "ECG hyperkalemia"
+  },
+  {
+   "kind": "radiology",
+   "subject": "Medicine",
+   "section": "ECG and imaging",
+   "topic": "Chest X-ray: pulmonary oedema",
+   "query": "pulmonary edema chest x-ray"
+  },
+  {
+   "kind": "radiology",
+   "subject": "Medicine",
+   "section": "ECG and imaging",
+   "topic": "CT: ischaemic stroke",
+   "query": "ischemic stroke CT"
+  },
+  {
+   "kind": "radiology",
+   "subject": "Medicine",
+   "section": "ECG and imaging",
+   "topic": "CT: intracerebral haemorrhage",
+   "query": "intracerebral hemorrhage CT"
+  },
+  {
+   "kind": "radiology",
+   "subject": "Medicine",
+   "section": "ECG and imaging",
+   "topic": "MRI: multiple sclerosis",
+   "query": "multiple sclerosis MRI"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Surgery",
+   "section": "Common surgical conditions",
+   "topic": "Inguinal hernia",
+   "query": "inguinal hernia"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Surgery",
+   "section": "Common surgical conditions",
+   "topic": "Varicose veins",
+   "query": "varicose veins leg"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Surgery",
+   "section": "Common surgical conditions",
+   "topic": "Venous ulcer",
+   "query": "venous ulcer"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Surgery",
+   "section": "Common surgical conditions",
+   "topic": "Hydrocele",
+   "query": "hydrocele"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Surgery",
+   "section": "Common surgical conditions",
+   "topic": "Lipoma",
+   "query": "lipoma swelling"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Surgery",
+   "section": "Common surgical conditions",
+   "topic": "Sebaceous cyst",
+   "query": "sebaceous cyst"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Surgery",
+   "section": "Common surgical conditions",
+   "topic": "Peau d'orange (breast carcinoma)",
+   "query": "peau d'orange breast"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Surgery",
+   "section": "Common surgical conditions",
+   "topic": "Gangrene",
+   "query": "gangrene foot"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Surgery",
+   "section": "Common surgical conditions",
+   "topic": "Pressure sore",
+   "query": "pressure ulcer"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Surgery",
+   "section": "Common surgical conditions",
+   "topic": "Keloid scar",
+   "query": "keloid scar"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Surgery",
+   "section": "Common surgical conditions",
+   "topic": "Thyroglossal cyst",
+   "query": "thyroglossal cyst"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Surgery",
+   "section": "Common surgical conditions",
+   "topic": "Rule of nines (burns)",
+   "query": "rule of nines burns"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Obstetrics & Gynaecology",
+   "section": "Obstetrics",
+   "topic": "Fetal presentations",
+   "query": "fetal presentation breech cephalic"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Obstetrics & Gynaecology",
+   "section": "Obstetrics",
+   "topic": "Mechanism of labour",
+   "query": "mechanism of labour cardinal movements"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Obstetrics & Gynaecology",
+   "section": "Obstetrics",
+   "topic": "Partograph",
+   "query": "partograph"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Obstetrics & Gynaecology",
+   "section": "Obstetrics",
+   "topic": "Placenta praevia",
+   "query": "placenta previa types"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Obstetrics & Gynaecology",
+   "section": "Obstetrics",
+   "topic": "Ectopic pregnancy sites",
+   "query": "ectopic pregnancy sites"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Obstetrics & Gynaecology",
+   "section": "Obstetrics",
+   "topic": "Fetal circulation",
+   "query": "fetal circulation"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Obstetrics & Gynaecology",
+   "section": "Obstetrics",
+   "topic": "Cardiotocography",
+   "query": "cardiotocography trace"
+  },
+  {
+   "kind": "radiology",
+   "subject": "Obstetrics & Gynaecology",
+   "section": "Gynaecology and imaging",
+   "topic": "Obstetric ultrasound",
+   "query": "obstetric ultrasound fetus"
+  },
+  {
+   "kind": "radiology",
+   "subject": "Obstetrics & Gynaecology",
+   "section": "Gynaecology and imaging",
+   "topic": "Polycystic ovary (ultrasound)",
+   "query": "polycystic ovary ultrasound"
+  },
+  {
+   "kind": "radiology",
+   "subject": "Obstetrics & Gynaecology",
+   "section": "Gynaecology and imaging",
+   "topic": "Uterine fibroid",
+   "query": "uterine fibroid ultrasound MRI"
+  },
+  {
+   "kind": "radiology",
+   "subject": "Obstetrics & Gynaecology",
+   "section": "Gynaecology and imaging",
+   "topic": "Hydatidiform mole (ultrasound)",
+   "query": "molar pregnancy ultrasound snowstorm"
+  },
+  {
+   "kind": "radiology",
+   "subject": "Obstetrics & Gynaecology",
+   "section": "Gynaecology and imaging",
+   "topic": "Pap smear",
+   "query": "Pap smear cytology"
+  },
+  {
+   "kind": "radiology",
+   "subject": "Obstetrics & Gynaecology",
+   "section": "Gynaecology and imaging",
+   "topic": "Hysterosalpingogram",
+   "query": "hysterosalpingogram"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Paediatrics",
+   "section": "Growth, newborn and cardiology",
+   "topic": "Neonatal jaundice (phototherapy)",
+   "query": "neonatal jaundice phototherapy"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Paediatrics",
+   "section": "Growth, newborn and cardiology",
+   "topic": "Hydrocephalus",
+   "query": "hydrocephalus infant"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Paediatrics",
+   "section": "Growth, newborn and cardiology",
+   "topic": "Moro reflex",
+   "query": "Moro reflex"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Paediatrics",
+   "section": "Growth, newborn and cardiology",
+   "topic": "Tetralogy of Fallot",
+   "query": "tetralogy of Fallot diagram"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Paediatrics",
+   "section": "Growth, newborn and cardiology",
+   "topic": "Congenital talipes equinovarus",
+   "query": "clubfoot"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Paediatrics",
+   "section": "Growth, newborn and cardiology",
+   "topic": "Mumps",
+   "query": "mumps parotid swelling child"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Paediatrics",
+   "section": "Growth, newborn and cardiology",
+   "topic": "Hand, foot and mouth disease",
+   "query": "hand foot mouth disease"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Ophthalmology",
+   "section": "Anterior segment",
+   "topic": "Cataract",
+   "query": "cataract eye"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Ophthalmology",
+   "section": "Anterior segment",
+   "topic": "Pterygium",
+   "query": "pterygium"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Ophthalmology",
+   "section": "Anterior segment",
+   "topic": "Conjunctivitis",
+   "query": "conjunctivitis eye"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Ophthalmology",
+   "section": "Anterior segment",
+   "topic": "Corneal ulcer",
+   "query": "corneal ulcer"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Ophthalmology",
+   "section": "Anterior segment",
+   "topic": "Trachoma",
+   "query": "trachoma eyelid"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Ophthalmology",
+   "section": "Anterior segment",
+   "topic": "Hyphaema",
+   "query": "hyphema"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Ophthalmology",
+   "section": "Anterior segment",
+   "topic": "Chalazion",
+   "query": "chalazion"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Ophthalmology",
+   "section": "Anterior segment",
+   "topic": "Leukocoria (retinoblastoma)",
+   "query": "leukocoria retinoblastoma"
+  },
+  {
+   "kind": "radiology",
+   "subject": "Ophthalmology",
+   "section": "Fundus",
+   "topic": "Normal fundus",
+   "query": "fundus photograph normal"
+  },
+  {
+   "kind": "radiology",
+   "subject": "Ophthalmology",
+   "section": "Fundus",
+   "topic": "Diabetic retinopathy",
+   "query": "diabetic retinopathy fundus"
+  },
+  {
+   "kind": "radiology",
+   "subject": "Ophthalmology",
+   "section": "Fundus",
+   "topic": "Hypertensive retinopathy",
+   "query": "hypertensive retinopathy fundus"
+  },
+  {
+   "kind": "radiology",
+   "subject": "Ophthalmology",
+   "section": "Fundus",
+   "topic": "Glaucomatous cupping",
+   "query": "glaucoma optic disc cupping"
+  },
+  {
+   "kind": "radiology",
+   "subject": "Ophthalmology",
+   "section": "Fundus",
+   "topic": "Papilloedema",
+   "query": "papilledema fundus"
+  },
+  {
+   "kind": "radiology",
+   "subject": "Ophthalmology",
+   "section": "Fundus",
+   "topic": "Retinal detachment",
+   "query": "retinal detachment fundus"
+  },
+  {
+   "kind": "radiology",
+   "subject": "Ophthalmology",
+   "section": "Fundus",
+   "topic": "Central retinal artery occlusion",
+   "query": "central retinal artery occlusion cherry red spot"
+  },
+  {
+   "kind": "clinical",
+   "subject": "ENT",
+   "section": "Ear, nose and throat",
+   "topic": "Normal tympanic membrane",
+   "query": "tympanic membrane normal otoscopy"
+  },
+  {
+   "kind": "clinical",
+   "subject": "ENT",
+   "section": "Ear, nose and throat",
+   "topic": "Acute otitis media",
+   "query": "acute otitis media otoscopy"
+  },
+  {
+   "kind": "clinical",
+   "subject": "ENT",
+   "section": "Ear, nose and throat",
+   "topic": "Perforated tympanic membrane",
+   "query": "tympanic membrane perforation"
+  },
+  {
+   "kind": "clinical",
+   "subject": "ENT",
+   "section": "Ear, nose and throat",
+   "topic": "Cholesteatoma",
+   "query": "cholesteatoma"
+  },
+  {
+   "kind": "clinical",
+   "subject": "ENT",
+   "section": "Ear, nose and throat",
+   "topic": "Tonsillitis",
+   "query": "tonsillitis"
+  },
+  {
+   "kind": "clinical",
+   "subject": "ENT",
+   "section": "Ear, nose and throat",
+   "topic": "Nasal polyp",
+   "query": "nasal polyp"
+  },
+  {
+   "kind": "clinical",
+   "subject": "ENT",
+   "section": "Ear, nose and throat",
+   "topic": "Vocal cords (laryngoscopy)",
+   "query": "vocal cords laryngoscopy"
+  },
+  {
+   "kind": "clinical",
+   "subject": "ENT",
+   "section": "Ear, nose and throat",
+   "topic": "Tracheostomy",
+   "query": "tracheostomy tube"
+  },
+  {
+   "kind": "clinical",
+   "subject": "ENT",
+   "section": "Ear, nose and throat",
+   "topic": "Audiogram",
+   "query": "audiogram hearing loss"
+  },
+  {
+   "kind": "radiology",
+   "subject": "Orthopaedics",
+   "section": "Fractures and bone disease",
+   "topic": "Supracondylar fracture of humerus",
+   "query": "supracondylar fracture humerus x-ray"
+  },
+  {
+   "kind": "radiology",
+   "subject": "Orthopaedics",
+   "section": "Fractures and bone disease",
+   "topic": "Shoulder dislocation",
+   "query": "shoulder dislocation x-ray"
+  },
+  {
+   "kind": "radiology",
+   "subject": "Orthopaedics",
+   "section": "Fractures and bone disease",
+   "topic": "Osteoarthritis of knee",
+   "query": "osteoarthritis knee x-ray"
+  },
+  {
+   "kind": "radiology",
+   "subject": "Orthopaedics",
+   "section": "Fractures and bone disease",
+   "topic": "Scoliosis",
+   "query": "scoliosis x-ray"
+  },
+  {
+   "kind": "radiology",
+   "subject": "Orthopaedics",
+   "section": "Fractures and bone disease",
+   "topic": "Pott's spine",
+   "query": "spinal tuberculosis"
+  },
+  {
+   "kind": "radiology",
+   "subject": "Orthopaedics",
+   "section": "Fractures and bone disease",
+   "topic": "Monteggia fracture",
+   "query": "Monteggia fracture"
+  },
+  {
+   "kind": "radiology",
+   "subject": "Orthopaedics",
+   "section": "Fractures and bone disease",
+   "topic": "Scaphoid fracture",
+   "query": "scaphoid fracture x-ray"
+  },
+  {
+   "kind": "radiology",
+   "subject": "Orthopaedics",
+   "section": "Fractures and bone disease",
+   "topic": "Osteoporotic vertebral fracture",
+   "query": "vertebral compression fracture x-ray"
+  },
+  {
+   "kind": "radiology",
+   "subject": "Orthopaedics",
+   "section": "Fractures and bone disease",
+   "topic": "Bone tumour: osteochondroma",
+   "query": "osteochondroma x-ray"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Dermatology",
+   "section": "More skin conditions",
+   "topic": "Acne vulgaris",
+   "query": "acne vulgaris"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Dermatology",
+   "section": "More skin conditions",
+   "topic": "Atopic eczema",
+   "query": "atopic dermatitis"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Dermatology",
+   "section": "More skin conditions",
+   "topic": "Urticaria",
+   "query": "urticaria"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Dermatology",
+   "section": "More skin conditions",
+   "topic": "Melasma",
+   "query": "melasma"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Dermatology",
+   "section": "More skin conditions",
+   "topic": "Alopecia areata",
+   "query": "alopecia areata"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Dermatology",
+   "section": "More skin conditions",
+   "topic": "Common warts",
+   "query": "verruca vulgaris"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Dermatology",
+   "section": "More skin conditions",
+   "topic": "Molluscum contagiosum",
+   "query": "molluscum contagiosum"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Dermatology",
+   "section": "More skin conditions",
+   "topic": "Pityriasis versicolor",
+   "query": "pityriasis versicolor"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Dermatology",
+   "section": "More skin conditions",
+   "topic": "Herpes labialis",
+   "query": "herpes labialis"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Psychiatry",
+   "section": "Neurobiology",
+   "topic": "Dopamine pathways",
+   "query": "dopamine pathways brain"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Psychiatry",
+   "section": "Neurobiology",
+   "topic": "Serotonin synapse and SSRIs",
+   "query": "serotonin synapse SSRI"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Psychiatry",
+   "section": "Neurobiology",
+   "topic": "Alzheimer disease brain atrophy",
+   "query": "Alzheimer brain atrophy"
+  },
+  {
+   "kind": "diagram",
+   "subject": "Psychiatry",
+   "section": "Neurobiology",
+   "topic": "Maslow's hierarchy",
+   "query": "Maslow hierarchy of needs"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Anaesthesia",
+   "section": "Airway and equipment",
+   "topic": "Laryngoscope",
+   "query": "laryngoscope Macintosh"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Anaesthesia",
+   "section": "Airway and equipment",
+   "topic": "Endotracheal tube",
+   "query": "endotracheal tube"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Anaesthesia",
+   "section": "Airway and equipment",
+   "topic": "Laryngeal mask airway",
+   "query": "laryngeal mask airway"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Anaesthesia",
+   "section": "Airway and equipment",
+   "topic": "Bag-valve-mask",
+   "query": "bag valve mask"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Anaesthesia",
+   "section": "Airway and equipment",
+   "topic": "Mallampati classification",
+   "query": "Mallampati classification"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Anaesthesia",
+   "section": "Airway and equipment",
+   "topic": "Spinal anaesthesia",
+   "query": "spinal anaesthesia needle"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Anaesthesia",
+   "section": "Airway and equipment",
+   "topic": "Capnography",
+   "query": "capnography waveform"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Anaesthesia",
+   "section": "Airway and equipment",
+   "topic": "Anaesthesia machine",
+   "query": "anaesthesia machine"
+  },
+  {
+   "kind": "clinical",
+   "subject": "Anaesthesia",
+   "section": "Airway and equipment",
+   "topic": "Pulse oximeter",
+   "query": "pulse oximeter"
+  }
+ ]
+}

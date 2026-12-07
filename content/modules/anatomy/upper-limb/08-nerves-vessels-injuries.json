@@ -1,0 +1,154 @@
+{
+ "name": "Nerves, vessels and nerve injuries of the upper limb",
+ "sources": [
+  {"title": "Median nerve – Wikipedia", "url": "https://en.wikipedia.org/wiki/Median_nerve", "licence": "CC BY-SA 4.0"},
+  {"title": "Ulnar nerve – Wikipedia", "url": "https://en.wikipedia.org/wiki/Ulnar_nerve", "licence": "CC BY-SA 4.0"},
+  {"title": "Radial nerve – Wikipedia", "url": "https://en.wikipedia.org/wiki/Radial_nerve", "licence": "CC BY-SA 4.0"},
+  {"title": "Axillary nerve – Wikipedia", "url": "https://en.wikipedia.org/wiki/Axillary_nerve", "licence": "CC BY-SA 4.0"},
+  {"title": "Musculocutaneous nerve – Wikipedia", "url": "https://en.wikipedia.org/wiki/Musculocutaneous_nerve", "licence": "CC BY-SA 4.0"},
+  {"title": "Long thoracic nerve – Wikipedia", "url": "https://en.wikipedia.org/wiki/Long_thoracic_nerve", "licence": "CC BY-SA 4.0"},
+  {"title": "Dermatome (anatomy) – Wikipedia", "url": "https://en.wikipedia.org/wiki/Dermatome_(anatomy)", "licence": "CC BY-SA 4.0"},
+  {"title": "Cephalic vein – Wikipedia", "url": "https://en.wikipedia.org/wiki/Cephalic_vein", "licence": "CC BY-SA 4.0"},
+  {"title": "Basilic vein – Wikipedia", "url": "https://en.wikipedia.org/wiki/Basilic_vein", "licence": "CC BY-SA 4.0"},
+  {"title": "Median cubital vein – Wikipedia", "url": "https://en.wikipedia.org/wiki/Median_cubital_vein", "licence": "CC BY-SA 4.0"},
+  {"title": "Axillary lymph nodes – Wikipedia", "url": "https://en.wikipedia.org/wiki/Axillary_lymph_nodes", "licence": "CC BY-SA 4.0"},
+  {"title": "Supratrochlear lymph nodes – Wikipedia", "url": "https://en.wikipedia.org/wiki/Supratrochlear_lymph_nodes", "licence": "CC BY-SA 4.0"},
+  {"title": "Wrist drop – Wikipedia", "url": "https://en.wikipedia.org/wiki/Wrist_drop", "licence": "CC BY-SA 4.0"},
+  {"title": "Ulnar claw – Wikipedia", "url": "https://en.wikipedia.org/wiki/Ulnar_claw", "licence": "CC BY-SA 4.0"},
+  {"title": "Ape hand deformity – Wikipedia", "url": "https://en.wikipedia.org/wiki/Ape_hand_deformity", "licence": "CC BY-SA 4.0"},
+  {"title": "Hand of benediction – Wikipedia", "url": "https://en.wikipedia.org/wiki/Hand_of_benediction", "licence": "CC BY-SA 4.0"},
+  {"title": "Winged scapula – Wikipedia", "url": "https://en.wikipedia.org/wiki/Winged_scapula", "licence": "CC BY-SA 4.0"},
+  {"title": "Froment sign – Wikipedia", "url": "https://en.wikipedia.org/wiki/Froment%27s_sign", "licence": "CC BY-SA 4.0"}
+ ],
+ "blocks": [
+  {
+   "kind": "text",
+   "title": "In simple words",
+   "body": "Five main nerves leave the brachial plexus to work the upper limb, and each one moves a particular group of muscles and feels a particular patch of skin. When one of them is damaged, the hand or shoulder takes up a typical posture, so the deformity itself tells you which nerve is injured. The veins seen under the skin of the arm and the lymph nodes of the armpit drain the limb."
+  },
+  {
+   "kind": "text",
+   "title": "Median, ulnar and musculocutaneous nerves",
+   "body": "- **Median nerve** (lateral and medial cords): runs with the brachial artery, then passes between the heads of **pronator teres**, then through the **carpal tunnel**. It supplies the forearm flexors except flexor carpi ulnaris and the medial half of flexor digitorum profundus, the **thenar muscles** and the **lateral two lumbricals**; skin of the palmar lateral three and a half digits.\n- **Ulnar nerve** (medial cord, C8–T1): passes **behind the medial epicondyle**, between the heads of flexor carpi ulnaris, and enters the hand superficial to the flexor retinaculum. It supplies flexor carpi ulnaris, the medial half of profundus and most intrinsic hand muscles; skin of the medial one and a half digits.\n- **Musculocutaneous nerve** (lateral cord, C5–C7): pierces **coracobrachialis**, supplies coracobrachialis, biceps and brachialis, and continues as the **lateral cutaneous nerve of the forearm**."
+  },
+  {
+   "kind": "text",
+   "title": "Radial and axillary nerves",
+   "body": "Both arise from the **posterior cord**.\n\n- **Radial nerve** (C5–T1): leaves the axilla behind the axillary artery and winds round the back of the humerus in the **radial (spiral) groove** with the profunda brachii artery. It divides in front of the lateral epicondyle into a **superficial branch** (sensory, to the lateral part of the dorsum of the hand) and a **deep branch**, which passes through supinator to become the **posterior interosseous nerve**. It supplies triceps, anconeus, brachioradialis and all the extensors of the wrist and fingers.\n- **Axillary nerve** (C5, C6): passes through the **quadrangular space** with the posterior circumflex humeral artery, round the **surgical neck of the humerus**. It supplies **deltoid** and **teres minor** and, through the upper lateral cutaneous nerve of the arm, the skin over the lower deltoid (**regimental badge area**)."
+  },
+  {
+   "kind": "image",
+   "file": "img/radial-axillary-nerves.png",
+   "caption": "Posterior view of the right upper limb showing the suprascapular, axillary and radial nerves.",
+   "credit": "Henry Vandyke Carter, Gray's Anatomy (1918) · Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gray818.png",
+   "annotations": [
+    {"x": 52.1, "y": 18.8, "label": "Axillary nerve", "note": "Winds round the surgical neck of the humerus, so it is at risk in fractures here and in shoulder dislocation."},
+    {"x": 56.5, "y": 40.0, "label": "Radial nerve", "note": "Lies against the shaft of the humerus; a mid-shaft fracture can cause wrist drop."},
+    {"x": 62.8, "y": 59.8, "label": "Deep branch of radial nerve", "note": "Becomes the posterior interosseous nerve, motor to the finger and thumb extensors."},
+    {"x": 32.1, "y": 5.6, "label": "Suprascapular nerve", "note": "Supplies supraspinatus and infraspinatus."},
+    {"x": 28.0, "y": 15.6, "label": "Infraspinatus", "note": "Lateral rotator of the shoulder supplied by the suprascapular nerve."}
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Cutaneous supply and dermatomes",
+   "body": "A **dermatome** is the area of skin supplied by one spinal nerve; in the limbs the dermatomes run lengthwise as strips. Useful landmarks:\n\n- **C4:** tip of the shoulder.\n- **C5:** lateral side of the arm, just above the elbow.\n- **C6:** thumb.\n- **C7:** middle finger.\n- **C8:** little finger.\n- **T1:** medial side of the elbow and forearm.\n- **T2:** axilla.\n\nA dermatome is different from the territory of a named peripheral nerve. For example, the little finger is C8 by dermatome but is supplied by the **ulnar nerve**; the skin over the lower deltoid is supplied by the **axillary nerve**; the lateral forearm by the **musculocutaneous nerve**. Root lesions give dermatomal loss, nerve injuries give loss in the nerve's own area."
+  },
+  {
+   "kind": "image",
+   "file": "img/cutaneous-nerves-upper-limb.png",
+   "caption": "Cutaneous nerve territories of the right upper limb, anterior and posterior views.",
+   "credit": "After Henry Vandyke Carter, Gray's Anatomy (1918) · Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gray812and814.svg",
+   "annotations": [
+    {"x": 26.6, "y": 20.5, "label": "Axillary nerve area", "note": "Regimental badge area; test sensation here when the axillary nerve may be injured."},
+    {"x": 20.8, "y": 58.8, "label": "Lateral cutaneous nerve of forearm", "note": "Terminal sensory branch of the musculocutaneous nerve."},
+    {"x": 28.6, "y": 50.4, "label": "Medial cutaneous nerve of forearm", "note": "Direct branch of the medial cord (C8, T1) to the medial forearm."},
+    {"x": 15.6, "y": 83.9, "label": "Median nerve area", "note": "Palmar skin of the lateral three and a half digits; numb in carpal tunnel syndrome."},
+    {"x": 22.1, "y": 78.2, "label": "Ulnar nerve area", "note": "Medial side of the palm and the medial one and a half digits."},
+    {"x": 77.1, "y": 76.6, "label": "Superficial branch of radial nerve", "note": "Lateral part of the dorsum of the hand; sensory loss here accompanies a high radial nerve injury."},
+    {"x": 64.6, "y": 39.9, "label": "Posterior cutaneous branches of radial nerve", "note": "The radial nerve supplies the skin on the back of the arm and forearm."}
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Superficial veins and lymphatic drainage",
+   "body": "The superficial veins begin in the **dorsal venous network** of the hand.\n\n- **Cephalic vein:** starts on the lateral side at the anatomical snuffbox, ascends laterally, runs in the **deltopectoral groove** and ends in the axillary vein.\n- **Basilic vein:** starts on the medial side, ascends medially, **pierces the deep fascia** about the middle of the arm and, joining the brachial veins, becomes the axillary vein.\n- **Median cubital vein:** runs obliquely from the cephalic to the basilic vein in front of the elbow, superficial to the **bicipital aponeurosis**. It is preferred for venepuncture.\n\n**Lymph:** most vessels of the limb end in the **lateral group of axillary nodes**. Some vessels from the medial side first pass through the **supratrochlear nodes** above the medial epicondyle; those along the cephalic vein reach the infraclavicular (deltopectoral) nodes. All drain finally to the apical nodes."
+  },
+  {
+   "kind": "image",
+   "file": "img/superficial-veins-upper-limb.png",
+   "caption": "Superficial veins on the front of the right upper limb, with the cutaneous nerves that accompany them.",
+   "credit": "Henry Vandyke Carter, Gray's Anatomy (1918) · Public domain",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gray574.png",
+   "annotations": [
+    {"x": 39.8, "y": 38.6, "label": "Cephalic vein", "note": "Runs up the lateral side to the deltopectoral groove before joining the axillary vein."},
+    {"x": 64.1, "y": 39.6, "label": "Basilic vein", "note": "Medial vein that pierces the deep fascia in the arm and continues as the axillary vein."},
+    {"x": 53.4, "y": 50.9, "label": "Median cubital vein", "note": "Links the cephalic and basilic veins; the usual site for drawing blood."},
+    {"x": 56.2, "y": 47.9, "label": "Brachial artery", "note": "Lies deep to the median cubital vein, separated from it by the bicipital aponeurosis."},
+    {"x": 42.6, "y": 52.5, "label": "Lateral cutaneous nerve of forearm", "note": "Continuation of the musculocutaneous nerve, running near the cephalic vein."},
+    {"x": 53.4, "y": 65.0, "label": "Median vein of forearm", "note": "Drains the front of the forearm into the veins at the elbow."}
+   ]
+  },
+  {
+   "kind": "text",
+   "title": "Clinical correlation",
+   "body": "Each nerve gives a named deformity.\n\n- **Wrist drop – radial nerve:** the wrist and fingers cannot be extended and the hand hangs flexed. Causes: fracture of the humeral shaft, crutch palsy, Saturday night palsy.\n- **Claw hand – ulnar nerve:** hyperextension at the metacarpophalangeal joints and flexion at the interphalangeal joints of the **ring and little fingers**, from paralysis of the medial lumbricals and interossei. Clawing is less marked in a high lesion (**ulnar paradox**).\n- **Ape-thumb deformity – median nerve:** thenar wasting; the thumb lies adducted in the plane of the palm and cannot be opposed.\n- **Hand of benediction – high median nerve lesion:** on trying to make a fist, the index finger (classically also the middle finger) stays straight.\n- **Winged scapula – long thoracic nerve (C5–C7):** paralysis of **serratus anterior**; the medial border of the scapula stands out when the patient pushes against a wall."
+  },
+  {
+   "kind": "text",
+   "title": "How to test each nerve",
+   "body": "- **Radial:** ask the patient to extend the wrist and the fingers against resistance.\n- **Ulnar:** grip a card between extended fingers (palmar interossei) and spread the fingers against resistance (dorsal interossei). **Froment's sign:** when a sheet of paper is pinched between thumb and index finger and pulled, the thumb flexes at its interphalangeal joint because adductor pollicis is weak.\n- **Median:** test abduction and opposition of the thumb; ask the patient to make a fist and watch the index finger.\n- **Axillary:** abduction of the shoulder against resistance and sensation over the regimental badge area.\n- **Musculocutaneous:** flexion of the elbow with the forearm supinated; sensation on the lateral forearm.\n- **Long thoracic:** push against a wall with both hands and look for winging."
+  },
+  {
+   "kind": "text",
+   "title": "High-yield points",
+   "body": "- **Radial nerve** = extensor nerve; injury in the spiral groove gives **wrist drop**.\n- **Ulnar nerve** behind the medial epicondyle; injury gives **claw hand** of the ring and little fingers and a positive **Froment's sign**.\n- **Median nerve** injury: **ape-thumb deformity**, loss of opposition and sensory loss over the lateral three and a half digits.\n- **Axillary nerve** runs through the quadrangular space round the surgical neck of the humerus; supplies deltoid and teres minor.\n- **Musculocutaneous nerve** pierces coracobrachialis and ends as the lateral cutaneous nerve of the forearm.\n- **Winged scapula** = long thoracic nerve = serratus anterior.\n- Dermatomes: **C6 thumb, C7 middle finger, C8 little finger**.\n- **Median cubital vein** for venepuncture; the cephalic vein lies in the deltopectoral groove; lymph of the limb goes mainly to the **lateral axillary nodes**."
+  },
+  {
+   "kind": "qa",
+   "type": "mcq",
+   "q": "A patient with a fracture of the mid-shaft of the humerus cannot extend the wrist or the fingers. Which nerve is injured?",
+   "options": ["Median nerve", "Radial nerve", "Ulnar nerve", "Musculocutaneous nerve"],
+   "answer": 1,
+   "explain": "The radial nerve lies in the radial groove on the back of the humeral shaft and supplies the extensors of the wrist and fingers; its injury produces wrist drop."
+  },
+  {
+   "kind": "qa",
+   "type": "mcq",
+   "q": "Winging of the scapula on pushing against a wall is due to paralysis of which muscle and nerve?",
+   "options": ["Trapezius – axillary nerve", "Deltoid – axillary nerve", "Rhomboids – suprascapular nerve", "Serratus anterior – long thoracic nerve"],
+   "answer": 3,
+   "explain": "Serratus anterior holds the scapula against the chest wall and is supplied by the long thoracic nerve (C5–C7). When it is paralysed the medial border lifts off the ribs."
+  },
+  {
+   "kind": "qa",
+   "type": "mcq",
+   "q": "Which statement about the superficial veins of the upper limb is correct?",
+   "options": ["The cephalic vein runs in the deltopectoral groove and ends in the axillary vein", "The basilic vein ascends along the lateral side of the forearm", "The median cubital vein lies deep to the bicipital aponeurosis", "The cephalic vein begins on the medial side of the dorsal venous network"],
+   "answer": 0,
+   "explain": "The cephalic vein is the lateral vein and passes through the deltopectoral groove to the axillary vein. The basilic vein is medial, and the median cubital vein is superficial to the bicipital aponeurosis."
+  },
+  {
+   "kind": "qa",
+   "type": "mcq",
+   "q": "Froment's sign is positive when which muscle is weak?",
+   "options": ["Flexor pollicis longus", "Opponens pollicis", "Adductor pollicis", "Abductor pollicis brevis"],
+   "answer": 2,
+   "explain": "Adductor pollicis is supplied by the ulnar nerve. When it is weak the patient holds the paper by flexing the thumb tip with flexor pollicis longus, which is supplied by the median nerve."
+  },
+  {
+   "kind": "qa",
+   "type": "short",
+   "q": "Describe claw hand in an ulnar nerve lesion and explain why it occurs.",
+   "a": "The ring and little fingers are hyperextended at the metacarpophalangeal joints and flexed at the interphalangeal joints. The medial two lumbricals and the interossei are paralysed, so the long extensors act unopposed at the MCP joints while the long flexors bend the IP joints."
+  },
+  {
+   "kind": "qa",
+   "type": "short",
+   "q": "Why is the median cubital vein preferred for venepuncture?",
+   "a": "It is large, superficial and usually easy to see in front of the elbow, where it connects the cephalic and basilic veins. The bicipital aponeurosis lies deep to it and separates it from the brachial artery and median nerve."
+  }
+ ]
+}

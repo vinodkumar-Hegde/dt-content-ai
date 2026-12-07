@@ -1,0 +1,46 @@
+
+=== Answering real exam questions
+$ /Users/vinod/.venv-vllm-metal/bin/python /Users/vinod/Desktop/VI/brain/tools/mlx_eval.py --model mlx-community/Qwen2.5-7B-Instruct-4bit --data /Users/vinod/Desktop/VI/brain/finetune/runs/4/questions.json
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 9 files:  11%|█         | 1/9 [00:00<00:04,  1.83it/s]Fetching 9 files:  22%|██▏       | 2/9 [00:00<00:02,  3.21it/s]Fetching 9 files:  67%|██████▋   | 6/9 [00:00<00:00,  7.99it/s]Fetching 9 files:  89%|████████▉ | 8/9 [00:01<00:00,  6.64it/s]Fetching 9 files: 100%|██████████| 9/9 [09:01<00:00, 109.42s/it]Fetching 9 files: 100%|██████████| 9/9 [09:01<00:00, 60.19s/it]
+{"progress": 5}
+{"progress": 10}
+{"progress": 15}
+{"progress": 20}
+{"progress": 25}
+{"progress": 30}
+{"progress": 35}
+{"progress": 40}
+{"progress": 45}
+{"progress": 50}
+{"progress": 55}
+{"progress": 60}
+{"progress": 65}
+{"progress": 70}
+{"progress": 75}
+{"progress": 80}
+{"progress": 85}
+{"progress": 90}
+{"progress": 95}
+{"progress": 100}
+{"progress": 105}
+{"progress": 110}
+{"progress": 115}
+{"progress": 120}
+{"progress": 125}
+{"progress": 130}
+{"progress": 135}
+{"progress": 140}
+{"progress": 145}
+{"progress": 150}
+{"progress": 155}
+{"progress": 160}
+{"progress": 165}
+{"progress": 170}
+{"progress": 175}
+{"progress": 180}
+{"progress": 185}
+{"progress": 190}
+{"progress": 195}
+{"progress": 200}
+{"result":{"n": 200, "correct": 114, "accuracy": 57.0, "secs": 138.5, "by_subject": {"Medicine": [20, 8], "Paediatrics": [28, 19], "Surgery": [14, 8], "Obstetrics & Gynaecology": [22, 11], "Forensic Medicine": [6, 2], "Physiology": [13, 9], "Anatomy": [16, 8], "Pharmacology": [29, 16], "Community Medicine": [11, 5], "Biochemistry": [11, 8], "Pathology": [8, 7], "Anaesthesia": [2, 1], "Microbiology": [6, 3], "Radiology": [3, 2], "Ophthalmology": [4, 2], "Dermatology": [2, 2], "Orthopaedics": [2, 2], "ENT": [3, 1]}}}

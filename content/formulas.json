@@ -1,0 +1,726 @@
+{
+ "note": "Standard textbook formulas written for this project. Have faculty verify each before students rely on it. MBBS-level only; PG-level formulas are in formulas_pg.json.",
+ "formulas": [
+  {
+   "subject": "Physiology",
+   "name": "Cardiac output",
+   "formula": "CO = SV × HR",
+   "where": [
+    "CO: cardiac output (L/min)",
+    "SV: stroke volume (mL)",
+    "HR: heart rate (beats/min)"
+   ],
+   "normal": "About 5 L/min at rest",
+   "example": "70 mL × 72/min = 5040 mL/min ≈ 5 L/min",
+   "say": "Cardiac output is stroke volume multiplied by heart rate.",
+   "note": "",
+   "keywords": "cardiac output stroke volume heart rate"
+  },
+  {
+   "subject": "Physiology",
+   "name": "Mean arterial pressure",
+   "formula": "MAP = DBP + ⅓ (SBP − DBP)",
+   "where": [
+    "SBP: systolic pressure",
+    "DBP: diastolic pressure",
+    "SBP − DBP: pulse pressure"
+   ],
+   "normal": "70–100 mmHg",
+   "example": "BP 120/80: 80 + ⅓ × 40 ≈ 93 mmHg",
+   "say": "Mean arterial pressure is the diastolic pressure plus one third of the pulse pressure.",
+   "note": "Diastole lasts about twice as long as systole, so MAP lies nearer the diastolic value.",
+   "keywords": "mean arterial pressure map blood pressure pulse pressure"
+  },
+  {
+   "subject": "Physiology",
+   "name": "Fick principle (cardiac output)",
+   "formula": "CO = VO₂ ÷ (CaO₂ − CvO₂)",
+   "where": [
+    "VO₂: oxygen consumption (mL/min)",
+    "CaO₂: arterial O₂ content (mL/L)",
+    "CvO₂: mixed venous O₂ content (mL/L)"
+   ],
+   "normal": "",
+   "example": "250 ÷ (200 − 150) = 5 L/min",
+   "say": "By the Fick principle, cardiac output is oxygen consumption divided by the arteriovenous oxygen difference.",
+   "note": "",
+   "keywords": "fick principle oxygen consumption arteriovenous"
+  },
+  {
+   "subject": "Physiology",
+   "name": "Ejection fraction",
+   "formula": "EF = (SV ÷ EDV) × 100",
+   "where": [
+    "SV: stroke volume = EDV − ESV",
+    "EDV: end-diastolic volume"
+   ],
+   "normal": "55–70%",
+   "example": "70 ÷ 120 × 100 ≈ 58%",
+   "say": "Ejection fraction is the stroke volume as a percentage of the end-diastolic volume.",
+   "note": "",
+   "keywords": "ejection fraction end diastolic volume"
+  },
+  {
+   "subject": "Physiology",
+   "name": "Poiseuille's law (flow)",
+   "formula": "Q = π ΔP r⁴ ÷ (8 η L)",
+   "where": [
+    "Q: flow",
+    "ΔP: pressure difference",
+    "r: radius",
+    "η: viscosity",
+    "L: length of vessel"
+   ],
+   "normal": "",
+   "example": "Halving the radius reduces flow to 1/16",
+   "say": "Flow is proportional to the fourth power of the radius, so small changes in vessel radius change flow greatly.",
+   "note": "Resistance R = 8ηL ÷ (πr⁴); arterioles are the main site of resistance.",
+   "keywords": "poiseuille resistance radius viscosity flow"
+  },
+  {
+   "subject": "Physiology",
+   "name": "Alveolar gas equation",
+   "formula": "PAO₂ = FiO₂ (Patm − PH₂O) − PaCO₂ ÷ R",
+   "where": [
+    "FiO₂: inspired O₂ fraction (0.21 in room air)",
+    "Patm: 760 mmHg at sea level",
+    "PH₂O: 47 mmHg",
+    "R: respiratory quotient, 0.8"
+   ],
+   "normal": "About 100 mmHg in room air",
+   "example": "0.21 × (760 − 47) − 40 ÷ 0.8 = 150 − 50 = 100 mmHg",
+   "say": "Alveolar oxygen tension is the inspired oxygen tension minus the arterial carbon dioxide tension divided by the respiratory quotient.",
+   "note": "",
+   "keywords": "alveolar gas equation pao2 oxygen"
+  },
+  {
+   "subject": "Physiology",
+   "name": "Alveolar–arterial (A–a) gradient",
+   "formula": "A–a gradient = PAO₂ − PaO₂",
+   "where": [
+    "PAO₂: alveolar O₂ (from the alveolar gas equation)",
+    "PaO₂: arterial O₂ (from blood gas)"
+   ],
+   "normal": "Normal ≈ (age ÷ 4) + 4 mmHg",
+   "example": "100 − 90 = 10 mmHg",
+   "say": "The A–a gradient is alveolar oxygen tension minus arterial oxygen tension.",
+   "note": "Normal gradient with hypoxaemia: hypoventilation or high altitude. Raised: V/Q mismatch, shunt, diffusion defect.",
+   "keywords": "a-a gradient alveolar arterial hypoxaemia"
+  },
+  {
+   "subject": "Physiology",
+   "name": "Alveolar ventilation",
+   "formula": "VA = (VT − VD) × RR",
+   "where": [
+    "VT: tidal volume",
+    "VD: dead space (≈150 mL)",
+    "RR: respiratory rate"
+   ],
+   "normal": "",
+   "example": "(500 − 150) × 12 = 4200 mL/min",
+   "say": "Alveolar ventilation is tidal volume minus dead space, multiplied by the respiratory rate.",
+   "note": "",
+   "keywords": "alveolar ventilation dead space tidal volume minute"
+  },
+  {
+   "subject": "Physiology",
+   "name": "Bohr equation (dead space)",
+   "formula": "VD ÷ VT = (PaCO₂ − PECO₂) ÷ PaCO₂",
+   "where": [
+    "PaCO₂: arterial CO₂",
+    "PECO₂: mixed expired CO₂"
+   ],
+   "normal": "0.2–0.35",
+   "example": "(40 − 28) ÷ 40 = 0.3",
+   "say": "The Bohr equation gives the fraction of each breath that is dead space.",
+   "note": "",
+   "keywords": "bohr dead space"
+  },
+  {
+   "subject": "Physiology",
+   "name": "Oxygen content of blood",
+   "formula": "CaO₂ = (1.34 × Hb × SaO₂) + (0.003 × PaO₂)",
+   "where": [
+    "Hb: haemoglobin (g/dL)",
+    "SaO₂: saturation as a fraction",
+    "PaO₂: mmHg"
+   ],
+   "normal": "About 20 mL O₂ per dL",
+   "example": "1.34 × 15 × 0.98 + 0.003 × 100 ≈ 20 mL/dL",
+   "say": "Almost all oxygen in blood is carried by haemoglobin; only a little is dissolved.",
+   "note": "",
+   "keywords": "oxygen content haemoglobin saturation"
+  },
+  {
+   "subject": "Physiology",
+   "name": "Renal clearance",
+   "formula": "C = (U × V) ÷ P",
+   "where": [
+    "U: urine concentration",
+    "V: urine flow rate",
+    "P: plasma concentration"
+   ],
+   "normal": "",
+   "example": "Inulin: (125 mg/mL × 1 mL/min) ÷ 1 mg/mL = 125 mL/min",
+   "say": "Clearance is the volume of plasma cleared of a substance per minute.",
+   "note": "Inulin clearance = GFR. PAH clearance = effective renal plasma flow.",
+   "keywords": "clearance gfr inulin pah"
+  },
+  {
+   "subject": "Physiology",
+   "name": "Filtration fraction",
+   "formula": "FF = GFR ÷ RPF",
+   "where": [
+    "GFR: glomerular filtration rate",
+    "RPF: renal plasma flow"
+   ],
+   "normal": "About 20%",
+   "example": "125 ÷ 625 = 0.20 (20%)",
+   "say": "Filtration fraction is the share of renal plasma flow that is filtered.",
+   "note": "",
+   "keywords": "filtration fraction renal plasma flow"
+  },
+  {
+   "subject": "Physiology",
+   "name": "Net filtration pressure (glomerulus)",
+   "formula": "NFP = PGC − PBS − πGC",
+   "where": [
+    "PGC: glomerular capillary hydrostatic pressure",
+    "PBS: Bowman's space pressure",
+    "πGC: glomerular oncotic pressure"
+   ],
+   "normal": "",
+   "example": "60 − 18 − 32 = 10 mmHg",
+   "say": "Net filtration pressure is the capillary hydrostatic pressure minus the pressures opposing filtration.",
+   "note": "",
+   "keywords": "starling forces net filtration pressure glomerular"
+  },
+  {
+   "subject": "Physiology",
+   "name": "Nernst equation",
+   "formula": "E = (61 ÷ z) × log (Cout ÷ Cin)  mV at 37 °C",
+   "where": [
+    "z: valence of the ion",
+    "Cout, Cin: concentrations outside and inside the cell"
+   ],
+   "normal": "",
+   "example": "K⁺: 61 × log (4 ÷ 140) ≈ −94 mV",
+   "say": "The Nernst equation gives the equilibrium potential of a single ion.",
+   "note": "",
+   "keywords": "nernst equilibrium potential membrane"
+  },
+  {
+   "subject": "Physiology",
+   "name": "Henderson–Hasselbalch equation",
+   "formula": "pH = 6.1 + log ( [HCO₃⁻] ÷ (0.03 × PaCO₂) )",
+   "where": [
+    "HCO₃⁻: mmol/L",
+    "PaCO₂: mmHg"
+   ],
+   "normal": "pH 7.35–7.45",
+   "example": "24 ÷ (0.03 × 40) = 20; log 20 = 1.3; pH = 7.4",
+   "say": "Blood pH depends on the ratio of bicarbonate to dissolved carbon dioxide, normally twenty to one.",
+   "note": "",
+   "keywords": "henderson hasselbalch acid base ph bicarbonate"
+  },
+  {
+   "subject": "Physiology",
+   "name": "Compliance",
+   "formula": "C = ΔV ÷ ΔP",
+   "where": [
+    "ΔV: change in volume",
+    "ΔP: change in pressure"
+   ],
+   "normal": "",
+   "example": "Lung: 200 mL per cm H₂O",
+   "say": "Compliance is the change in volume for a given change in pressure.",
+   "note": "Reduced in fibrosis and pulmonary oedema; increased in emphysema.",
+   "keywords": "compliance lung volume pressure"
+  },
+  {
+   "subject": "Physiology",
+   "name": "Corrected QT (Bazett)",
+   "formula": "QTc = QT ÷ √RR",
+   "where": [
+    "QT: measured QT interval (s)",
+    "RR: RR interval (s)"
+   ],
+   "normal": "Up to 0.44 s in men, 0.46 s in women",
+   "example": "0.40 ÷ √0.64 = 0.50 s",
+   "say": "Bazett's formula corrects the QT interval for heart rate.",
+   "note": "",
+   "keywords": "qtc bazett qt interval ecg"
+  },
+  {
+   "subject": "Medicine",
+   "name": "Anion gap",
+   "formula": "AG = Na⁺ − (Cl⁻ + HCO₃⁻)",
+   "where": [
+    "All in mmol/L"
+   ],
+   "normal": "8–12 mmol/L",
+   "example": "140 − (104 + 24) = 12",
+   "say": "The anion gap is sodium minus the sum of chloride and bicarbonate.",
+   "note": "Raised in ketoacidosis, lactic acidosis, renal failure and toxins such as methanol and salicylates.",
+   "keywords": "anion gap metabolic acidosis"
+  },
+  {
+   "subject": "Medicine",
+   "name": "Plasma osmolality",
+   "formula": "Osm = 2 [Na⁺] + glucose ÷ 18 + BUN ÷ 2.8",
+   "where": [
+    "Na⁺ in mmol/L",
+    "Glucose and BUN in mg/dL"
+   ],
+   "normal": "275–295 mOsm/kg",
+   "example": "2 × 140 + 90 ÷ 18 + 14 ÷ 2.8 = 290 mOsm/kg",
+   "say": "Plasma osmolality is twice the sodium plus glucose over eighteen plus urea nitrogen over two point eight.",
+   "note": "Osmolar gap = measured − calculated; more than 10 suggests alcohols such as methanol or ethylene glycol.",
+   "keywords": "osmolality osmolar gap sodium"
+  },
+  {
+   "subject": "Medicine",
+   "name": "Corrected calcium",
+   "formula": "Corrected Ca = measured Ca + 0.8 × (4 − albumin)",
+   "where": [
+    "Calcium in mg/dL",
+    "Albumin in g/dL"
+   ],
+   "normal": "",
+   "example": "Ca 7.6, albumin 2.0: 7.6 + 0.8 × 2 = 9.2 mg/dL",
+   "say": "Add zero point eight to the calcium for every gram per decilitre that albumin is below four.",
+   "note": "",
+   "keywords": "corrected calcium albumin hypocalcaemia"
+  },
+  {
+   "subject": "Medicine",
+   "name": "Body mass index",
+   "formula": "BMI = weight (kg) ÷ height² (m²)",
+   "where": [],
+   "normal": "18.5–24.9 (WHO); Asian Indians: overweight from 23, obese from 25",
+   "example": "70 ÷ 1.75² = 22.9 kg/m²",
+   "say": "Body mass index is weight in kilograms divided by the square of height in metres.",
+   "note": "",
+   "keywords": "bmi body mass index obesity"
+  },
+  {
+   "subject": "Medicine",
+   "name": "Body surface area (Mosteller)",
+   "formula": "BSA = √( height (cm) × weight (kg) ÷ 3600 )",
+   "where": [],
+   "normal": "",
+   "example": "√(170 × 70 ÷ 3600) ≈ 1.82 m²",
+   "say": "The Mosteller formula gives body surface area from height and weight.",
+   "note": "",
+   "keywords": "body surface area mosteller"
+  },
+  {
+   "subject": "Medicine",
+   "name": "Pack-years",
+   "formula": "Pack-years = packs per day × years smoked",
+   "where": [
+    "1 pack = 20 cigarettes"
+   ],
+   "normal": "",
+   "example": "10 cigarettes/day for 30 years = 0.5 × 30 = 15",
+   "say": "Pack-years measure cumulative smoking exposure.",
+   "note": "",
+   "keywords": "pack years smoking"
+  },
+  {
+   "subject": "Pharmacology",
+   "name": "Volume of distribution",
+   "formula": "Vd = amount of drug in body ÷ plasma concentration",
+   "where": [
+    "For an IV bolus: dose ÷ C₀"
+   ],
+   "normal": "",
+   "example": "500 mg ÷ 10 mg/L = 50 L",
+   "say": "Volume of distribution relates the amount of drug in the body to its plasma concentration.",
+   "note": "A large Vd means the drug is widely distributed in tissues and is poorly removed by dialysis.",
+   "keywords": "volume of distribution vd"
+  },
+  {
+   "subject": "Pharmacology",
+   "name": "Clearance",
+   "formula": "CL = rate of elimination ÷ plasma concentration",
+   "where": [
+    "Also CL = 0.693 × Vd ÷ t½"
+   ],
+   "normal": "",
+   "example": "0.693 × 50 L ÷ 7 h ≈ 5 L/h",
+   "say": "Clearance is the volume of plasma cleared of drug per unit time.",
+   "note": "",
+   "keywords": "clearance elimination"
+  },
+  {
+   "subject": "Pharmacology",
+   "name": "Half-life",
+   "formula": "t½ = 0.693 × Vd ÷ CL",
+   "where": [
+    "Vd: volume of distribution",
+    "CL: clearance"
+   ],
+   "normal": "",
+   "example": "0.693 × 50 ÷ 5 ≈ 7 h",
+   "say": "Half-life depends on both volume of distribution and clearance.",
+   "note": "First-order kinetics: steady state is reached in about 4 to 5 half-lives.",
+   "keywords": "half life steady state first order"
+  },
+  {
+   "subject": "Pharmacology",
+   "name": "Loading dose",
+   "formula": "Loading dose = Vd × target concentration ÷ F",
+   "where": [
+    "F: bioavailability (1 for IV)"
+   ],
+   "normal": "",
+   "example": "50 L × 10 mg/L ÷ 1 = 500 mg",
+   "say": "The loading dose depends on the volume of distribution.",
+   "note": "",
+   "keywords": "loading dose"
+  },
+  {
+   "subject": "Pharmacology",
+   "name": "Maintenance dose rate",
+   "formula": "Maintenance rate = CL × target concentration ÷ F",
+   "where": [
+    "CL: clearance"
+   ],
+   "normal": "",
+   "example": "5 L/h × 10 mg/L = 50 mg/h",
+   "say": "The maintenance dose depends on clearance.",
+   "note": "",
+   "keywords": "maintenance dose"
+  },
+  {
+   "subject": "Pharmacology",
+   "name": "Bioavailability",
+   "formula": "F = (AUC oral ÷ AUC IV) × 100",
+   "where": [
+    "AUC: area under the plasma concentration–time curve",
+    "For the same dose"
+   ],
+   "normal": "",
+   "example": "40 ÷ 100 × 100 = 40%",
+   "say": "Bioavailability is the fraction of a dose that reaches the systemic circulation unchanged.",
+   "note": "",
+   "keywords": "bioavailability auc first pass"
+  },
+  {
+   "subject": "Pharmacology",
+   "name": "Therapeutic index",
+   "formula": "TI = TD₅₀ ÷ ED₅₀",
+   "where": [
+    "TD₅₀: median toxic dose (LD₅₀ in animal studies)",
+    "ED₅₀: median effective dose"
+   ],
+   "normal": "",
+   "example": "400 ÷ 20 = 20",
+   "say": "A higher therapeutic index means a safer drug.",
+   "note": "Low therapeutic index: digoxin, lithium, phenytoin, warfarin, theophylline.",
+   "keywords": "therapeutic index safety"
+  },
+  {
+   "subject": "Biochemistry",
+   "name": "Michaelis–Menten equation",
+   "formula": "v = Vmax [S] ÷ (Km + [S])",
+   "where": [
+    "v: reaction velocity",
+    "Vmax: maximum velocity",
+    "Km: substrate concentration at ½ Vmax"
+   ],
+   "normal": "",
+   "example": "When [S] = Km, v = ½ Vmax",
+   "say": "Km is the substrate concentration at which the reaction runs at half its maximum velocity.",
+   "note": "A low Km means high affinity of the enzyme for its substrate.",
+   "keywords": "michaelis menten km vmax enzyme kinetics"
+  },
+  {
+   "subject": "Biochemistry",
+   "name": "Lineweaver–Burk equation",
+   "formula": "1/v = (Km ÷ Vmax) × (1/[S]) + 1/Vmax",
+   "where": [
+    "y-intercept: 1/Vmax",
+    "x-intercept: −1/Km",
+    "Slope: Km/Vmax"
+   ],
+   "normal": "",
+   "example": "Competitive inhibitor: same y-intercept, steeper slope",
+   "say": "The double reciprocal plot turns the Michaelis–Menten curve into a straight line.",
+   "note": "Competitive inhibition raises Km with Vmax unchanged; non-competitive lowers Vmax with Km unchanged.",
+   "keywords": "lineweaver burk double reciprocal inhibition"
+  },
+  {
+   "subject": "Biochemistry",
+   "name": "Friedewald formula (LDL)",
+   "formula": "LDL = total cholesterol − HDL − (TG ÷ 5)",
+   "where": [
+    "All in mg/dL",
+    "Not valid if triglycerides exceed 400 mg/dL"
+   ],
+   "normal": "",
+   "example": "200 − 50 − 150 ÷ 5 = 120 mg/dL",
+   "say": "LDL cholesterol is total cholesterol minus HDL minus one fifth of the triglycerides.",
+   "note": "",
+   "keywords": "friedewald ldl cholesterol triglyceride"
+  },
+  {
+   "subject": "Biochemistry",
+   "name": "Respiratory quotient",
+   "formula": "RQ = CO₂ produced ÷ O₂ consumed",
+   "where": [],
+   "normal": "About 0.8 on a mixed diet",
+   "example": "Carbohydrate 1.0, protein 0.8, fat 0.7",
+   "say": "The respiratory quotient shows which fuel is being oxidised.",
+   "note": "",
+   "keywords": "respiratory quotient rq"
+  },
+  {
+   "subject": "Community Medicine",
+   "name": "Sensitivity",
+   "formula": "Sensitivity = TP ÷ (TP + FN)",
+   "where": [
+    "TP: true positives",
+    "FN: false negatives"
+   ],
+   "normal": "",
+   "example": "90 ÷ (90 + 10) = 90%",
+   "say": "Sensitivity is the proportion of people with the disease who test positive.",
+   "note": "A highly sensitive test, when negative, rules the disease out. Used for screening.",
+   "keywords": "sensitivity screening true positive"
+  },
+  {
+   "subject": "Community Medicine",
+   "name": "Specificity",
+   "formula": "Specificity = TN ÷ (TN + FP)",
+   "where": [
+    "TN: true negatives",
+    "FP: false positives"
+   ],
+   "normal": "",
+   "example": "160 ÷ (160 + 40) = 80%",
+   "say": "Specificity is the proportion of people without the disease who test negative.",
+   "note": "A highly specific test, when positive, rules the disease in. Used for confirmation.",
+   "keywords": "specificity true negative"
+  },
+  {
+   "subject": "Community Medicine",
+   "name": "Positive predictive value",
+   "formula": "PPV = TP ÷ (TP + FP)",
+   "where": [],
+   "normal": "",
+   "example": "90 ÷ (90 + 40) ≈ 69%",
+   "say": "Positive predictive value is the chance that a person with a positive test really has the disease.",
+   "note": "Rises as prevalence rises.",
+   "keywords": "positive predictive value ppv prevalence"
+  },
+  {
+   "subject": "Community Medicine",
+   "name": "Negative predictive value",
+   "formula": "NPV = TN ÷ (TN + FN)",
+   "where": [],
+   "normal": "",
+   "example": "160 ÷ (160 + 10) ≈ 94%",
+   "say": "Negative predictive value is the chance that a person with a negative test is truly free of the disease.",
+   "note": "Falls as prevalence rises.",
+   "keywords": "negative predictive value npv"
+  },
+  {
+   "subject": "Community Medicine",
+   "name": "Relative risk",
+   "formula": "RR = [a ÷ (a + b)] ÷ [c ÷ (c + d)]",
+   "where": [
+    "a, b: exposed with and without disease",
+    "c, d: unexposed with and without disease"
+   ],
+   "normal": "",
+   "example": "(30/100) ÷ (10/100) = 3",
+   "say": "Relative risk is the incidence in the exposed divided by the incidence in the unexposed.",
+   "note": "Calculated in cohort studies.",
+   "keywords": "relative risk cohort incidence"
+  },
+  {
+   "subject": "Community Medicine",
+   "name": "Odds ratio",
+   "formula": "OR = (a × d) ÷ (b × c)",
+   "where": [
+    "a, c: cases exposed, unexposed",
+    "b, d: controls exposed, unexposed"
+   ],
+   "normal": "",
+   "example": "(40 × 70) ÷ (30 × 60) ≈ 1.6",
+   "say": "The odds ratio is the cross-product ratio of the two by two table.",
+   "note": "Calculated in case–control studies; approximates relative risk when the disease is rare.",
+   "keywords": "odds ratio case control"
+  },
+  {
+   "subject": "Community Medicine",
+   "name": "Attributable risk",
+   "formula": "AR = incidence in exposed − incidence in unexposed",
+   "where": [
+    "Attributable risk % = AR ÷ incidence in exposed × 100"
+   ],
+   "normal": "",
+   "example": "30% − 10% = 20%",
+   "say": "Attributable risk is the excess incidence due to the exposure.",
+   "note": "",
+   "keywords": "attributable risk"
+  },
+  {
+   "subject": "Community Medicine",
+   "name": "Number needed to treat",
+   "formula": "NNT = 1 ÷ absolute risk reduction",
+   "where": [
+    "ARR = control event rate − treatment event rate"
+   ],
+   "normal": "",
+   "example": "1 ÷ (0.20 − 0.15) = 20",
+   "say": "The number needed to treat is the reciprocal of the absolute risk reduction.",
+   "note": "",
+   "keywords": "nnt number needed to treat absolute risk reduction"
+  },
+  {
+   "subject": "Community Medicine",
+   "name": "Prevalence and incidence",
+   "formula": "Prevalence = incidence × mean duration",
+   "where": [
+    "Holds when the disease is stable in the population"
+   ],
+   "normal": "",
+   "example": "10 per 1000 per year × 5 years = 50 per 1000",
+   "say": "Prevalence equals incidence multiplied by the average duration of the disease.",
+   "note": "",
+   "keywords": "prevalence incidence duration"
+  },
+  {
+   "subject": "Community Medicine",
+   "name": "Infant mortality rate",
+   "formula": "IMR = (deaths under 1 year ÷ live births) × 1000",
+   "where": [
+    "Same area and year"
+   ],
+   "normal": "",
+   "example": "30 ÷ 1000 × 1000 = 30 per 1000 live births",
+   "say": "Infant mortality rate is deaths under one year of age per thousand live births.",
+   "note": "",
+   "keywords": "infant mortality rate imr"
+  },
+  {
+   "subject": "Community Medicine",
+   "name": "Maternal mortality ratio",
+   "formula": "MMR = (maternal deaths ÷ live births) × 100 000",
+   "where": [],
+   "normal": "",
+   "example": "97 ÷ 100 000 × 100 000 = 97 per 100 000 live births",
+   "say": "The maternal mortality ratio is maternal deaths per one hundred thousand live births.",
+   "note": "",
+   "keywords": "maternal mortality ratio mmr"
+  },
+  {
+   "subject": "Community Medicine",
+   "name": "Standard error and 95% confidence interval",
+   "formula": "SE = SD ÷ √n ;  95% CI = mean ± 1.96 × SE",
+   "where": [
+    "SD: standard deviation",
+    "n: sample size"
+   ],
+   "normal": "",
+   "example": "SD 10, n 100: SE = 1; CI = mean ± 1.96",
+   "say": "The standard error is the standard deviation divided by the square root of the sample size.",
+   "note": "",
+   "keywords": "standard error confidence interval standard deviation"
+  },
+  {
+   "subject": "Community Medicine",
+   "name": "Case fatality rate",
+   "formula": "CFR = (deaths from the disease ÷ cases of the disease) × 100",
+   "where": [],
+   "normal": "",
+   "example": "5 ÷ 200 × 100 = 2.5%",
+   "say": "Case fatality rate reflects the killing power of a disease.",
+   "note": "",
+   "keywords": "case fatality rate"
+  },
+  {
+   "subject": "Paediatrics",
+   "name": "Expected weight (Weech's formulae)",
+   "formula": "3–12 months: (age in months + 9) ÷ 2\n1–6 years: (age in years × 2) + 8\n7–12 years: (age in years × 7 − 5) ÷ 2",
+   "where": [
+    "Weight in kg"
+   ],
+   "normal": "",
+   "example": "4-year-old: 4 × 2 + 8 = 16 kg",
+   "say": "Weech's formulae estimate a child's expected weight from age.",
+   "note": "",
+   "keywords": "weech weight child expected"
+  },
+  {
+   "subject": "Paediatrics",
+   "name": "Maintenance fluids (Holliday–Segar)",
+   "formula": "First 10 kg: 100 mL/kg/day\nNext 10 kg: 50 mL/kg/day\nEach kg above 20: 20 mL/kg/day",
+   "where": [
+    "Hourly equivalent: the 4–2–1 rule"
+   ],
+   "normal": "",
+   "example": "25 kg: 1000 + 500 + 100 = 1600 mL/day",
+   "say": "The Holliday–Segar method gives daily maintenance fluid from body weight.",
+   "note": "",
+   "keywords": "holliday segar maintenance fluid 4-2-1"
+  },
+  {
+   "subject": "Surgery",
+   "name": "Parkland formula (burns)",
+   "formula": "Fluid in 24 h = 4 mL × weight (kg) × % TBSA burnt",
+   "where": [
+    "Ringer lactate",
+    "Half in the first 8 hours from the time of the burn, the rest over the next 16 hours"
+   ],
+   "normal": "",
+   "example": "70 kg, 30% burn: 4 × 70 × 30 = 8400 mL; 4200 mL in the first 8 h",
+   "say": "The Parkland formula gives resuscitation fluid for the first twenty-four hours after a burn.",
+   "note": "",
+   "keywords": "parkland burns fluid resuscitation tbsa"
+  },
+  {
+   "subject": "Obstetrics & Gynaecology",
+   "name": "Naegele's rule",
+   "formula": "EDD = first day of LMP + 9 months + 7 days",
+   "where": [
+    "Assumes a regular 28-day cycle"
+   ],
+   "normal": "",
+   "example": "LMP 10 January → EDD 17 October",
+   "say": "Naegele's rule adds nine months and seven days to the first day of the last menstrual period.",
+   "note": "",
+   "keywords": "naegele expected date delivery edd lmp"
+  },
+  {
+   "subject": "Obstetrics & Gynaecology",
+   "name": "Johnson's formula (fetal weight)",
+   "formula": "Fetal weight (g) = (symphysio-fundal height in cm − n) × 155",
+   "where": [
+    "n = 12 if the head is not engaged",
+    "n = 11 if the head is engaged"
+   ],
+   "normal": "",
+   "example": "SFH 34 cm, not engaged: (34 − 12) × 155 = 3410 g",
+   "say": "Johnson's formula estimates fetal weight from the symphysio-fundal height.",
+   "note": "",
+   "keywords": "johnson fetal weight fundal height"
+  },
+  {
+   "subject": "Obstetrics & Gynaecology",
+   "name": "Pearl index",
+   "formula": "Pearl index = (number of accidental pregnancies × 1200) ÷ total months of use",
+   "where": [
+    "Failures per 100 woman-years"
+   ],
+   "normal": "",
+   "example": "4 pregnancies in 2400 months: 4 × 1200 ÷ 2400 = 2",
+   "say": "The Pearl index is the failure rate of a contraceptive per hundred woman-years.",
+   "note": "",
+   "keywords": "pearl index contraceptive failure"
+  }
+ ]
+}

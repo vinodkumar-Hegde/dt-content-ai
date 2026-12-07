@@ -1,0 +1,149 @@
+{
+  "name": "Shoulder and scapular region",
+  "sources": [
+    {"title": "Deltoid muscle – Wikipedia", "url": "https://en.wikipedia.org/wiki/Deltoid_muscle", "licence": "CC BY-SA 4.0"},
+    {"title": "Rotator cuff – Wikipedia", "url": "https://en.wikipedia.org/wiki/Rotator_cuff", "licence": "CC BY-SA 4.0"},
+    {"title": "Quadrangular space – Wikipedia", "url": "https://en.wikipedia.org/wiki/Quadrangular_space", "licence": "CC BY-SA 4.0"},
+    {"title": "Triangular space – Wikipedia", "url": "https://en.wikipedia.org/wiki/Triangular_space", "licence": "CC BY-SA 4.0"},
+    {"title": "Triangular interval – Wikipedia", "url": "https://en.wikipedia.org/wiki/Triangular_interval", "licence": "CC BY-SA 4.0"},
+    {"title": "Shoulder joint – Wikipedia", "url": "https://en.wikipedia.org/wiki/Shoulder_joint", "licence": "CC BY-SA 4.0"},
+    {"title": "Axillary nerve – Wikipedia", "url": "https://en.wikipedia.org/wiki/Axillary_nerve", "licence": "CC BY-SA 4.0"},
+    {"title": "Dislocated shoulder – Wikipedia", "url": "https://en.wikipedia.org/wiki/Dislocated_shoulder", "licence": "CC BY-SA 4.0"}
+  ],
+  "blocks": [
+    {
+      "kind": "text",
+      "title": "In simple words",
+      "body": "The shoulder joint is a large ball (head of the humerus) resting on a small, shallow socket (glenoid cavity of the scapula). This makes it the most mobile joint in the body, but also the easiest to dislocate. Because its ligaments are weak, it depends on the surrounding muscles, especially the four rotator cuff muscles, to hold the ball in place."
+    },
+    {
+      "kind": "text",
+      "title": "Deltoid",
+      "body": "The deltoid is the thick triangular muscle that gives the shoulder its rounded contour.\n\n- **Origin**: lateral third of the **clavicle** (anterior fibres), **acromion** (middle fibres) and **spine of the scapula** (posterior fibres).\n- **Insertion**: **deltoid tuberosity** on the lateral side of the shaft of the humerus.\n- **Nerve supply**: **axillary nerve** (C5, C6).\n- **Actions**: the middle fibres are the main **abductor** of the arm. The anterior fibres flex and medially rotate the arm; the posterior fibres extend and laterally rotate it.\n\nThe cephalic vein runs in the groove between the deltoid and pectoralis major."
+    },
+    {
+      "kind": "text",
+      "title": "Rotator cuff muscles",
+      "body": "Four muscles pass from the scapula to the tubercles of the humerus, and their tendons blend with the joint capsule. Remember them as **SITS**.\n\n- **Supraspinatus** – supraspinous fossa to greater tubercle; **suprascapular nerve**; abducts the arm.\n- **Infraspinatus** – infraspinous fossa to greater tubercle; **suprascapular nerve**; lateral rotation.\n- **Teres minor** – lateral border of scapula to greater tubercle; **axillary nerve**; lateral rotation.\n- **Subscapularis** – subscapular fossa to **lesser tubercle**; **upper and lower subscapular nerves**; medial rotation.\n\nTogether they press the head of the humerus into the glenoid cavity during movement. The cuff covers the joint above, in front and behind, but **not below**. The supraspinatus tendon is the one most often torn."
+    },
+    {
+      "kind": "image",
+      "file": "img/shoulder-muscles.jpg",
+      "caption": "Superficial and deep muscles acting on the humerus, in anterior and posterior views.",
+      "credit": "OpenStax, Anatomy & Physiology · CC BY 4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1119_Muscles_that_Move_the_Humerus.jpg",
+      "annotations": [
+        {"x": 56.8, "y": 11.8, "label": "Deltoid", "note": "Main abductor of the arm; supplied by the axillary nerve."},
+        {"x": 66.7, "y": 24.5, "label": "Latissimus dorsi", "note": "Extends, adducts and medially rotates the arm."},
+        {"x": 27.3, "y": 58.5, "label": "Subscapularis", "note": "The only rotator cuff muscle on the front of the scapula; a medial rotator."},
+        {"x": 77.6, "y": 52.7, "label": "Supraspinatus", "note": "Abducts the arm; its tendon is the most commonly torn part of the cuff."},
+        {"x": 82.3, "y": 61.2, "label": "Infraspinatus", "note": "Lateral rotator supplied by the suprascapular nerve."},
+        {"x": 74.5, "y": 58.8, "label": "Teres minor", "note": "Lateral rotator supplied by the axillary nerve."},
+        {"x": 77.6, "y": 65.1, "label": "Teres major", "note": "Not part of the rotator cuff; it adducts and medially rotates the arm."},
+        {"x": 71.1, "y": 66.9, "label": "Long head of triceps", "note": "Passes between teres minor and teres major, separating the scapular spaces."}
+      ]
+    },
+    {
+      "kind": "text",
+      "title": "Quadrangular and triangular spaces",
+      "body": "Three gaps between the muscles behind the shoulder let structures pass from the axilla to the back of the limb. The **long head of triceps** separates them.\n\n**Quadrangular space**\n- Above: teres minor. Below: teres major.\n- Medial: long head of triceps. Lateral: **surgical neck of humerus**.\n- Contents: **axillary nerve** and **posterior circumflex humeral vessels**.\n\n**Upper triangular space**\n- Above: teres minor. Below: teres major. Lateral: long head of triceps.\n- Contents: **circumflex scapular vessels**; no major nerve.\n\n**Lower triangular space (triangular interval)**\n- Above: teres major. Medial: long head of triceps. Lateral: humerus.\n- Contents: **radial nerve** and **profunda brachii vessels**."
+    },
+    {
+      "kind": "image",
+      "file": "img/scapular-spaces.png",
+      "caption": "Muscles on the back of the scapula and arm, showing the gaps on either side of the long head of triceps.",
+      "credit": "Henry Vandyke Carter, Gray's Anatomy (1918), plate 412 · Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gray412.png",
+      "annotations": [
+        {"x": 82.7, "y": 5.4, "label": "Supraspinatus", "note": "Lies above the spine of the scapula and passes under the acromion to the greater tubercle."},
+        {"x": 78.2, "y": 28.7, "label": "Infraspinatus", "note": "Fills the infraspinous fossa; a lateral rotator of the arm."},
+        {"x": 63.6, "y": 25.3, "label": "Teres minor", "note": "Forms the upper boundary of the quadrangular and upper triangular spaces."},
+        {"x": 67.3, "y": 40.6, "label": "Teres major", "note": "Forms the lower boundary of both upper spaces and the upper boundary of the lower triangular space."},
+        {"x": 53.2, "y": 33.5, "label": "Long head of triceps", "note": "The divider: quadrangular space is lateral to it, upper triangular space is medial to it."},
+        {"x": 51.3, "y": 22.9, "label": "Quadrangular space", "note": "Transmits the axillary nerve and posterior circumflex humeral vessels."},
+        {"x": 59.5, "y": 30.1, "label": "Upper triangular space", "note": "Transmits the circumflex scapular vessels."},
+        {"x": 46.8, "y": 34.4, "label": "Lower triangular space", "note": "Transmits the radial nerve and profunda brachii vessels."}
+      ]
+    },
+    {
+      "kind": "text",
+      "title": "Shoulder joint",
+      "body": "- **Type**: synovial joint of the **ball-and-socket** variety, multiaxial.\n- **Articular surfaces**: head of the humerus and the shallow glenoid cavity, deepened slightly by the **glenoid labrum**.\n- **Capsule**: very loose, which permits a wide range of movement.\n- **Ligaments**: superior, middle and inferior **glenohumeral** ligaments (thickenings of the capsule), **coracohumeral** ligament and **transverse humeral** ligament. The **coraco-acromial** ligament forms an arch above the joint.\n- The tendon of the **long head of biceps** arises from the supraglenoid tubercle and runs inside the capsule but outside the synovial membrane.\n- **Nerve supply**: suprascapular, axillary and lateral pectoral nerves.\n\nThe ligaments are weak, so stability depends mainly on the rotator cuff."
+    },
+    {
+      "kind": "image",
+      "file": "img/shoulder-joint-ligaments.png",
+      "caption": "Left shoulder joint from the front, showing the capsule and the ligaments around it.",
+      "credit": "Henry Vandyke Carter, Gray's Anatomy (1918), plate 326 · Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gray326.png",
+      "annotations": [
+        {"x": 87.4, "y": 20.0, "label": "Acromion", "note": "Overhangs the joint and gives origin to the middle fibres of the deltoid."},
+        {"x": 42.0, "y": 32.0, "label": "Coracoid process", "note": "Anchor for the coraco-acromial, coracohumeral and coracoclavicular ligaments."},
+        {"x": 66.4, "y": 27.6, "label": "Coraco-acromial ligament", "note": "With the acromion and coracoid it forms an arch that stops the head of the humerus moving upwards."},
+        {"x": 70.8, "y": 39.0, "label": "Coracohumeral ligament", "note": "Strengthens the upper part of the capsule."},
+        {"x": 59.7, "y": 51.0, "label": "Capsule", "note": "Loose and thin, which allows free movement but little stability."},
+        {"x": 79.6, "y": 72.0, "label": "Tendon of long head of biceps", "note": "Leaves the joint through the intertubercular sulcus; it is intracapsular but extrasynovial."},
+        {"x": 36.5, "y": 19.0, "label": "Coracoclavicular ligament", "note": "Binds the clavicle to the coracoid process of the scapula."}
+      ]
+    },
+    {
+      "kind": "text",
+      "title": "Movements and the muscles producing them",
+      "body": "- **Flexion**: anterior fibres of deltoid, pectoralis major, coracobrachialis.\n- **Extension**: posterior fibres of deltoid, latissimus dorsi.\n- **Abduction**: **supraspinatus** starts the movement (about the first 15°), the **deltoid** carries it to 90°, and beyond 90° the scapula is rotated by **trapezius and serratus anterior**.\n- **Adduction**: pectoralis major, latissimus dorsi, teres major.\n- **Medial rotation**: subscapularis, pectoralis major, latissimus dorsi, teres major, anterior fibres of deltoid.\n- **Lateral rotation**: infraspinatus, teres minor, posterior fibres of deltoid.\n- **Circumduction**: a combination of the above in sequence.\n\nMovement of the scapula on the chest wall accompanies movement at the joint; this is called scapulohumeral rhythm."
+    },
+    {
+      "kind": "text",
+      "title": "Clinical correlation",
+      "body": "**Why the shoulder dislocates inferiorly**\n\nThe joint is guarded above by the coraco-acromial arch and elsewhere by the rotator cuff tendons, which fuse with the capsule **except inferiorly**, where the capsule is also loosest. When the arm is forced into abduction and lateral rotation, the head of the humerus escapes through this weak lower part. It usually then settles in front of the glenoid, so clinically it is called an **anterior dislocation**, the commonest type.\n\n**Axillary nerve injury**\n\n- Causes: dislocation of the shoulder, fracture of the **surgical neck of the humerus**, pressure from a crutch.\n- Deltoid and teres minor are paralysed: abduction from 15° to 90° is lost and the shoulder looks flat.\n- Sensation is lost over the lower part of the deltoid, the **regimental badge area**."
+    },
+    {
+      "kind": "text",
+      "title": "High-yield points",
+      "body": "- Shoulder joint: synovial **ball-and-socket**; most mobile and most commonly dislocated joint.\n- Rotator cuff = **SITS**; three insert on the greater tubercle, **subscapularis** on the lesser tubercle.\n- Suprascapular nerve supplies supraspinatus and infraspinatus; **axillary nerve** supplies deltoid and teres minor.\n- Abduction: supraspinatus 0–15°, deltoid 15–90°, trapezius and serratus anterior beyond 90°.\n- The cuff is **deficient inferiorly**, so the head of the humerus leaves the joint through the lower part of the capsule.\n- **Quadrangular space**: axillary nerve and posterior circumflex humeral vessels.\n- Upper triangular space: circumflex scapular vessels; lower triangular space: radial nerve and profunda brachii vessels.\n- Axillary nerve injury: flat shoulder, weak abduction, sensory loss over the **regimental badge area**."
+    },
+    {
+      "kind": "qa",
+      "type": "mcq",
+      "q": "Which rotator cuff muscle is supplied by the axillary nerve?",
+      "options": ["Supraspinatus", "Infraspinatus", "Subscapularis", "Teres minor"],
+      "answer": 3,
+      "explain": "Teres minor and the deltoid are supplied by the axillary nerve. Supraspinatus and infraspinatus receive the suprascapular nerve, and subscapularis the subscapular nerves."
+    },
+    {
+      "kind": "qa",
+      "type": "mcq",
+      "q": "Which structures pass through the quadrangular space?",
+      "options": ["Radial nerve and profunda brachii vessels", "Axillary nerve and posterior circumflex humeral vessels", "Circumflex scapular vessels", "Suprascapular nerve and vessels"],
+      "answer": 1,
+      "explain": "The axillary nerve winds round the surgical neck of the humerus through the quadrangular space together with the posterior circumflex humeral vessels."
+    },
+    {
+      "kind": "qa",
+      "type": "mcq",
+      "q": "After a fracture of the surgical neck of the humerus, a patient cannot abduct the arm beyond the first few degrees and has numbness over the lower lateral part of the shoulder. Which nerve is injured?",
+      "options": ["Axillary nerve", "Radial nerve", "Suprascapular nerve", "Musculocutaneous nerve"],
+      "answer": 0,
+      "explain": "The axillary nerve lies against the surgical neck. Its injury paralyses the deltoid and causes sensory loss over the regimental badge area."
+    },
+    {
+      "kind": "qa",
+      "type": "mcq",
+      "q": "The shoulder joint is weakest inferiorly mainly because:",
+      "options": ["The glenoid labrum is absent below", "The coraco-acromial arch lies below the joint", "The rotator cuff tendons do not cover the lower part of the capsule", "The long head of biceps is attached to the lower part of the capsule"],
+      "answer": 2,
+      "explain": "The cuff tendons reinforce the capsule above, in front and behind, but not below, and the lower capsule is lax. The coraco-acromial arch lies above the joint."
+    },
+    {
+      "kind": "qa",
+      "type": "short",
+      "q": "Name the rotator cuff muscles and give the nerve supply and main action of each.",
+      "a": "Supraspinatus (suprascapular nerve, abduction), infraspinatus (suprascapular nerve, lateral rotation), teres minor (axillary nerve, lateral rotation) and subscapularis (upper and lower subscapular nerves, medial rotation). Together they hold the head of the humerus against the glenoid cavity."
+    },
+    {
+      "kind": "qa",
+      "type": "short",
+      "q": "Give the boundaries and contents of the quadrangular space.",
+      "a": "It is bounded above by teres minor, below by teres major, medially by the long head of triceps and laterally by the surgical neck of the humerus. It transmits the axillary nerve and the posterior circumflex humeral vessels."
+    }
+  ]
+}

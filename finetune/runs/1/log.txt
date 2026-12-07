@@ -1,0 +1,26 @@
+
+=== Answering real exam questions
+$ /Users/vinod/.venv-vllm-metal/bin/python /Users/vinod/Desktop/VI/brain/tools/mlx_eval.py --model mlx-community/Llama-3.2-3B-Instruct-4bit --data /Users/vinod/Desktop/VI/brain/finetune/runs/1/questions.json
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 6 files:  17%|█▋        | 1/6 [00:00<00:01,  3.18it/s]Fetching 6 files:  50%|█████     | 3/6 [00:00<00:00,  6.39it/s]Fetching 6 files:  83%|████████▎ | 5/6 [00:05<00:01,  1.36s/it]Fetching 6 files: 100%|██████████| 6/6 [07:08<00:00, 114.60s/it]Fetching 6 files: 100%|██████████| 6/6 [07:08<00:00, 71.41s/it]
+{"progress": 5}
+{"progress": 10}
+{"progress": 15}
+{"progress": 20}
+{"progress": 25}
+{"progress": 30}
+{"progress": 35}
+{"progress": 40}
+{"progress": 45}
+{"progress": 50}
+{"progress": 55}
+{"progress": 60}
+{"progress": 65}
+{"progress": 70}
+{"progress": 75}
+{"progress": 80}
+{"progress": 85}
+{"progress": 90}
+{"progress": 95}
+{"progress": 100}
+{"result":{"n": 100, "correct": 54, "accuracy": 54.0, "secs": 36.0, "by_subject": {"Medicine": [7, 4], "Paediatrics": [15, 8], "Surgery": [7, 7], "Obstetrics & Gynaecology": [12, 4], "Forensic Medicine": [5, 1], "Physiology": [5, 4], "Anatomy": [9, 4], "Pharmacology": [13, 9], "Community Medicine": [4, 2], "Biochemistry": [6, 3], "Pathology": [4, 4], "Anaesthesia": [2, 0], "Microbiology": [3, 2], "Radiology": [1, 0], "Ophthalmology": [2, 0], "Dermatology": [2, 1], "Orthopaedics": [1, 1], "ENT": [2, 0]}}}

@@ -1,0 +1,113 @@
+{
+  "memory_path": "/Users/vinod/Desktop/VI/brain/memory",
+  "ollama_url": "http://localhost:11434",
+  "reason_model": "qwen3.5:9b",
+  "answer_model": "qwen3.5:9b",
+  "fast_model": "gemma3:4b",
+  "vision_model": "gemma3:4b",
+  "reason_ctx": 8192,
+  "fast_ctx": 6144,
+  "embed_model": "nomic-embed-text",
+  "whisper_model": "small",
+  "piper_voice": "en_US-lessac-medium",
+  "host": "127.0.0.1",
+  "port": 7700,
+  "auto_reflect_minutes": 30,
+  "voices": {
+    "en": {
+      "female": "en_US-lessac-medium",
+      "male": "en_US-ryan-medium"
+    },
+    "en-IN": {
+      "female": "en_GB-jenny_dioco-medium",
+      "male": "en_GB-alan-medium"
+    },
+    "hi": {
+      "female": "hi_IN-priyamvada-medium",
+      "male": "hi_IN-pratham-medium"
+    }
+  },
+  "tutors": {
+    "Anatomy": {
+      "name": "",
+      "gender": "female"
+    },
+    "Physiology": {
+      "name": "",
+      "gender": "male"
+    },
+    "Biochemistry": {
+      "name": "",
+      "gender": "female"
+    },
+    "Pathology": {
+      "name": "",
+      "gender": "male"
+    },
+    "Pharmacology": {
+      "name": "",
+      "gender": "female"
+    },
+    "Microbiology": {
+      "name": "",
+      "gender": "male"
+    },
+    "Forensic Medicine": {
+      "name": "",
+      "gender": "female"
+    },
+    "Community Medicine": {
+      "name": "",
+      "gender": "male"
+    },
+    "Medicine": {
+      "name": "",
+      "gender": "female"
+    },
+    "Surgery": {
+      "name": "",
+      "gender": "male"
+    },
+    "Obstetrics & Gynaecology": {
+      "name": "",
+      "gender": "female"
+    },
+    "Paediatrics": {
+      "name": "",
+      "gender": "male"
+    },
+    "Ophthalmology": {
+      "name": "",
+      "gender": "female"
+    },
+    "ENT": {
+      "name": "",
+      "gender": "male"
+    },
+    "Orthopaedics": {
+      "name": "",
+      "gender": "female"
+    },
+    "Dermatology": {
+      "name": "",
+      "gender": "male"
+    },
+    "Psychiatry": {
+      "name": "",
+      "gender": "female"
+    },
+    "Anaesthesia": {
+      "name": "",
+      "gender": "male"
+    },
+    "Radiology": {
+      "name": "",
+      "gender": "female"
+    }
+  },
+  "use_3d": false,
+  "medical_model": "qwen3.5:9b",
+  "verified_only": true,
+  "min_sim": 0.5,
+  "ai_fallback": true
+}

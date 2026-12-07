@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="The Brain">
+<meta name="theme-color" content="#ffffff"><meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="/static/manifest.webmanifest"><link rel="apple-touch-icon" href="/static/icons/apple-touch-icon.png">
+<title>DocTutorials AI Tutor</title>
+<link rel="icon" href="/static/doctutorials-mark.png">
+<link rel="stylesheet" href="/static/style.css">
+<link rel="stylesheet" href="/static/maps.css">
+<link rel="stylesheet" href="/static/sim.css">
+<link rel="stylesheet" href="/static/simviz.css">
+<link rel="stylesheet" href="/static/fx.css">
+<link rel="stylesheet" href="/static/shell.css">
+<link rel="stylesheet" href="/static/modern.css">
+<link rel="stylesheet" href="/static/path.css">
+<link rel="stylesheet" href="/static/mapq.css">
+<link rel="stylesheet" href="/static/mobile.css">
+<script type="importmap">{"imports":{"three":"/static/vendor/three.module.js","three/addons/":"/static/vendor/jsm/"}}</script>
+</head>
+<body>
+<div id="splash" aria-hidden="true"><img src="/static/doctutorials-logo.png" alt=""><span>The Brain 2.0</span></div>
+<div id="app">
+  <nav id="rail" aria-label="Main">
+    <img src="/static/doctutorials-logo.png" alt="DocTutorials" class="rail-logo">
+    <button data-nav="learn" class="on" title="Home"><svg viewBox="0 0 24 24"><path d="M4 11.5 12 5l8 6.5V20h-5v-5H9v5H4Z"/></svg><span>Ask the tutor</span></button>
+    <button data-nav="path"><svg viewBox="0 0 24 24"><path d="M5 19c0-4 3-4 3-7s-3-3-3-7M5 5h4M5 19h4"/><circle cx="16" cy="7" r="2.500"/><circle cx="16" cy="17" r="2.500"/><path d="M16 9.500v5"/></svg><span>My learning</span></button>
+    <button data-nav="syllabus"><svg viewBox="0 0 24 24"><path d="M4 6.5 12 3l8 3.5-8 3.5Z"/><path d="M7 9.5V15c1.5 1.3 3.2 2 5 2s3.5-.7 5-2V9.5M20 6.5V13"/></svg><span>Syllabus</span></button>
+    <button data-nav="cases"><svg viewBox="0 0 24 24"><path d="M4 8h16v11H4Z"/><path d="M9 8V5h6v3M12 11v5M9.5 13.5h5"/></svg><span>Solve case</span></button>
+    <button data-nav="library"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="14" rx="2"/><path d="m4 16 4.5-4.5 3.5 3.5 3-3 5 5"/><circle cx="9" cy="9.5" r="1.3"/></svg><span>Images</span></button>
+    <button data-nav="motion"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="14" rx="2"/><path d="m10 9.500 5 2.500-5 2.500Z"/></svg><span>Anatomy in motion</span></button>
+    <button data-nav="formulas"><svg viewBox="0 0 24 24"><path d="M6 5h12M9 5c0 6-1 10-4 14M15 5c0 6 1 10 4 14M7 12h10"/></svg><span>Formulas</span></button>
+    <button data-nav="mnemonics"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.600 1-2.100A6 6 0 0 0 12 3Z"/></svg><span>Mnemonics</span></button>
+    <button data-nav="test"><svg viewBox="0 0 24 24"><path d="M6 3.5h12v17H6Z"/><path d="m9 8.5 1.5 1.5L13 7.5M9 14l1.5 1.5L13 13M14.5 9h2M14.5 14.5h2"/></svg><span>Test</span></button>
+    <button data-nav="teach"><svg viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H7Z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg><span>My notes</span></button>
+    <button data-nav="chat"><svg viewBox="0 0 24 24"><path d="M5 6h14v10H10l-4 3v-3H5Z"/></svg><span>History</span></button>
+    <button data-nav="chats"><svg viewBox="0 0 24 24"><path d="M5 6h14v10H10l-4 3v-3H5Z"/><path d="M8.5 10h7M8.5 13h4"/></svg><span>Chats</span></button>
+    <a href="/admin" title="Content Studio: upload, review, publish, train"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.2"/><path d="M5 20c.6-3.6 3.4-5.5 7-5.5s6.4 1.9 7 5.5"/></svg><span>Admin</span></a>
+  </nav>
+  <section id="stage" aria-label="Tutor">
+    <header class="appbar">
+      <div class="brandbar">
+        <img src="/static/doctutorials-logo.png" alt="DocTutorials" class="logo">
+        <div class="product"><strong>The Brain 2.0</strong><span><span class="pulse" id="pulse"></span><span id="status">starting…</span></span></div>
+      </div>
+      <div class="appbar-right">
+        <label class="field" title="Where my answers and lessons come from. Choose a document to study only from it.">
+          <span>Source</span><select id="source" aria-label="Source"><option value="">Everything I know</option></select>
+        </label>
+        <button type="button" id="source-study" class="ghost" disabled title="Read, evaluate and explain the selected document">Explain document</button>
+        <label class="field" title="Language I listen and speak in"><span>Language</span>
+          <select id="lang" aria-label="Language"><option value="en">English</option><option value="en-IN">English (India)</option><option value="hi">हिन्दी</option></select></label>
+        <label class="field" title="Choose your tutor"><span>Tutor</span>
+          <select id="gender" aria-label="Tutor"><option value="female">Dr (female)</option><option value="male">Dr (male)</option></select></label>
+        <span class="sep"></span>
+        <button id="course-chip" class="ghost" title="Change your course"></button>
+        <button id="hand-btn" class="ghost" aria-pressed="false" title="Show all the content in handwriting">Handwriting</button>
+        <button id="focus-btn" class="ghost" aria-pressed="false" title="Hide the controls to watch the lecture">Lecture mode</button>
+        <button id="exam-btn" class="ghost" title="NEET PG, FMGE and MBBS exam practice">Exam practice</button>
+        <button id="mind-btn" class="ghost" aria-expanded="false" title="Transcript, your documents, memory and other tools">Tools</button>
+      </div>
+      <div id="stats" hidden></div>
+    </header>
+
+    <div id="being">
+      <div id="avatar-wrap" class="tutor-card">
+        <div id="phase" class="phase" data-phase="asleep">asleep</div>
+        <canvas id="avatar" aria-label="Your tutor. Click to wake, or to interrupt."></canvas>
+        <canvas id="brain" hidden></canvas>
+        <button id="wake" class="wake">Open your tutor</button>
+      </div>
+      <div id="board-wrap" hidden>
+        <canvas id="board" aria-label="Whiteboard"></canvas>
+        <div id="model3d" class="model3d" hidden></div>
+        <div id="paper" class="paper" hidden>
+          <div class="paper-head"><strong id="paper-q"></strong>
+            <span><button id="paper-explain" class="primary small" disabled>Explain this essay</button> <button id="paper-close" class="small">Close</button></span></div>
+          <div id="paper-body" class="answer"></div>
+        </div>
+        <div id="img-view" class="img-view" hidden></div>
+        <div id="topic-view" class="topic-view" hidden></div>
+        <div id="quiz" class="quiz" hidden></div>
+        <div id="img-caption" class="img-caption" hidden></div>
+        <div id="pages" class="pages"></div>
+        <div class="board-tools">
+          <button id="board-replay" title="Draw and explain this again">Replay</button>
+          <button id="board-save" title="Download the drawing as an image">Save image</button>
+          <button id="board-close">Close board</button>
+        </div>
+      </div>
+      <div id="tooltip" class="tooltip" hidden></div>
+    </div>
+    <div id="legend" hidden></div>
+
+    <div id="dock">
+      <div id="ticker" class="ticker" hidden></div>
+      <div class="speech">
+        <div id="heard" class="heard"></div>
+        <div id="said" class="said" aria-live="polite"></div>
+        <div id="cites" class="cites"></div>
+      </div>
+      <div id="modes" class="modes">
+        <button data-mode="syllabus"><i><svg viewBox="0 0 24 24"><path d="M4 6.5 12 3l8 3.5-8 3.5Z"/><path d="M7 9.5V15c1.5 1.3 3.2 2 5 2s3.5-.7 5-2V9.5"/></svg></i><b>MBBS syllabus</b><span>Year, subject and topic, as in the curriculum</span></button>
+        <button data-mode="cases"><i><svg viewBox="0 0 24 24"><path d="M4 8h16v11H4Z"/><path d="M9 8V5h6v3M12 11v5M9.5 13.5h5"/></svg></i><b>Solve case</b><span>Real cases shown as vitals, reports and timelines</span></button>
+        <button data-mode="library"><i><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="14" rx="2"/><path d="m4 16 4.5-4.5 3.5 3.5 3-3 5 5"/><circle cx="9" cy="9.5" r="1.3"/></svg></i><b>Image library</b><span>Slides, specimens, signs, diagrams</span></button>
+        <button data-mode="formulas"><i><svg viewBox="0 0 24 24"><path d="M6 5h12M9 5c0 6-1 10-4 14M15 5c0 6 1 10 4 14M7 12h10"/></svg></i><b>Formulas</b><span>With variables and worked examples</span></button>
+        <button data-mode="spotter"><i><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg></i><b>Spotter quiz</b><span>Identify the image, then reveal</span></button>
+        <button data-mode="exam"><i><svg viewBox="0 0 24 24"><path d="M5 5h14v14H5Z"/><path d="m8 9 1.5 1.5L12 8M8 15l1.5 1.5L12 14M14 9.5h3M14 15.5h3"/></svg></i><b>Exam practice</b><span>NEET PG questions, solved to the key</span></button>
+        <button data-mode="upload"><i><svg viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H7Z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg></i><b>My notes</b><span>Upload a PDF and have it explained</span></button>
+      </div>
+      <div id="subjects" class="subjects" aria-label="Subjects"></div>
+      <div id="starters" class="starters" hidden></div>
+      <form id="ask" class="talkbar">
+        <button type="button" id="mic" class="micbtn" aria-pressed="false" title="Hands-free conversation on/off" aria-label="Microphone">
+          <svg viewBox="0 0 24 24"><path d="M12 15a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3Zm-6-3a6 6 0 0 0 12 0M12 18v3"/></svg>
+        </button>
+        <input id="ask-input" placeholder="Ask a question, paste an MCQ, or type “Essay: …”" aria-label="Message" autocomplete="off">
+        <button type="button" id="cam" class="icon" title="Show me something (camera)" aria-label="Camera">
+          <svg viewBox="0 0 24 24"><path d="M4 8h3l1.5-2h7L17 8h3v11H4Z"/><circle cx="12" cy="13.5" r="3.2"/></svg>
+        </button>
+        <label class="icon" title="Upload a document to study (PDF, notes, text, audio)" aria-label="Upload document">
+          <svg viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H7Z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg>
+          <input type="file" id="doc-file" accept=".pdf,.txt,.md,.markdown,.html,.htm,.csv,.json,.rst,.tex,.mp3,.m4a,.wav,.ogg,.mp4,.mov,.webm" hidden>
+        </label>
+        <label class="icon" title="Show me an image file" aria-label="Image file">
+          <svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="14" rx="2"/><path d="m4 16 4.5-4.5 3.5 3.5 3-3 5 5"/><circle cx="9" cy="9.5" r="1.3"/></svg>
+          <input type="file" id="img-file" accept="image/*" hidden>
+        </label>
+        <button type="submit" id="send" class="primary">Ask</button>
+      </form>
+      <div class="opts">
+        <label class="chip-toggle" title="The tutor speaks answers aloud"><input type="checkbox" id="voice" checked><span>Voice</span></label>
+        <label class="chip-toggle" title="When you ask me to draw, compare or make a flowchart or mind map, I draw it live in the middle"><input type="checkbox" id="draw" checked><span>Visuals</span></label>
+        <label class="chip-toggle" title="Use the large reasoning model: better on hard questions, about 3x slower"><input type="checkbox" id="deep"><span>Think deeper</span></label>
+        <span class="muted small hint">Click the tutor or press Esc to interrupt</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="panel">
+    <button id="panel-close" class="ghost small" aria-label="Close panel">Close</button>
+    <nav id="tabs" role="tablist">
+      <button data-tab="chat" class="on">Transcript</button>
+      <button data-tab="library">Images</button>
+      <button data-tab="formulas">Formulas</button>
+      <button data-tab="exam">Exam</button>
+      <button data-tab="teach">Teach</button>
+      <button data-tab="decide">Decide</button>
+      <button data-tab="analyze">Analyze</button>
+      <button data-tab="detect">Detect <span class="badge" id="b-detect" hidden></span></button>
+      <button data-tab="suggest">Suggest <span class="badge" id="b-suggest" hidden></span></button>
+      <button data-tab="memory">Memory</button>
+    </nav>
+
+    <div id="banner" class="banner" hidden></div>
+
+    <!-- TRANSCRIPT -->
+    <div class="view on" id="v-chat">
+      <div class="row between" style="padding:12px 18px 0;margin:0"><span class="muted small">Everything said in this session, with the memories each answer used.</span><button type="button" id="new-chat" class="ghost small">New conversation</button></div>
+      <div id="chat" class="chat">
+        <div class="empty" id="chat-empty"><p>Nothing said yet.</p></div>
+      </div>
+    </div>
+
+    <!-- 3D ATLAS -->
+    <div class="view" id="v-atlas">
+      <div class="scroll">
+        <h2>3D anatomy atlas</h2>
+        <p class="muted">Real anatomical models you can turn and take apart. Open one, then tap a structure to light it up. Names come from the atlas itself, not from the AI.</p>
+        <div id="atlas-list" class="tiles"></div>
+        <p class="muted small" id="atlas-note"></p>
+      </div>
+    </div>
+
+    <!-- VALIDATED TOPICS -->
+    <div class="view" id="v-topics">
+      <div class="scroll">
+        <h2>Topics</h2>
+        <p class="muted">Content reviewed and approved by faculty. Open a topic for its high-yield summary, clinical images and flashcards.</p>
+        <div class="row"><select id="tp-subject" aria-label="Subject" style="max-width:280px"><option value="">All subjects</option></select></div>
+        <div id="tp-list" class="tiles"></div>
+      </div>
+    </div>
+
+    <!-- SYLLABUS -->
+    <div class="view" id="v-syllabus">
+      <div class="scroll">
+        <h2>MBBS syllabus</h2>
+        <p class="muted">Year, subject and topic. A green topic opens its study modules or validated notes; the others open images and an explanation while content is awaited.</p>
+        <div id="syl-years" class="syl-years"></div>
+        <div id="syl-body"></div>
+      </div>
+    </div>
+
+    <!-- CLINICAL CASES -->
+    <div class="view" id="v-cases">
+      <div class="scroll wide">
+        <div class="cs-wrap">
+          <aside class="cs-side" aria-label="Super-specialities">
+            <input id="cs-q" placeholder="Search diseases" aria-label="Search diseases">
+            <div id="cs-specs" class="cs-specs"></div>
+          </aside>
+          <section class="cs-main">
+            <header class="cs-mhead"><div><h2 id="cs-title">Solve case</h2><p class="muted" id="cs-sub"></p></div></header>
+            <div id="cs-list" class="cs-list"></div>
+          </section>
+        </div>
+      </div>
+    </div>
+
+    <!-- CHATS & PROJECTS -->
+    <div class="view" id="v-chats">
+      <div class="scroll">
+        <h2>Chats and projects</h2>
+        <p class="muted">Every conversation is saved on this device. Search them, or group them into a project for an exam, a subject or a rotation.</p>
+        <div class="ch-bar"><input id="ch-q" type="search" placeholder="Search all your chats" aria-label="Search chats"><button id="ch-newproj" class="primary">New project</button><button id="ch-newchat">New chat</button></div>
+        <div id="ch-body"></div>
+      </div>
+    </div>
+
+    <!-- FORMULAS -->
+    <div class="view" id="v-formulas">
+      <div class="scroll">
+        <h2>Formulas</h2>
+        <p class="muted">Standard formulas with their variables and a worked example. Shown instantly; nothing here is generated by the AI.</p>
+        <div class="row">
+          <input id="fx-q" placeholder="Search, e.g. anion gap, clearance, Parkland" aria-label="Search formulas">
+          <select id="fx-subject" aria-label="Subject"><option value="">All subjects</option></select>
+        </div>
+        <div id="fx-list" class="list"></div>
+      </div>
+    </div>
+
+    <div class="view" id="v-mnemonics">
+      <div class="scroll">
+        <h2>Mnemonics</h2>
+        <p class="muted">Memory aids for what examiners ask, subject by subject. Tap a subject, or search.</p>
+        <div class="row"><input id="mn-q" placeholder="Search, e.g. cranial nerves, pancreatitis, carpal" aria-label="Search mnemonics"></div>
+        <div id="mn-subj" class="mn-subj"></div>
+        <div id="mn-feature"></div>
+        <div id="mn-filter" class="mn-filterbar"></div>
+        <div id="mn-list" class="mn-list"></div>
+        <div id="mn-study" class="mn-study" hidden></div>
+      </div>
+    </div>
+
+    <!-- IMAGE LIBRARY -->
+    <div class="view" id="v-path">
+      <div class="scroll wide">
+        <header class="pg-head"><div><h2>My learning</h2><p class="muted">Your work for today, chosen from what your answers show you know.</p></div></header>
+        <div id="path-page"></div>
+      </div>
+    </div>
+    <div class="view" id="v-motion">
+      <div class="scroll wide">
+        <header class="pg-head"><div><h2>Anatomy in motion</h2><p class="muted" id="mo-summary"></p></div></header>
+        <div id="mo-page"></div>
+      </div>
+    </div>
+    <div class="view" id="v-library">
+      <div class="scroll wide">
+        <header class="pg-head"><div><h2>Images</h2><p class="muted" id="lib-summary"></p></div>
+          <div class="pg-actions"><label class="btn-o">Analyse an image<input type="file" id="an-file" accept="image/*,.dcm" hidden></label><button id="spot-btn" class="btn-o">Spotter quiz</button></div></header>
+        <div class="pg-bar">
+          <label class="srch"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="lib-q" placeholder="Search images: amyloidosis, clubbing, pneumothorax" aria-label="Search images"></label>
+          <select id="lib-subject" aria-label="Subject"><option value="">All subjects</option></select>
+          <select id="lib-kind" aria-label="Type"><option value="">All types</option><option value="diagram">Diagram</option><option value="micro">Microbiology</option><option value="histology">Histology</option><option value="gross">Gross specimen</option><option value="blood">Blood film</option><option value="clinical">Clinical sign</option><option value="radiology">Radiology</option></select>
+          <select id="lib-status" aria-label="Review status" hidden><option value="">Any status</option></select>
+        </div>
+        <section class="an-panel" id="an-out" hidden></section>
+        <div id="bk-3d"></div>
+        <div id="bk-figs"></div>
+        <div id="lib-grid" class="imgrid"></div>
+        <details class="lib-cov"><summary>Coverage by subject</summary><div id="coverage" class="tbl-wrap"></div></details>
+      </div>
+    </div>
+
+    <div class="view" id="v-test"><div class="scroll wide" id="test-root"></div></div>
+
+    <!-- EXAM (old practice list, no longer in the menu) -->
+    <div class="view" id="v-exam">
+      <div class="scroll wide">
+        <div class="ex-head"><h2>Practice</h2><span class="ex-count" id="bank-count"></span></div>
+        <div class="ex-bar">
+          <select id="ex-exam" aria-label="Exam"></select>
+          <select id="ex-subject" aria-label="Subject"></select>
+          <select id="ex-kind" aria-label="Type"><option value="mcq">MCQ</option><option value="essay">Essay</option></select>
+          <input id="ex-topic" type="search" placeholder="Search a topic, e.g. rheumatic fever" aria-label="Search questions">
+          <button id="ex-generate" class="primary">Random question</button>
+        </div>
+        <div id="ex-list" class="ex-list"></div>
+        <details class="ex-import">
+          <summary>Import my own questions</summary>
+          <textarea id="ex-text" rows="5" placeholder="1. A 45-year-old man presents with …&#10;A. …  B. …  C. …  D. …&#10;Ans: B&#10;&#10;2. …&#10;&#10;For essays: one question per line."></textarea>
+          <div class="row">
+            <input id="ex-year" placeholder="Year (optional)" style="max-width:130px">
+            <input type="file" id="ex-file" accept=".pdf,.txt,.md,.csv">
+            <button id="ex-import">Import</button>
+          </div>
+          <div class="muted small">Imported into the exam, subject and type chosen above. If a question includes “Ans: B”, the tutor teaches to that key.</div>
+        </details>
+      </div>
+    </div>
+
+    <!-- TEACH -->
+    <div class="view" id="v-teach">
+      <div class="scroll wide">
+        <h2>My notes</h2>
+        <p class="muted">Your own study material. It stays on this computer. Add it on the left, then ask the tutor about it or study only from one document.</p>
+        <div class="notes-grid">
+          <section class="card add">
+            <h3>Add to my notes</h3>
+            <div class="seg" id="add-tabs"><button class="on" data-add="note">Write a note</button><button data-add="file">Upload a file</button><button data-add="folder">Read a folder</button></div>
+            <div class="add-pane" data-pane="note">
+              <textarea id="teach-text" rows="7" placeholder="Paste notes, facts or an article here"></textarea>
+              <div class="row"><input id="teach-source" placeholder="Name it (optional)" aria-label="Name"><input type="range" id="teach-imp" min="0.2" max="1" step="0.1" value="0.6" hidden><button id="teach-btn" class="primary">Save note</button></div>
+            </div>
+            <div class="add-pane" data-pane="file" hidden>
+              <div id="drop" class="drop" tabindex="0" role="button"><strong>Drop files here or click to choose</strong><span class="muted">PDF, text, images, or a recorded lecture (audio or video)</span><input type="file" id="files" multiple hidden></div>
+              <div id="uploads" class="list"></div>
+            </div>
+            <div class="add-pane" data-pane="folder" hidden>
+              <div class="row"><input id="folder" placeholder="/Users/you/Documents/notes"><button id="folder-btn">Read folder</button></div>
+              <div id="folder-status" class="muted small"></div>
+            </div>
+          </section>
+          <section class="card mine">
+            <div class="row between"><h3>My documents</h3><button id="sources-refresh" class="ghost small">Refresh</button></div>
+            <div id="sources" class="list"></div>
+          </section>
+        </div>
+      </div>
+    </div>
+
+    <!-- DECIDE -->
+    <div class="view" id="v-decide">
+      <div class="scroll">
+        <h2>Decide</h2>
+        <p class="muted">Describe a decision. I gather evidence from memory, weigh options against criteria, compute the scores, argue against my own conclusion, then recommend.</p>
+        <div class="card">
+          <label for="dec-q">The decision</label>
+          <textarea id="dec-q" rows="3" placeholder="Should we migrate the video CDN this quarter or wait until January?"></textarea>
+          <label for="dec-o">Options <span class="muted">(optional, one per line; leave empty and I will propose them)</span></label>
+          <textarea id="dec-o" rows="2" placeholder="Migrate now&#10;Wait until January"></textarea>
+          <div class="row end"><button id="dec-btn" class="primary">Decide</button></div>
+        </div>
+        <div id="dec-out"></div>
+        <div id="dec-past"></div>
+      </div>
+    </div>
+
+    <!-- ANALYZE -->
+    <div class="view" id="v-analyze">
+      <div class="scroll">
+        <h2>Analyze</h2>
+        <div class="card">
+          <div class="row between">
+            <div><strong>What does this brain know?</strong><div class="muted small">Clusters memories into themes and looks for patterns and gaps.</div></div>
+            <button id="an-mem" class="primary">Analyze memory</button>
+          </div>
+        </div>
+        <div id="an-mem-out"></div>
+        <div class="card">
+          <strong>Analyze a data table</strong>
+          <div class="muted small">CSV or TSV. Statistics, correlations and outliers are computed exactly; the model then interprets them.</div>
+          <div class="row">
+            <input type="file" id="an-file" accept=".csv,.tsv,.txt">
+            <input id="an-q" placeholder="A question about the data (optional)">
+            <button id="an-data" class="primary">Analyze data</button>
+          </div>
+        </div>
+        <div id="an-data-out"></div>
+      </div>
+    </div>
+
+    <!-- DETECT -->
+    <div class="view" id="v-detect">
+      <div class="scroll">
+        <h2>Detect</h2>
+        <p class="muted">Check a statement against memory: is it already known, new, or in conflict with something I believe?</p>
+        <div class="card">
+          <textarea id="chk-text" rows="2" placeholder="The CDN migration is happening in March."></textarea>
+          <div class="row end"><button id="chk-btn" class="primary">Check against memory</button></div>
+          <div id="chk-out"></div>
+        </div>
+        <div class="row between"><h3>Open detections</h3><button id="det-refresh" class="ghost small">Refresh</button></div>
+        <p class="muted small">Contradictions are found automatically as new memories are integrated. Outliers come from data analysis.</p>
+        <div id="detections" class="list"></div>
+      </div>
+    </div>
+
+    <!-- SUGGEST -->
+    <div class="view" id="v-suggest">
+      <div class="scroll">
+        <h2>Suggestions</h2>
+        <p class="muted">Proactive suggestions grounded in specific memories. Marking one done strengthens the memories behind it; dismissing weakens them.</p>
+        <div class="card">
+          <div class="row">
+            <input id="sug-focus" placeholder="Focus on… (optional, e.g. costs, next week, the launch)">
+            <button id="sug-btn" class="primary">Generate</button>
+          </div>
+        </div>
+        <div id="suggestions" class="list"></div>
+      </div>
+    </div>
+
+    <!-- MEMORY -->
+    <div class="view" id="v-memory">
+      <div class="scroll">
+        <h2>Memory</h2>
+        <div class="card">
+          <div class="kv"><span>Stored at</span><code id="mem-path"></code></div>
+          <div class="kv"><span>Size on disk</span><span id="mem-size"></span></div>
+          <div class="kv"><span>Models</span><span id="mem-models" class="small"></span></div>
+          <div class="row between">
+            <span class="muted small" id="sleep-info"></span>
+            <button id="sleep-btn" title="Consolidate episodes into knowledge, fade unused memories, look for new connections">Sleep and consolidate</button>
+          </div>
+          <div id="sleep-out"></div>
+        </div>
+        <div class="card">
+          <div class="row between" style="margin:0">
+            <div><strong>Trained recall network</strong><div class="muted small">A neural network trained on this memory by gradient descent. It learns which memory answers which kind of question, from practice questions the brain writes for itself and from your real questions and feedback.</div></div>
+            <button id="train-btn" class="primary">Train now</button>
+          </div>
+          <div id="train-info" class="muted small" style="margin-top:8px"></div>
+          <div id="train-out"></div>
+        </div>
+        <div class="row">
+          <input id="mem-q" placeholder="Search memory by meaning…" aria-label="Search memory">
+          <select id="mem-region" aria-label="Region">
+            <option value="">All regions</option>
+            <option value="hippocampus">Hippocampus (episodes)</option>
+            <option value="neocortex">Neocortex (knowledge)</option>
+            <option value="prefrontal">Prefrontal (insights)</option>
+            <option value="visual">Visual cortex</option>
+            <option value="auditory">Auditory cortex</option>
+          </select>
+        </div>
+        <div id="memories" class="list"></div>
+        <h3>Recent activity</h3>
+        <div id="activity" class="activity"></div>
+      </div>
+    </div>
+  </section>
+
+  <aside id="drawer" class="drawer" hidden aria-label="Memory detail"></aside>
+
+  <dialog id="camera">
+    <video id="cam-video" autoplay playsinline muted></video>
+    <input id="cam-note" placeholder="What am I looking at? (optional)">
+    <div class="row end">
+      <button id="cam-cancel" class="ghost">Cancel</button>
+      <button id="cam-snap" class="primary">Look</button>
+    </div>
+  </dialog>
+  <dialog id="course">
+    <h2>Which course are you studying?</h2>
+    <p class="muted">The home screen and suggestions follow your course. You can change it any time from the top bar.</p>
+    <div class="course-grid">
+      <div class="course-card c1"><svg viewBox="0 0 24 24"><path d="M3 8.5 12 4l9 4.5-9 4.5Z"/><path d="M7 11v5c1.5 1.400 3.200 2 5 2s3.5-.6 5-2v-5"/></svg><b>MBBS</b><span>Syllabus by year, notes, diagrams, long-answer questions</span>
+        <div class="years"><button data-course="mbbs" data-year="phase1">1st year</button><button data-course="mbbs" data-year="phase2">2nd year</button><button data-course="mbbs" data-year="phase3a">3rd year</button><button data-course="mbbs" data-year="phase3b">Final year</button></div></div>
+      <button class="course-card c2" data-course="neetpg"><svg viewBox="0 0 24 24"><path d="M5 5h14v14H5Z"/><path d="m8 9 1.5 1.5L12 8M8 15l1.5 1.5L12 14M14 9.5h3M14 15.5h3"/></svg><b>NEET PG</b><span>Exam questions solved to the key, spotters, formulas, high-yield revision</span></button>
+      <button class="course-card c3" data-course="residency"><svg viewBox="0 0 24 24"><path d="M4 8h16v11H4Z"/><path d="M9 8V5h6v3M12 11v5M9.5 13.5h5"/></svg><b>Residency</b><span>Solve case by super-speciality, images, your own notes</span></button>
+    </div>
+  </dialog>
+  <dialog id="lightbox"><img alt=""><p></p><div class="row end"><button id="lightbox-close">Close</button></div></dialog>
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+</div>
+<script type="module" src="/static/app.js"></script>
+<script type="module" src="/static/fx.js"></script>
+<script type="module" src="/static/shell.js"></script>
+<script type="module" src="/static/modern.js"></script>
+<link rel="stylesheet" href="/static/ask.css">
+<script type="module" src="/static/askui.js"></script>
+<script type="module" src="/static/mobile.js"></script>
+<script>if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1")) navigator.serviceWorker.register("/sw.js").catch(() => {});</script>
+</body>
+</html>

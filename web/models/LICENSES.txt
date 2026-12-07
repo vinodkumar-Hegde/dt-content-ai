@@ -1,0 +1,6 @@
+doctor_f, doctor_m: "Medical_Female_02" and "Medical_Male_03" from Microsoft Rocketbox
+  (https://github.com/microsoft/Microsoft-Rocketbox), MIT License, Copyright (c) 2020 Microsoft.
+  Textures were resized and re-toned (skin, hair) for this project.
+anatomy/: BodyParts3D, (c) The Database Center for Life Science, licensed under CC Attribution 4.0 International.
+  Meshes were regrouped and simplified by tools/build_anatomy.py.
+vendor/: three.js, MIT License (see vendor/THREE-LICENSE).

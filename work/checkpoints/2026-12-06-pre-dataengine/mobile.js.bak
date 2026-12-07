@@ -1,0 +1,88 @@
+// Student app on a phone or iPad: a bottom tab bar, a Quick Access grid and a question-of-the-day card on the home page.
+// It only adds controls. Every button uses the same sidebar item the desktop shows, so each page works exactly as before.
+// Turned on by screen width (see mobile.css). Nothing here calls the server.
+// a touch screen (iPhone, iPad in any orientation) gets the phone layout; so does a narrow window. A mouse on a wide screen does not.
+const WIDE = matchMedia('(min-width: 1025px) and (pointer: fine)');
+const $ = (s, r = document) => r.querySelector(s);
+const go = (name) => $(`#rail [data-nav="${name}"]`)?.click();
+
+const TABS = [
+  ['path', 'Home', '<path d="M4 11.5 12 5l8 6.5V20h-5v-5H9v5H4Z"/>'],
+  ['learn', 'Ask', '<path d="M5 6h14v10H10l-4 3v-3H5Z"/>'],
+  ['test', 'Test', '<path d="M6 3.5h12v17H6Z"/><path d="m9 8.5 1.5 1.5L13 7.5M9 14l1.5 1.5L13 13M14.5 9h2M14.5 14.5h2"/>'],
+  ['teach', 'Notes', '<path d="M7 3h7l4 4v14H7Z"/><path d="M14 3v4h4M10 12h5M10 16h5"/>'],
+  ['chats', 'Chats', '<path d="M5 6h14v10H10l-4 3v-3H5Z"/><path d="M8.5 10h7M8.5 13h4"/>'],
+];
+const TILES = [
+  ['mnemonics', 'Mnemonics', '<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3Z"/>'],
+  ['teach', 'My notes', '<path d="M7 3h7l4 4v14H7Z"/><path d="M14 3v4h4M10 12h5M10 16h5"/>'],
+  ['library', 'Images', '<rect x="4" y="5" width="16" height="14" rx="2"/><path d="m4 16 4.5-4.5 3.5 3.5 3-3 5 5"/>'],
+  ['cases', 'Solve case', '<path d="M4 8h16v11H4Z"/><path d="M9 8V5h6v3M12 11v5M9.5 13.5h5"/>'],
+  ['formulas', 'Formulas', '<path d="M6 5h12M9 5c0 6-1 10-4 14M15 5c0 6 1 10 4 14M7 12h10"/>'],
+  ['motion', 'Anatomy in motion', '<rect x="4" y="5" width="16" height="14" rx="2"/><path d="m10 9.500 5 2.500-5 2.500Z"/>'],
+  ['syllabus', 'Syllabus', '<path d="M4 6.5 12 3l8 3.5-8 3.5Z"/><path d="M7 9.5V15c1.5 1.3 3.2 2 5 2s3.5-.7 5-2V9.5M20 6.5V13"/>'],
+  ['test', 'Mock test', '<path d="M6 3.5h12v17H6Z"/><path d="m9 8.5 1.5 1.5L13 7.5M9 14l1.5 1.5L13 13"/>'],
+];
+const svg = (p) => `<svg viewBox="0 0 24 24" aria-hidden="true">${p}</svg>`;
+
+function bar() {
+  if (document.getElementById('m-tabs')) return;
+  const nav = document.createElement('nav');
+  nav.id = 'm-tabs'; nav.setAttribute('aria-label', 'Main');
+  nav.innerHTML = TABS.map(([n, label, p]) => `<button data-m="${n}">${svg(p)}<span>${label}</span></button>`).join('');
+  nav.addEventListener('click', (e) => { const b = e.target.closest('[data-m]'); if (b) go(b.dataset.m); });
+  document.body.append(nav);
+  sync();
+}
+
+function sync() {
+  const cur = document.querySelector('#rail .on')?.dataset.nav || '';
+  document.querySelectorAll('#m-tabs [data-m]').forEach((b) => b.classList.toggle('on', b.dataset.m === cur || (b.dataset.m === 'path' && cur === 'path')));
+}
+
+// The home page of the student app: Quick Access, then the question of the day. Shown on the My learning page only.
+function home() {
+  const page = document.getElementById('path-page');
+  if (!page) return;
+  const have = document.getElementById('m-home');
+  if (have) {                                                        // keep the card in step with the task; change only when the text changes, or the observer would loop
+    const card = have.querySelector('.m-qod'), html = qod(page);
+    if (card && card.dataset.k !== html) { card.dataset.k = html; card.innerHTML = html; }
+    return;
+  }
+  const today = page.querySelector('.pt-hero, .pt-today, .pt-tabs') || page.firstElementChild;
+  if (!today) return;
+  const wrap = document.createElement('section');
+  wrap.id = 'm-home';
+  wrap.innerHTML = `<h2>Quick access</h2>
+    <div class="m-grid">${TILES.map(([n, label, p]) => `<button data-go="${n}">${svg(p)}<span>${label}</span></button>`).join('')}</div>
+    <div class="m-qod" data-k="">${qod(page)}</div>`;
+  wrap.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-go]'); if (b) return go(b.dataset.go);
+    if (e.target.closest('[data-m-start]')) (page.querySelector('[data-pt-resume]') || page.querySelector('[data-pt-start="0"]'))?.click();
+  });
+  page.prepend(wrap);
+}
+
+// The card shows the first task the learning plan has chosen for today, from the same plan the Today tab uses.
+function qod(page) {
+  const hero = page.querySelector('.pt-hero');
+  if (page.querySelector('.pt-sit')) return '<div><small>Today</small><b>You are in the middle of a task. Your place is kept.</b></div>';
+  if (!hero) return '<div><small>Today</small><b>Nothing is due right now. Open My subjects to work ahead.</b></div>';
+  const kind = hero.querySelector('.pt-kind')?.textContent || 'Today', title = hero.querySelector('h3')?.textContent || '';
+  const btn = hero.querySelector('[data-pt-resume], [data-pt-start="0"]');
+  return `<div><small>${kind.replace(/^Next up · /, 'Next up: ')}</small><b>${title.replace(/</g, '&lt;')}</b></div>` + (btn ? `<button class="m-start" data-m-start>${btn.textContent.trim() || 'Start'}</button>` : '');
+}
+
+function apply() {
+  if (WIDE.matches) { document.getElementById('m-tabs')?.remove(); document.body.classList.remove('m-mode'); return; }
+  document.body.classList.add('m-mode');
+  bar();
+  home();
+  sync();
+}
+
+WIDE.addEventListener?.('change', apply);
+apply();
+// the sidebar changes which page is open; the bar and the home block follow it
+new MutationObserver(() => { if (!WIDE.matches) { home(); sync(); } }).observe(document.body, { subtree: true, childList: true, attributes: true, attributeFilter: ['class'] });
